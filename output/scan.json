@@ -3001,13 +3001,13 @@
     "security_policy": null
   },
   "jupyter-book/mystmd": {
-    "head": "53b838790d31e3430154279a70bcd855a6e04cda",
-    "n_files": 1804,
+    "head": "4d1e85864369c38db630076b4ff39f3ee5372a19",
+    "n_files": 1806,
     "file_types": {
-      "docs": 475,
+      "docs": 476,
       "config": 451,
       "other": 77,
-      "code": 695,
+      "code": 696,
       "web": 8,
       "media": 95,
       "notebook": 3
@@ -6146,7 +6146,7 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-python": {
-    "head": "b521c689d0f6ba2b1835e0fcad8925cb8e13d6c3",
+    "head": "8495f639c7c6295e260edc0e1f5abb039f13ae60",
     "n_files": 101,
     "file_types": {
       "config": 14,
@@ -8840,7 +8840,7 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "5b4906b1eccbeebf9170bca97447bb6c26750a59",
+    "head": "4f9ca799687cc2b73d8c40441ab2f87be5029d70",
     "n_files": 70,
     "file_types": {
       "config": 14,
