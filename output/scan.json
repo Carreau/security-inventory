@@ -2787,15 +2787,15 @@
     "security_policy": null
   },
   "jupyter-book/myst-plugins": {
-    "head": "95626532ae6609acb4ef7af4fc6968850309c41c",
-    "n_files": 179,
+    "head": "7268b1a3dda2b0af57ec4f41fe79c05a78da1398",
+    "n_files": 184,
     "file_types": {
       "config": 28,
-      "other": 6,
-      "docs": 36,
+      "other": 7,
+      "docs": 38,
       "media": 9,
       "web": 7,
-      "code": 93
+      "code": 95
     },
     "packages": [
       {
@@ -2862,16 +2862,16 @@
     "security_policy": null
   },
   "jupyter-book/myst-theme": {
-    "head": "5eb9fe451f316aafb2cb19c7b044051c16a4854a",
-    "n_files": 446,
+    "head": "f16be6b14e7800760e48d1e54323de588bf5ea2a",
+    "n_files": 473,
     "file_types": {
-      "docs": 69,
-      "config": 60,
-      "code": 261,
-      "other": 19,
+      "docs": 76,
+      "config": 69,
+      "code": 270,
+      "other": 20,
       "media": 4,
       "data": 2,
-      "web": 31
+      "web": 32
     },
     "packages": [
       {
@@ -2890,6 +2890,24 @@
         "system": "NPM",
         "name": "@myst-theme/diagrams",
         "path": "packages/diagrams/package.json",
+        "in_test_or_example_folder": false
+      },
+      {
+        "system": "NPM",
+        "name": "@myst-theme/federation-browser",
+        "path": "packages/federation-browser/package.json",
+        "in_test_or_example_folder": false
+      },
+      {
+        "system": "NPM",
+        "name": "@myst-theme/federation-node",
+        "path": "packages/federation-node/package.json",
+        "in_test_or_example_folder": false
+      },
+      {
+        "system": "NPM",
+        "name": "@myst-theme/federation",
+        "path": "packages/federation/package.json",
         "in_test_or_example_folder": false
       },
       {
@@ -6918,7 +6936,7 @@
     "security_policy": null
   },
   "jupyter/docker-stacks": {
-    "head": "899bb1616a1ab37c82d8a574f426bc6dcb0adb18",
+    "head": "da72cd141e193ab8a50075e2abfa3d9b5736e7f1",
     "n_files": 312,
     "file_types": {
       "other": 59,
@@ -6957,12 +6975,12 @@
       "actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333",
       "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
       "actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-      "anchore/sbom-action@66cbf4bc1f1c0d2edc94016e65bc221b6bb0ad6c",
-      "cargo-bins/cargo-binstall@5885714d0a40a14b2535c6ffc051fd8e49aa9665",
+      "anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56",
+      "cargo-bins/cargo-binstall@4b6fa09d0d1ef9740a0c332e31b9ae336f97efa0",
       "christian-korneck/update-container-description-action@d36005551adeaba9698d8d67a296bd16fa91f8e8",
-      "github/codeql-action@33d7b85da1a04171e211befe2c739303b9a4c066",
+      "github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934",
       "ossf/scorecard-action@23f22cd43608bae7a1f1fa2603d7314dee9538a5",
-      "sigstore/cosign-installer@756fe2d284c7292c4e9b62c8a28f1e5629c59532",
+      "sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab",
       "stefanzweifel/git-auto-commit-action@d0b01107b5db882071f96de5dd4b54961ea93f4c"
     ],
     "images": [],
@@ -7345,7 +7363,7 @@
     "security_policy": null
   },
   "jupyter/jupyter-sphinx": {
-    "head": "90d53486569b0252d8f5b28c4a85a79a202b21a2",
+    "head": "254f2905e921ac2fe48a39b35d2e95bacb06c645",
     "n_files": 72,
     "file_types": {
       "config": 8,
@@ -7981,7 +7999,7 @@
     "security_policy": null
   },
   "jupyter/nbconvert": {
-    "head": "f31a097873baba2216972969e59022cf98245cae",
+    "head": "3793bf8574408dc6c38266b8c9a80be015285386",
     "n_files": 276,
     "file_types": {
       "other": 10,
@@ -8210,7 +8228,7 @@
     "security_policy": null
   },
   "jupyter/nbgrader": {
-    "head": "91d5c12f989bda6f4937997d63b5f6608b28aac5",
+    "head": "0695a7585b9286df2a75a6836d3d00fef4c34b73",
     "n_files": 609,
     "file_types": {
       "other": 38,
@@ -8428,8 +8446,8 @@
     "security_policy": null
   },
   "jupyter/notebook": {
-    "head": "5bc2024fa0453ef28039749e8ea036e0dcbb734f",
-    "n_files": 379,
+    "head": "132815e4479e620195ce311910105dd891964265",
+    "n_files": 383,
     "file_types": {
       "config": 87,
       "other": 18,
@@ -8437,7 +8455,7 @@
       "code": 96,
       "web": 34,
       "notebook": 16,
-      "media": 96
+      "media": 100
     },
     "packages": [
       {
@@ -8840,7 +8858,7 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "4f9ca799687cc2b73d8c40441ab2f87be5029d70",
+    "head": "25a8adb45d8b3a42f3fa64dd9ad66584e447aa97",
     "n_files": 70,
     "file_types": {
       "config": 14,
@@ -9056,13 +9074,13 @@
     "security_policy": null
   },
   "jupyter/terminado": {
-    "head": "27c4c65529ac3ebb10597b77907be9868af4455e",
-    "n_files": 42,
+    "head": "7a851918a821d62e890ed7abbfd1b824f0a3fae5",
+    "n_files": 46,
     "file_types": {
       "other": 5,
       "config": 10,
       "docs": 9,
-      "code": 16,
+      "code": 20,
       "web": 2
     },
     "packages": [
@@ -9113,7 +9131,7 @@
         ".pre-commit-config.yaml"
       ]
     },
-    "readme": "# Terminado\n\n[![Build Status](https://github.com/jupyter/terminado/actions/workflows/test.yml/badge.svg?query=branch%3Amain++)](https://github.com/jupyter/terminado/actions/workflows/test.yml/badge.svg?query=branch%3Amain++)\n[![Documentation Status](https://readthedocs.org/projects/terminado/badge/?version=latest)](http://terminado.readthedocs.io/en/latest/?badge=latest)\n\nThis is a [Tornado](http://tornadoweb.org/) websocket backend for the\n[Xterm.js](https://xtermjs.org/) Javascript terminal emulator library.\n\nIt evolved out of [pyxterm](https://github.com/mitotic/pyxterm), which\nwas part of [GraphTerm](https://github.com/mitotic/graphterm) (as\nlineterm.py), v0.57.0 (2014-07-18), and ultimately derived from the\npublic-domain [Ajaxterm](http://antony.lesuisse.org/software/ajaxterm/)\ncode, v0.11 (2008-11-13) (also on Github as part of\n[QWeb](https://github.com/antonylesuisse/qweb)).\n\nModules:\n\n- `terminado.management`: controls launching virtual terminals,\n  connecting them to Tornado's event loop, and closing them down.\n- `terminado.websocket`: Provides a websocket handler for\n  communicating with a terminal.\n- `terminado.uimodule`: Provides a `Terminal` Tornado [UI\n  Module](http://www.tornadoweb.org/en/stable/guide/templates.html#ui-modules).\n\nJS:\n\n- `terminado/_static/terminado.js`: A lightweight wrapper to set up a\n  term.js terminal with a websocket.\n\nLocal Installation:\n\n> $ pip install -e .[test]\n\nUsage example:\n\n```python\nimport os.path\nimport tornado.web\nimport tornado.ioloop\n\n# This demo requires tornado_xstatic and XStatic-term.js\nimport tornado_xstatic\n\nimport terminado\n\nSTATIC_DIR = os.path.join(os.path.dirname(terminado.__file__), \"_static\")\n\n\nclass TerminalPageHandler(tornado.web.RequestHandler):\n    def get(self):\n        return self.render(\n            \"termpage.html\",\n            static=self.static_url,\n            xstatic=self.application.settings[\"xstatic_url\"],\n            ws_url_path=\"/websocket\",\n        )\n\n\nif __name__ == \"__main__\":\n    term_manager = terminado.SingleTermManager(shell_command=[\"bash\"])\n    handlers = [\n        (r\"/websocket\", terminado.TermSocket, {\"term_manager\": term_manager}),\n        (r\"/\", TerminalPageHandler),\n        (\n            r\"/xstatic/(.*)\",\n            tornado_xstatic.XStaticFileHandler,\n            {\"allowed_modules\": [\"termjs\"]},\n        ),\n    ]\n    app = tornado.web.Application(\n        handlers,\n        static_path=STATIC_DIR,\n        xstatic_url=tornado_xstatic.url_maker(\"/xstatic/\"),\n    )\n   ",
+    "readme": "# Terminado\n\n[![Build Status](https://github.com/jupyter/terminado/actions/workflows/test.yml/badge.svg?query=branch%3Amain++)](https://github.com/jupyter/terminado/actions/workflows/test.yml/badge.svg?query=branch%3Amain++)\n[![Documentation Status](https://readthedocs.org/projects/terminado/badge/?version=latest)](http://terminado.readthedocs.io/en/latest/?badge=latest)\n\nThis is a [Tornado](http://tornadoweb.org/) websocket backend for the\n[Xterm.js](https://xtermjs.org/) Javascript terminal emulator library.\n\nIt evolved out of [pyxterm](https://github.com/mitotic/pyxterm), which\nwas part of [GraphTerm](https://github.com/mitotic/graphterm) (as\nlineterm.py), v0.57.0 (2014-07-18), and ultimately derived from the\npublic-domain [Ajaxterm](http://antony.lesuisse.org/software/ajaxterm/)\ncode, v0.11 (2008-11-13) (also on Github as part of\n[QWeb](https://github.com/antonylesuisse/qweb)).\n\nModules:\n\n- `terminado.management`: controls launching virtual terminals,\n  connecting them to Tornado's event loop, and closing them down.\n- `terminado.websocket`: Provides a websocket handler for\n  communicating with a terminal.\n- `terminado.uimodule`: Provides a `Terminal` Tornado [UI\n  Module](http://www.tornadoweb.org/en/stable/guide/templates.html#ui-modules).\n\nJS:\n\n- `terminado/_static/terminado.js`: A lightweight wrapper to set up a\n  term.js terminal with a websocket.\n\nStarting terminals:\n\nOn POSIX systems, terminado starts each terminal from a small Python\nhelper with `os.posix_spawn()`, so the server does not fork. Terminado\nstill forks on PyPy, in frozen applications, and when the helper does\nnot start. To always fork, set `PTYPROCESS_USE_FORK=1` in the\nenvironment of the server.\n\nLocal Installation:\n\n> $ pip install -e .[test]\n\nUsage example:\n\n```python\nimport os.path\nimport tornado.web\nimport tornado.ioloop\n\n# This demo requires tornado_xstatic and XStatic-term.js\nimport tornado_xstatic\n\nimport terminado\n\nSTATIC_DIR = os.path.join(os.path.dirname(terminado.__file__), \"_static\")\n\n\nclass TerminalPageHandler(tornado.web.RequestHandler):\n    def get(self):\n        return self.render(\n            \"termpage.html\",\n            static=self.static_url,\n            xstatic=self.application.settings[\"xstatic_url\"],\n            ws_url_path=\"/websocket\",\n        )\n\n\nif __name__ == \"__main__\":\n    term_manager = terminado.SingleTermManager(shell_command=[\"bash\"])\n    handlers = [\n        (r\"/websocket\", terminado.TermSocket, {\"term_manager\": term_manager}),\n        (r\"/\", Termi",
     "security_policy": null
   },
   "jupyter/testpath": {
@@ -12967,7 +12985,7 @@
     "security_policy": null
   },
   "jupyterhub/mybinder.org-deploy": {
-    "head": "2c31270c55351cf594ac39f16e21c247ebbf746f",
+    "head": "7a178d2e3243a9ec542c493a66ec3f752ac25bd4",
     "n_files": 315,
     "file_types": {
       "other": 42,
@@ -14036,7 +14054,7 @@
     "security_policy": null
   },
   "jupyterhub/zero-to-jupyterhub-k8s": {
-    "head": "0604f9930b8156eaff282d037d6c4f86eea6d8ec",
+    "head": "8c708078bff35bcf276dbb5f676c6e4adb8917a9",
     "n_files": 211,
     "file_types": {
       "other": 24,
@@ -15277,7 +15295,7 @@
     "security_policy": null
   },
   "jupyterlab/jupyter-chat": {
-    "head": "8e5b5a6c99f4157d592d8a1fe5b2868a3c8a4231",
+    "head": "f96b0e7394ddd073f3f7c7664feda53cbaa984ba",
     "n_files": 273,
     "file_types": {
       "config": 37,
@@ -15340,19 +15358,17 @@
       ],
       "pull_request_target": {
         ".github/workflows/auto_author_assign.yml": false,
-        ".github/workflows/binder-badge.yml": false,
-        ".github/workflows/license-header.yml": false
+        ".github/workflows/binder-badge.yml": false
       },
-      "disabled": [
-        ".github/workflows/license-header.yml"
-      ]
+      "disabled": []
     },
     "uses": [
       "actions/cache@v3",
+      "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
       "actions/checkout@v4",
       "actions/create-github-app-token@v1",
       "actions/upload-artifact@v4",
-      "apache/skywalking-eyes@v0.4.0",
+      "apache/skywalking-eyes@a196742f472feaffafea537ce5a2a4c3c53a8de4",
       "jupyter-server/jupyter_releaser@v2",
       "jupyterlab/maintainer-tools@main",
       "jupyterlab/maintainer-tools@v1",
@@ -15661,13 +15677,13 @@
     "security_policy": null
   },
   "jupyterlab/jupyterlab": {
-    "head": "d78ea747f17e95e237bfc8eb06590752098458d7",
-    "n_files": 3148,
+    "head": "60acbdce09e2c7f513594dab2b1cc53544e00c30",
+    "n_files": 3149,
     "file_types": {
       "config": 605,
       "other": 24,
       "docs": 186,
-      "code": 1419,
+      "code": 1420,
       "web": 259,
       "media": 620,
       "notebook": 35
@@ -16409,7 +16425,7 @@
       "dessant/lock-threads@89ae32b08ed1a541efecbab17912962a5e38981c",
       "github/codeql-action@6f2ac81f5cd81fe351a197ba0b00d91d03cd2aee",
       "jupyter-server/jupyter_releaser@22aa25e85d4813f996f30ba5ba8a9a82be495a94",
-      "jupyterlab/maintainer-tools@b9d5c28489f8b460cef48868f303b97c20f8fe1b",
+      "jupyterlab/maintainer-tools@7fdff066fd26a47fabe44e7f91fcc5f659e0b792",
       "toshimaru/auto-author-assign@a78a94b219445cece8ccf0d45fec60af449f212a"
     ],
     "images": [],
@@ -17574,7 +17590,7 @@
     "security_policy": null
   },
   "jupyterlab/maintainer-tools": {
-    "head": "b9d5c28489f8b460cef48868f303b97c20f8fe1b",
+    "head": "7fdff066fd26a47fabe44e7f91fcc5f659e0b792",
     "n_files": 38,
     "file_types": {
       "config": 27,
@@ -17642,7 +17658,7 @@
         ".pre-commit-config.yaml"
       ]
     },
-    "readme": "# maintainer-tools\n\n## Workflows\n\nWorkflows for use by maintainers. These should be run from your fork of this repository, with\nan [encrypted secret](https://docs.github.com/en/actions/security-guides/encrypted-secrets) called\n`ACCESS_TOKEN` that is a [personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token) with `repo` and `workflow`\nscopes.\n\n### PR Script\n\nThe PR Script Workflow allows you to make a commit against a PR as a maintainer without having\nto check out the PR locally and push the change. The manual workflow takes as its inputs a link to the PR\nand a comma-separated list of quoted commands to run. As a convenience, you can also type \"True\" for the\noption to run pre-commit against the PR to fix up any pre-commit errors.\n\n## Actions\n\n## Base Setup\n\nUse this action to consolidate setup steps and caching in your workflows. You can control the versions of Python and Node used by setting `matrix.python-version` and `matrix.node-version`, respectively.\nAn example workflow file would be:\n\n```yaml\nname: Tests\n\non:\n  push:\n    branches: [\"main\"]\n  pull_request:\n\njobs:\n  build:\n    runs-on: ubuntu-latest\n    steps:\n      - name: Checkout\n        uses: actions/checkout@v2\n      - name: Base Setup\n        uses: jupyterlab/maintainer-tools/.github/actions/base-setup@v1\n      - name: Install\n        shell: bash\n        run: pip install -e \".[test]\"\n      - name: Test\n        shell: bash\n        run: pytest\n```\n\nIf you want to use your minimum dependencies, you can use the following\noption, which will create a constraints file and set the `PIP_CONSTRAINT`\nenvironment variable, so that installations will use that file.\nBy default the Python version will be \"3.10\", which can be overridden with\n`python_version`. Note that the environment variable also works if\nyou use virtual environments like `hatch`.\nNote: this does not work on Windows, and will error.\n\n```yaml\n  minimum_version:\n    runs-on: ubuntu-latest\n    steps:\n      - name: Checkout\n        uses: actions/checkout@v2\n      - name: Base Setup\n        uses: jupyterlab/maintainer-tools/.github/actions/base-setup@v1\n        with:\n          dependency_type: minimum\n      - name: Install\n        run: pip install -e \".[test]\"\n      - name: Test\n        run: pytest\n```\n\nIf you want to use your pending dependencies, you can use the following\noption, which will create a constraints file and set the `PIP_CONSTRAINT`\nenvironment variable, s",
+    "readme": "# maintainer-tools\n\n## Workflows\n\nWorkflows for use by maintainers. These should be run from your fork of this repository, with\nan [encrypted secret](https://docs.github.com/en/actions/security-guides/encrypted-secrets) called\n`ACCESS_TOKEN` that is a [personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token) with `repo` and `workflow`\nscopes.\n\n### PR Script\n\nThe PR Script Workflow allows you to make a commit against a PR as a maintainer without having\nto check out the PR locally and push the change. The manual workflow takes as its inputs a link to the PR\nand a comma-separated list of quoted commands to run. As a convenience, you can also type \"True\" for the\noption to run pre-commit against the PR to fix up any pre-commit errors.\n\n## Actions\n\n## Base Setup\n\nUse this action to consolidate setup steps and caching in your workflows. You can control the versions of Python and Node used by setting `matrix.python-version` and `matrix.node-version`, respectively.\nAn example workflow file would be:\n\n```yaml\nname: Tests\n\non:\n  push:\n    branches: [\"main\"]\n  pull_request:\n\njobs:\n  build:\n    runs-on: ubuntu-latest\n    steps:\n      - name: Checkout\n        uses: actions/checkout@v2\n      - name: Base Setup\n        uses: jupyterlab/maintainer-tools/.github/actions/base-setup@v1\n      - name: Install\n        shell: bash\n        run: pip install -e \".[test]\"\n      - name: Test\n        shell: bash\n        run: pytest\n```\n\nIf you want to use your minimum dependencies, you can use the following\noption, which will create a constraints file and set the `PIP_CONSTRAINT`\nenvironment variable, so that installations will use that file.\nBy default the Python version will be \"3.11\", which can be overridden with\n`python_version`. Note that the environment variable also works if\nyou use virtual environments like `hatch`.\nNote: this does not work on Windows, and will error.\n\n```yaml\n  minimum_version:\n    runs-on: ubuntu-latest\n    steps:\n      - name: Checkout\n        uses: actions/checkout@v2\n      - name: Base Setup\n        uses: jupyterlab/maintainer-tools/.github/actions/base-setup@v1\n        with:\n          dependency_type: minimum\n      - name: Install\n        run: pip install -e \".[test]\"\n      - name: Test\n        run: pytest\n```\n\nIf you want to use your pending dependencies, you can use the following\noption, which will create a constraints file and set the `PIP_CONSTRAINT`\nenvironment variable, s",
     "security_policy": null
   },
   "jupyterlab/plugin-playground": {
@@ -19114,14 +19130,14 @@
     "security_policy": null
   },
   "jupyterlite/xeus": {
-    "head": "cb643d5236a2a9b8dcef0740efbb9424796e48f2",
-    "n_files": 99,
+    "head": "b2d49668d0347ab4e064b814d30f88acc95b1172",
+    "n_files": 101,
     "file_types": {
       "config": 47,
       "other": 3,
       "docs": 10,
       "web": 2,
-      "code": 31,
+      "code": 33,
       "media": 2,
       "notebook": 4
     },
