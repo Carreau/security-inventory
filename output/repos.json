@@ -1,5 +1,5 @@
 {
-  "fetched_on": "2026-12-01",
+  "fetched_on": "2026-12-02",
   "orgs": [
     "binder-examples",
     "binderhub-ci-repos",
@@ -716,14 +716,6 @@
       "org": "jupyter-book",
       "name": "myst-enhancement-proposals",
       "description": "MyST Enhancement Proposals (MEPs)",
-      "is_fork": false,
-      "owner": "Jupyter Book"
-    },
-    {
-      "full_name": "jupyter-book/myst-plugins",
-      "org": "jupyter-book",
-      "name": "myst-plugins",
-      "description": "A place for community-maintained MyST plugins",
       "is_fork": false,
       "owner": "Jupyter Book"
     },

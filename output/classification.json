@@ -608,13 +608,6 @@
     "security_boundary": null,
     "model": "deepseek-v4-pro"
   },
-  "jupyter-book/myst-plugins": {
-    "rationale": "The repo contains a collection of MyST plugins in the plugins/ directory, each with .mjs files, and the README lists plugins and embed links.",
-    "kind": "package",
-    "deploys_live_service": null,
-    "security_boundary": null,
-    "model": "deepseek-v4-pro"
-  },
   "jupyter-book/myst-theme": {
     "rationale": "The repository contains NPM packages (published under @myst-theme) and React/Remix theme components for rendering MyST content, as evidenced by package.json and published packages like @myst-theme/providers.",
     "kind": "package",

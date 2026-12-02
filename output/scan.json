@@ -1432,7 +1432,7 @@
     "security_policy": null
   },
   "ipython/ipyparallel": {
-    "head": "d724f99d7e4949e116ca986ad00576bc1d86a843",
+    "head": "37fddc92a7d7476843ce4f10bc1d130ab3d1930f",
     "n_files": 305,
     "file_types": {
       "config": 42,
@@ -2786,86 +2786,11 @@
     "readme": "# MyST Enhancement Proposals\n\nA formal process for changing [the MyST Markdown Specification](https://mystmd.org/spec) and an archive of present and past proposals.\n\nSee the [MyST Enhancement Proposals Documentation](https://mep.mystmd.org).\n\n## Local development\n\nTo build this documentation locally, follow these steps:\n\n1. Install MyST (use `mamba` so that you also get `npm`):\n\n   ```\n   mamba install mystmd\n   ```\n2. Install the MEP directive plugin:\n\n   ```\n   npm install\n   ```\n3. Build the site:\n\n   ```\n   myst start\n   ```\n   ",
     "security_policy": null
   },
-  "jupyter-book/myst-plugins": {
-    "head": "7268b1a3dda2b0af57ec4f41fe79c05a78da1398",
-    "n_files": 184,
-    "file_types": {
-      "config": 28,
-      "other": 7,
-      "docs": 38,
-      "media": 9,
-      "web": 7,
-      "code": 95
-    },
-    "packages": [
-      {
-        "system": "NPM",
-        "name": "teachbooks-editor",
-        "path": "plugins/editor/src/app/package.json",
-        "in_test_or_example_folder": false
-      },
-      {
-        "system": "NPM",
-        "name": "myst-footer-plugin",
-        "path": "plugins/footer/package.json",
-        "in_test_or_example_folder": false
-      },
-      {
-        "system": "NPM",
-        "name": "@jupyter-book/myst-plugin-github-handle-links",
-        "path": "plugins/github-handle-links/package.json",
-        "in_test_or_example_folder": false
-      },
-      {
-        "system": "NPM",
-        "name": "@jupyter-book/myst-plugin-github-issue-link",
-        "path": "plugins/github-issue-link/package.json",
-        "in_test_or_example_folder": false
-      },
-      {
-        "system": "NPM",
-        "name": "@jupyter-book/myst-plugin-github-issue-table",
-        "path": "plugins/github-issue-table/package.json",
-        "in_test_or_example_folder": false
-      }
-    ],
-    "workflows": {
-      "count": 3,
-      "triggers": [
-        "push",
-        "workflow_dispatch"
-      ],
-      "secrets": [
-        "READ_ONLY_TOKEN"
-      ],
-      "publishes": [
-        "website"
-      ],
-      "pull_request_target": {}
-    },
-    "uses": [
-      "actions/checkout@v3",
-      "actions/checkout@v4",
-      "actions/checkout@v5",
-      "actions/configure-pages@v3",
-      "actions/deploy-pages@v5",
-      "actions/setup-node@v4",
-      "actions/setup-node@v5",
-      "actions/setup-python@v5",
-      "actions/upload-pages-artifact@v5",
-      "typst-community/setup-typst@v4"
-    ],
-    "images": [],
-    "build_requires": [],
-    "mentions": {},
-    "readme": "# myst-plugins\n\nThis is (as yet) a non-official repository for MyST plugins.\n\n## List of plugins\n```{searchfilter} tr:not(:first-child)\n```\n|name|functionalities|type|requirements|status|maintainer(s)|Embed link|\n|---|---|---|---|---|---|---|\n| page-last-updated | A plugin that automatically slots in the latest update date per page | transform | requires to set fetch depth in deploy.yml `fetch-depth: 0` | tested | Freek Pols | [Link](https://github.com/jupyter-book/myst-plugins/releases/download/page-last-updatedv1.1/page-last-updated.mjs) | \n| experiment-admonition | A custom admonition with its transform for converting to pdf | directive & transform | requires custom css | stable | Luuk Fröling & Freek Pols | [Link](https://github.com/jupyter-book/myst-plugins/releases/download/Admonitions/experiment-admonition.mjs) |\n| intermezzo-admonition | A custom admonition with its transform for converting to pdf | directive & transform | requires custom css | stable | Luuk Fröling & Freek Pols | [Link](https://github.com/jupyter-book/myst-plugins/releases/download/Admonitions/intermezzo-admonition.mjs) |\n| example-admonition | A custom admonition with its transform for converting to pdf | directive & transform | requires custom css | stable | Luuk Fröling & Freek Pols | [Link](https://github.com/jupyter-book/myst-plugins/releases/download/Admonitions/example-admonition.mjs) |\n| ex-and-sol-pdf | A plugin that converts exercises and solutions to numbered exercises and solutions in both LaTeX and Typst pdf | transform | |stable |Luuk Fröling & Freek Pols | [Link](https://github.com/jupyter-book/myst-plugins/releases/download/exercise-and-solution-pdf/exercise-admonition-pdf.mjs) |\n| updated-date-frontmatter | A plugin which adds the date of the last update to the top of the page | | |stable |Luuk Fröling & Freek Pols | [Link](https://github.com/jupyter-book/myst-plugins/releases/download/updated-date-frontmatter/update-date-frontmatter.mjs) |\n| iframe | A plugin that replaces iframe elements with a qr code as figure and a caption with the link so that it is accessible in pdf format | transform | | in development |Luuk Fröling & Freek Pols | [Link](https://github.com/jupyter-book/myst-plugins/releases/download/iframe-to-qr-pdf/iframe-to-qr-pdf.mjs) |\n| picsum | A plugin that adds a directive to include random images from picsum.photos | directive | | stable | Angus Hollands | - |\n| typst-conversion-support | A plugin that converts missing conversions from Latex to Ty",
-    "security_policy": null
-  },
   "jupyter-book/myst-theme": {
-    "head": "f16be6b14e7800760e48d1e54323de588bf5ea2a",
-    "n_files": 473,
+    "head": "9651d65a8dffcacdca4b1de18098fcad852e82fc",
+    "n_files": 475,
     "file_types": {
-      "docs": 76,
+      "docs": 78,
       "config": 69,
       "code": 270,
       "other": 20,
@@ -3019,10 +2944,10 @@
     "security_policy": null
   },
   "jupyter-book/mystmd": {
-    "head": "4d1e85864369c38db630076b4ff39f3ee5372a19",
-    "n_files": 1806,
+    "head": "c5cd9dfb996c54f30bf64338ba7d0f3f373da9af",
+    "n_files": 1803,
     "file_types": {
-      "docs": 476,
+      "docs": 473,
       "config": 451,
       "other": 77,
       "code": 696,
@@ -6054,14 +5979,14 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-lua": {
-    "head": "07e736d5f8c53b9484650ece380ff0bab3bc3941",
-    "n_files": 70,
+    "head": "757dc513e5d8a1e495b90ad90dfcff63cd9f0375",
+    "n_files": 74,
     "file_types": {
       "docs": 8,
       "config": 10,
       "other": 5,
       "media": 19,
-      "code": 21,
+      "code": 25,
       "web": 1,
       "notebook": 6
     },
@@ -6073,18 +5998,23 @@
         "push"
       ],
       "secrets": [],
-      "publishes": [],
+      "publishes": [
+        "website"
+      ],
       "pull_request_target": {}
     },
     "uses": [
       "actions/checkout@v4",
-      "mamba-org/setup-micromamba@v1",
-      "mamba-org/setup-micromamba@v2"
+      "actions/deploy-pages@v4",
+      "actions/download-artifact@v4",
+      "actions/upload-artifact@v4",
+      "actions/upload-pages-artifact@v3",
+      "prefix-dev/setup-pixi@v0.9.0"
     ],
     "images": [],
     "build_requires": [],
     "mentions": {},
-    "readme": "# ![xeus-lua](docs/source/xeus-lua.svg)\n\n[![Build Status](https://github.com/jupyter-xeus/xeus-lua/actions/workflows/main.yml/badge.svg)](https://github.com/jupyter-xeus/xeus-lua/actions/workflows/main.yml)\n[![Documentation Status](http://readthedocs.org/projects/xeus-lua/badge/?version=latest)](https://xeus-lua.readthedocs.io/en/latest/?badge=latest)\n[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/jupyter-xeus/xeus-lua/main?urlpath=/lab/tree/notebooks/game_of_life.ipynb)\n[![Zulip](https://img.shields.io/badge/social_chat-zulip-blue.svg)](https://jupyter.zulipchat.com/#narrow/channel/539737-Jupyter-Kernels)\n\n`xeus-lua` is a Jupyter kernel for Lua based on the native implementation of the\nJupyter protocol [xeus](https://github.com/jupyter-xeus/xeus).\n\n## Installation\n\nxeus-lua has  been packaged for the mamba (or conda) package manager.\nTo ensure that the installation works, it is preferable to install `xeus-lua` in a\nfresh environment. It is also needed to use a\n[miniforge](https://github.com/conda-forge/miniforge#mambaforge) or\n[miniconda](https://conda.io/miniconda.html) installation because with the full\n[anaconda](https://www.anaconda.com/) you may have a conflict with the `zeromq` library\nwhich is already installed in the anaconda distribution.\n\nThe safest usage is to create an environment named `xeus-lua`\n\n```bash\nmamba create -n xeus-lua\nsource activate xeus-lua\n```\n\n### Installing from conda-forge\n\nThen you can install in this environment `xeus-lua` and its dependencies\n\n```bash\nmamba install xeus-lua jupyterlab -c conda-forge\n```\n\n### Installing from source\n\nOr you can install it from the sources, you will first need to install dependencies\n\n```bash\nmamba install cmake xeus xwidgets nlohmann_json cppzmq xtl lua  jupyterlab -c conda-forge\n```\n\nThen you can compile the sources (replace `$CONDA_PREFIX` with a custom installation\nprefix if need be)\n\n```bash\nmkdir build && cd build\ncmake .. -D CMAKE_PREFIX_PATH=$CONDA_PREFIX -D CMAKE_INSTALL_PREFIX=$CONDA_PREFIX -D CMAKE_INSTALL_LIBDIR=lib\nmake && make install\n```\n\n## Trying it online\n\nTo try out xeus-lua interactively in your web browser, just click on the binder link:\n\n[![Binder](binder-logo.svg)](https://mybinder.org/v2/gh/jupyter-xeus/xeus-lua/main?urlpath=/lab/tree/notebooks/game_of_life.ipynb)\n\n## Usage\n\nLaunch the Jupyter notebook with `jupyter notebook` or Jupyter lab with `jupyter lab`\nand launch a new Python notebook by selecting the **xlua** kernel.\n\n**Code execut",
+    "readme": "# ![xeus-lua](docs/source/xeus-lua.svg)\n\n[![Build Status](https://github.com/jupyter-xeus/xeus-lua/actions/workflows/main.yml/badge.svg)](https://github.com/jupyter-xeus/xeus-lua/actions/workflows/main.yml)\n[![Documentation Status](http://readthedocs.org/projects/xeus-lua/badge/?version=latest)](https://xeus-lua.readthedocs.io/en/latest/?badge=latest)\n[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/jupyter-xeus/xeus-lua/main?urlpath=/lab/tree/notebooks/game_of_life.ipynb)\n[![Zulip](https://img.shields.io/badge/social_chat-zulip-blue.svg)](https://jupyter.zulipchat.com/#narrow/channel/539737-Jupyter-Kernels)\n\n`xeus-lua` is a Jupyter kernel for Lua based on the native implementation of the\nJupyter protocol [xeus](https://github.com/jupyter-xeus/xeus).\n\n## Installation\n\nxeus-lua has  been packaged for the mamba (or conda) package manager.\nTo ensure that the installation works, it is preferable to install `xeus-lua` in a\nfresh environment. It is also needed to use a\n[miniforge](https://github.com/conda-forge/miniforge#mambaforge) or\n[miniconda](https://conda.io/miniconda.html) installation because with the full\n[anaconda](https://www.anaconda.com/) you may have a conflict with the `zeromq` library\nwhich is already installed in the anaconda distribution.\n\nThe safest usage is to create an environment named `xeus-lua`\n\n```bash\nmamba create -n xeus-lua\nsource activate xeus-lua\n```\n\n### Installing from conda-forge\n\nThen you can install in this environment `xeus-lua` and its dependencies\n\n```bash\nmamba install xeus-lua jupyterlab -c conda-forge\n```\n\n### Installing from source\n\nThe development setup uses [pixi](https://pixi.sh). To build the kernel, install it\ninto the pixi environment and run the tests:\n\n```bash\npixi run test             # with Lua\npixi run -e luajit test   # with LuaJIT\npixi run lab              # JupyterLab with the example notebooks\n```\n\n### Building the WebAssembly kernel\n\nThe wasm kernel is built as a conda package against\n[emscripten-forge](https://prefix.dev/channels/emscripten-forge/6x) and tested with\n`xeus-tester` in node and in a headless browser:\n\n```bash\npixi run -e wasm build-wasm32\npixi run -e wasm build-wasm64\n```\n\nThe recipe lives in `recipe/`, together with the `xeus_test_*.lua` files that run\ninside the wasm kernel.\n\nTo try the wasm kernel in the browser, build a JupyterLite site with the wasm32\npackage and the example notebooks and serve it on http://localhost:8000:\n\n```bash\npixi run -e wasm build-wasm",
     "security_policy": null
   },
   "jupyter-xeus/xeus-nelson": {
@@ -7416,7 +7346,7 @@
     "security_policy": null
   },
   "jupyter/jupyter.github.io": {
-    "head": "bb042539b05cc3477412a41b3f49840e6f3e1e35",
+    "head": "66623fc00697b9a521b2bb00b11a3fe85250c952",
     "n_files": 331,
     "file_types": {
       "media": 240,
@@ -8446,7 +8376,7 @@
     "security_policy": null
   },
   "jupyter/notebook": {
-    "head": "132815e4479e620195ce311910105dd891964265",
+    "head": "6d5830760ee9eaef4440b433ee3b00833a8a8041",
     "n_files": 383,
     "file_types": {
       "config": 87,
@@ -8566,15 +8496,15 @@
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
-      "actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510",
+      "actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc",
       "actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333",
       "actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
       "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
       "actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a",
       "actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-      "astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2",
+      "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
       "dessant/lock-threads@89ae32b08ed1a541efecbab17912962a5e38981c",
-      "github/codeql-action@33d7b85da1a04171e211befe2c739303b9a4c066",
+      "github/codeql-action@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea",
       "jupyter-server/jupyter_releaser@ae340ad3f2f83e1a2f50b988050bf453b932e69a",
       "jupyterlab/maintainer-tools@21b1cac622018fd37ec13a1c8081da814e10d94e",
       "jupyterlab/maintainer-tools@b9d5c28489f8b460cef48868f303b97c20f8fe1b",
@@ -8858,7 +8788,7 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "25a8adb45d8b3a42f3fa64dd9ad66584e447aa97",
+    "head": "fe87e74c1351021505a678639d5a17718e102309",
     "n_files": 70,
     "file_types": {
       "config": 14,
@@ -9174,7 +9104,7 @@
     "security_policy": null
   },
   "jupyter/try-jupyter": {
-    "head": "f2fb32d9a4bb323821c50d707fc333b0f0ba0eec",
+    "head": "3261e5dad266cf6c579d53c18ac1743552944a3d",
     "n_files": 41,
     "file_types": {
       "other": 4,
@@ -11341,7 +11271,7 @@
     "security_policy": null
   },
   "jupyterhub/action-major-minor-tag-calculator": {
-    "head": "f93a48b0c9dfc41a8940353bd8cfb24351c5294b",
+    "head": "907fffd734898682c7f622b3d9a81821c4a2f207",
     "n_files": 21,
     "file_types": {
       "other": 5,
@@ -11548,7 +11478,7 @@
     "security_policy": null
   },
   "jupyterhub/binderhub": {
-    "head": "3af0d6a8dcbbb3bcbf19a3e8824a69d3f8b60deb",
+    "head": "092a0351d1ca51fa49614076bcff5c1374792d87",
     "n_files": 232,
     "file_types": {
       "other": 20,
@@ -12204,7 +12134,7 @@
     "security_policy": null
   },
   "jupyterhub/jupyter-server-proxy": {
-    "head": "e3258132b92e3a599925222cfe801a7c594f7262",
+    "head": "65c1c8b1424975d7e11b81236940b587c190e9ec",
     "n_files": 90,
     "file_types": {
       "other": 10,
@@ -12278,7 +12208,7 @@
     "security_policy": null
   },
   "jupyterhub/jupyterhub": {
-    "head": "3ca37442a18e7bcfc9a0f66d2759cd8313a6cff5",
+    "head": "756568fa8108d3678060e24fcf09c3c6633bed96",
     "n_files": 429,
     "file_types": {
       "other": 18,
@@ -12354,7 +12284,7 @@
     }
   },
   "jupyterhub/jupyterhub-container-images": {
-    "head": "abe942e17ca674c8d7f9304505950188f628605a",
+    "head": "feb526056d627a0622462a6319b031e71417b325",
     "n_files": 20,
     "file_types": {
       "config": 8,
@@ -12398,7 +12328,7 @@
       "docker/setup-qemu-action@v4",
       "jupyterhub/action-get-quayio-tags@v1.0.0",
       "jupyterhub/action-major-minor-tag-calculator@v4",
-      "peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1"
+      "peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1"
     ],
     "images": [],
     "build_requires": [],
@@ -12714,12 +12644,12 @@
     "security_policy": null
   },
   "jupyterhub/jupyterhub.github.io": {
-    "head": "12fcc920d1d350a6d0b0d9e87ecca115319708a7",
-    "n_files": 16,
+    "head": "67775f679908656e04e3cd5c77ad5646cdc784a8",
+    "n_files": 20,
     "file_types": {
       "config": 4,
       "other": 3,
-      "docs": 4,
+      "docs": 8,
       "media": 2,
       "code": 3
     },
@@ -12751,7 +12681,7 @@
     "security_policy": null
   },
   "jupyterhub/kerberosauthenticator": {
-    "head": "e5135b03c38846d6ec168c1a8f70f658759e4ce2",
+    "head": "df0ae81d802f34466293fcffc16c5232153865b4",
     "n_files": 37,
     "file_types": {
       "other": 8,
@@ -12785,7 +12715,7 @@
       "actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333",
       "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
       "actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-      "j178/prek-action@44924fe9ef4a6f88253c4b6b1bf11c689d3ce53d",
+      "j178/prek-action@7b101f8338a08d2bd6fdb3625e4e7692428763a3",
       "pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086"
     ],
     "images": [],
@@ -15295,13 +15225,13 @@
     "security_policy": null
   },
   "jupyterlab/jupyter-chat": {
-    "head": "f96b0e7394ddd073f3f7c7664feda53cbaa984ba",
-    "n_files": 273,
+    "head": "6d2071cd5f6cb82d816f5211e0ade7b1433279a8",
+    "n_files": 274,
     "file_types": {
       "config": 37,
       "other": 11,
       "docs": 16,
-      "code": 173,
+      "code": 174,
       "notebook": 1,
       "web": 12,
       "media": 23
@@ -15677,13 +15607,13 @@
     "security_policy": null
   },
   "jupyterlab/jupyterlab": {
-    "head": "60acbdce09e2c7f513594dab2b1cc53544e00c30",
-    "n_files": 3149,
+    "head": "47d9999820cb45bced17fdc8284585aa80820e4f",
+    "n_files": 3153,
     "file_types": {
-      "config": 605,
+      "config": 607,
       "other": 24,
       "docs": 186,
-      "code": 1420,
+      "code": 1422,
       "web": 259,
       "media": 620,
       "notebook": 35
@@ -16381,7 +16311,7 @@
       }
     ],
     "workflows": {
-      "count": 29,
+      "count": 30,
       "triggers": [
         "issue_comment",
         "pull_request",
@@ -16406,7 +16336,7 @@
       "pull_request_target": {
         ".github/workflows/auto_author_assign.yml": true,
         ".github/workflows/enforce-label.yml": true,
-        ".github/workflows/labeler.yml": false
+        ".github/workflows/labeler.yml": true
       },
       "disabled": []
     },
@@ -18126,7 +18056,7 @@
     }
   },
   "jupyterlite/cockle": {
-    "head": "3ec2814639064d9cfe0db50dcd7f95ac3d78cbbd",
+    "head": "fc6d08c88a35cb74726649e266f456b6c304a4a5",
     "n_files": 278,
     "file_types": {
       "config": 24,
@@ -18417,14 +18347,14 @@
     "security_policy": null
   },
   "jupyterlite/jupyterlite": {
-    "head": "bc0c6fe5afe30dbfc5ae9ee13f5e0e91175b4db6",
-    "n_files": 509,
+    "head": "9e837d343c4634f389486807a54fbbd6262277ba",
+    "n_files": 506,
     "file_types": {
       "config": 94,
       "docs": 71,
       "other": 14,
       "code": 168,
-      "media": 80,
+      "media": 77,
       "notebook": 43,
       "web": 37,
       "data": 2
