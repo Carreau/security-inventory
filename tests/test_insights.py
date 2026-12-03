@@ -210,3 +210,11 @@ def test_a_topic_can_link_each_organization_of_its_table_by_organization():
         "[settings](https://github.com/organizations/o/settings)",
     )
     assert "settings" not in insights.topic_group_table(data, {"id": "t"}, "organization").header
+
+
+def test_the_json_of_a_topic_has_what_jupyter_org_reads():
+    data = insights.Data()
+    topic = insights.topic_json(data, data.topics[0])
+    assert topic.keys() >= {"updated"}
+    assert topic["repos"][0].keys() >= {"repo", "owner", "done", "partial", "evidence", "commit", "downloads"}
+    assert topic["history"][0].keys() >= {"date", "in scope", "done", "partial", "missing"}
