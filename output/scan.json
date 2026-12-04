@@ -1256,10 +1256,9 @@
     "security_policy": null
   },
   "ipython/.github": {
-    "head": "57adc482f9bd9f774151a01683f258a6633f624c",
-    "n_files": 3,
+    "head": "e398cd69baa2b11ef1cbd3f88b0271c60d76325c",
+    "n_files": 2,
     "file_types": {
-      "config": 1,
       "docs": 2
     },
     "packages": [],
@@ -1496,7 +1495,7 @@
     "security_policy": null
   },
   "ipython/ipython": {
-    "head": "3804fa83aff26219cea20920ac9082bc98b9a9be",
+    "head": "65fa4887fa7ae76f87c958202f57b01d635aed61",
     "n_files": 511,
     "file_types": {
       "other": 18,
@@ -1540,9 +1539,9 @@
       "actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
       "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
-      "astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2",
+      "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
       "codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5",
-      "github/codeql-action@9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
+      "github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934",
       "pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086",
       "scientific-python/upload-nightly-action@5a74a2a4ec19d7ab8b5317c1cdd356c150d92cd0",
       "zulip/github-actions-zulip@f675f2b4eb2a95fae974215476dcb7ad8dfeff6b"
@@ -1588,11 +1587,11 @@
     "security_policy": null
   },
   "ipython/ipython-pygments-lexers": {
-    "head": "50791e25b02ebbdc8a13f2bbaf4b1cbea93f82a7",
-    "n_files": 8,
+    "head": "80e13a5ff8397da8beb3f74a4cf78611b9c6f664",
+    "n_files": 12,
     "file_types": {
-      "config": 3,
-      "other": 2,
+      "config": 6,
+      "other": 3,
       "docs": 1,
       "code": 2
     },
@@ -1605,10 +1604,11 @@
       }
     ],
     "workflows": {
-      "count": 1,
+      "count": 4,
       "triggers": [
         "pull_request",
         "push",
+        "workflow_call",
         "workflow_dispatch"
       ],
       "secrets": [],
@@ -1618,16 +1618,25 @@
       "pull_request_target": {}
     },
     "uses": [
-      "actions/cache@v4",
-      "actions/checkout@v4",
-      "actions/setup-python@v6",
-      "pypa/gh-action-pypi-publish@release/v1"
+      "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+      "actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333",
+      "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+      "actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+      "pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086",
+      "zizmorcore/zizmor-action@85b2b9fb8e3325e7a23d7d0a9d7ba5ae0f999e3e"
     ],
     "images": [],
     "build_requires": [
       "flit_core"
     ],
-    "mentions": {},
+    "mentions": {
+      "zizmor": [
+        ".github/workflows/zizmor.yml"
+      ],
+      "zizmor-action": [
+        ".github/workflows/zizmor.yml"
+      ]
+    },
     "readme": "A [Pygments](https://pygments.org/) plugin for IPython code & console sessions\n\n[IPython](https://ipython.org/) is an interactive Python shell. Among other features,\nit adds some special convenience syntax, including `%magics`, `!shell commands`\nand `help?`. This package contains lexers for these, to use with the Pygments syntax\nhighlighting package.\n\n- The `ipython` lexer should be used where only input code is highlighted\n- The `ipythonconsole` lexer works for an IPython session, including code,\n  prompts, output and tracebacks.\n\nThese lexers were previously part of IPython itself (in `IPython.lib.lexers`),\nbut have now been moved to a separate package.\n",
     "security_policy": null
   },
@@ -1703,7 +1712,7 @@
     "security_policy": null
   },
   "ipython/matplotlib-inline": {
-    "head": "072bcb1d0028a324fb43717c05f7fbd05ed5df2a",
+    "head": "304a57caf39687137c2cc3b4dda3b1367da086d9",
     "n_files": 17,
     "file_types": {
       "config": 6,
@@ -1735,8 +1744,8 @@
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
       "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
-      "astral-sh/setup-uv@07a047e608db84b3d8c06cd9a7c7dcc9c355c18e",
-      "github/codeql-action@9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
+      "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
+      "github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934",
       "pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086"
     ],
     "images": [],
@@ -2787,13 +2796,13 @@
     "security_policy": null
   },
   "jupyter-book/myst-theme": {
-    "head": "9651d65a8dffcacdca4b1de18098fcad852e82fc",
-    "n_files": 475,
+    "head": "4b0c7896992aba9d662a2b5564fe0767b9643e2a",
+    "n_files": 474,
     "file_types": {
       "docs": 78,
-      "config": 69,
+      "config": 70,
       "code": 270,
-      "other": 20,
+      "other": 18,
       "media": 4,
       "data": 2,
       "web": 32
@@ -2933,7 +2942,7 @@
       "actions/setup-node@v4",
       "actions/setup-python@v5",
       "berkeley-cdss/myst-a11y@v1",
-      "changesets/action@v1",
+      "changesets/action@v2",
       "oven-sh/setup-bun@v2",
       "softprops/action-gh-release@v2"
     ],
@@ -3571,11 +3580,11 @@
     "security_policy": null
   },
   "jupyter-governance/funding-proposals": {
-    "head": "a991e042fc2264464ab5a2568ff2c5b365e16f27",
-    "n_files": 59,
+    "head": "d04977e0721e5863d090501a88b56afad188dc56",
+    "n_files": 65,
     "file_types": {
-      "docs": 40,
-      "config": 14,
+      "docs": 41,
+      "config": 19,
       "other": 1,
       "media": 3,
       "code": 1
@@ -3900,7 +3909,7 @@
     "security_policy": null
   },
   "jupyter-server/gateway_provisioners": {
-    "head": "2d478cfd0583c6617b1f2b3240bbfd4034fa53b2",
+    "head": "43c44cf4b6e58c191fead798248c07fe8b4730e8",
     "n_files": 160,
     "file_types": {
       "other": 12,
@@ -4086,7 +4095,7 @@
     "security_policy": null
   },
   "jupyter-server/jupyter_releaser": {
-    "head": "ae340ad3f2f83e1a2f50b988050bf453b932e69a",
+    "head": "a4bf7f37616a78f38a84a7db62d2af7e6a27ce67",
     "n_files": 88,
     "file_types": {
       "config": 24,
@@ -5626,7 +5635,7 @@
     "security_policy": null
   },
   "jupyter-xeus/cpp-terminal": {
-    "head": "9e685fb0997a22855675ebb9369336f17f28b9a7",
+    "head": "9f8a542ccd43f21946763318175461a76208af44",
     "n_files": 144,
     "file_types": {
       "other": 9,
@@ -5658,7 +5667,7 @@
       "ammaraskar/gcc-problem-matcher@master",
       "ammaraskar/msvc-problem-matcher@master",
       "cpp-linter/cpp-linter-action@v2",
-      "github/codeql-action@v4.39.3",
+      "github/codeql-action@v4.39.5",
       "ilammy/msvc-dev-cmd@v1.13.0",
       "lukka/get-cmake@latest",
       "mamba-org/setup-micromamba@v3.2.1",
@@ -6094,7 +6103,7 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-python": {
-    "head": "8495f639c7c6295e260edc0e1f5abb039f13ae60",
+    "head": "40f92161aa1135d95ca54a0a58cdc20910b879b3",
     "n_files": 101,
     "file_types": {
       "config": 14,
@@ -6230,14 +6239,14 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-r": {
-    "head": "33475c0b3f3bb2779ecba9c31548ecd236ea99a8",
-    "n_files": 85,
+    "head": "93161db36c3e1bcc607f6271fd83c75193dc5524",
+    "n_files": 83,
     "file_types": {
       "docs": 11,
       "config": 13,
-      "other": 24,
+      "other": 23,
       "media": 8,
-      "code": 27,
+      "code": 26,
       "web": 1,
       "notebook": 1
     },
@@ -6266,7 +6275,7 @@
     "images": [],
     "build_requires": [],
     "mentions": {},
-    "readme": "# ![xeus-r](docs/source/xeus-logo.svg)\n\n[![Build Status](https://github.com/jupyter-xeus/xeus-r/actions/workflows/main.yml/badge.svg)](https://github.com/jupyter-xeus/xeus-r/actions/workflows/main.yml)\n[![Documentation Status](http://readthedocs.org/projects/xeus-r/badge/?version=latest)](https://xeus-r.readthedocs.io/en/latest/?badge=latest)\n[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/jupyter-xeus/xeus-r/main?urlpath=/lab/tree/notebooks/xeus-r.ipynb)\n[![lite-badge](https://jupyterlite.rtfd.io/en/latest/_static/badge.svg)](https://jupyter-xeus.github.io/xeus-r/)\n[![R-CMD-check](https://github.com/jupyter-xeus/xeus-r/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/jupyter-xeus/xeus-r/actions/workflows/R-CMD-check.yaml)\n[![Zulip](https://img.shields.io/badge/social_chat-zulip-blue.svg)](https://jupyter.zulipchat.com/#narrow/channel/539737-Jupyter-Kernels)\n\n`xeus-r` is a Jupyter kernel for the R programming language.\n\n## Installation\n\nxeus-r has been packaged for the mamba package manager on the Linux, Windows, and OS X platforms.\n\n### Installation with mamba or conda\n\nThe safest usage is to create an environment named `xeus-r`\n\n```bash\nmamba create -n xeus-r\nmamba activate xeus-r\n```\n\nThen you can install in this environment `xeus-r` and its dependencies\n\n```\nmamba install xeus-r -c conda-forge\n```\n\n### Installing from source\n\nXeus-r can be built from sources. We recommend using mamba to create a development environment with all the required dependencies:\n\n```bash\nmamba env create -f environment-dev.yml\nmamba activate xeus-r\n```\n\nThen you can compile and install `xeus-r`\n\n```bash\nmkdir build && cd build\ncmake .. -D CMAKE_PREFIX_PATH=$CONDA_PREFIX -D CMAKE_INSTALL_PREFIX=$CONDA_PREFIX -D CMAKE_INSTALL_LIBDIR=lib\nmake && make install\n```\n\n## Trying it online\n\nTo try out xeus-r interactively in your web browser, just click on the Binder link.\n\n[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/jupyter-xeus/xeus-r/main?urlpath=/lab/tree/notebooks/xeus-r.ipynb)\n\nTo use a WebAssembly build of xeus-r in JupyterLite, follow the link.\n\n[![lite-badge](https://jupyterlite.rtfd.io/en/latest/_static/badge.svg)](https://jupyter-xeus.github.io/xeus-r/)\n\n## Documentation\n\nTo get started with using `xeus-r`, check out the full documentation\n\nhttp://xeus-r.readthedocs.io\n\n## Contributing\n\nSee [CONTRIBUTING.md](./CONTRIBUTING.md) to know how to contribute and set up a\ndevelopment environment.\n\n## Licens",
+    "readme": "# ![xeus-r](docs/source/xeus-logo.svg)\n\n[![Build Status](https://github.com/jupyter-xeus/xeus-r/actions/workflows/main.yml/badge.svg)](https://github.com/jupyter-xeus/xeus-r/actions/workflows/main.yml)\n[![Documentation Status](http://readthedocs.org/projects/xeus-r/badge/?version=latest)](https://xeus-r.readthedocs.io/en/latest/?badge=latest)\n[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/jupyter-xeus/xeus-r/main?urlpath=/lab/tree/notebooks/xeus-r.ipynb)\n[![lite-badge](https://jupyterlite.rtfd.io/en/latest/_static/badge.svg)](https://jupyter-xeus.github.io/xeus-r/)\n[![R-CMD-check](https://github.com/jupyter-xeus/xeus-r/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/jupyter-xeus/xeus-r/actions/workflows/R-CMD-check.yaml)\n[![Zulip](https://img.shields.io/badge/social_chat-zulip-blue.svg)](https://jupyter.zulipchat.com/#narrow/channel/539737-Jupyter-Kernels)\n\n`xeus-r` is a Jupyter kernel for the R programming language.\n\n## Installation\n\nxeus-r has been packaged for the mamba package manager on the Linux, Windows, and OS X platforms.\n\n### Installation with mamba or conda\n\nThe safest usage is to create an environment named `xeus-r`\n\n```bash\nmamba create -n xeus-r\nmamba activate xeus-r\n```\n\nThen you can install in this environment `xeus-r` and its dependencies\n\n```\nmamba install xeus-r -c conda-forge\n```\n\n### Installing from source\n\nXeus-r can be built from sources. We recommend using mamba to create a development environment with all the required dependencies:\n\n```bash\nmamba env create -f environment-dev.yml\nmamba activate xeus-r\n```\n\nThen you can compile and install `xeus-r`\n\n```bash\ncmake -S . -B build \\\n    -DCMAKE_PREFIX_PATH=\"$CONDA_PREFIX\" \\\n    -DCMAKE_INSTALL_PREFIX=\"$CONDA_PREFIX\" \\\n    -DCMAKE_INSTALL_LIBDIR=lib\n\ncmake --build build --parallel\ncmake --install build\n```\n\n## Trying it online\n\nTo try out xeus-r interactively in your web browser, just click on the Binder link.\n\n[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/jupyter-xeus/xeus-r/main?urlpath=/lab/tree/notebooks/xeus-r.ipynb)\n\nTo use a WebAssembly build of xeus-r in JupyterLite, follow the link.\n\n[![lite-badge](https://jupyterlite.rtfd.io/en/latest/_static/badge.svg)](https://jupyter-xeus.github.io/xeus-r/)\n\n## Documentation\n\nTo get started with using `xeus-r`, check out the full documentation\n\nhttp://xeus-r.readthedocs.io\n\n## Contributing\n\nSee [CONTRIBUTING.md](./CONTRIBUTING.md) to know how to contribute and set u",
     "security_policy": null
   },
   "jupyter-xeus/xeus-sql": {
@@ -6718,11 +6727,11 @@
     "security_policy": null
   },
   "jupyter/community-committee": {
-    "head": "8ffeaded9a652df5f3a24a25484f90c8fb543679",
-    "n_files": 50,
+    "head": "56359bc1f85abe597b17540eb8ffd9ced69af58f",
+    "n_files": 54,
     "file_types": {
       "other": 3,
-      "docs": 39,
+      "docs": 43,
       "config": 7,
       "web": 1
     },
@@ -6866,7 +6875,7 @@
     "security_policy": null
   },
   "jupyter/docker-stacks": {
-    "head": "da72cd141e193ab8a50075e2abfa3d9b5736e7f1",
+    "head": "e5bcd4a39625c189ede78ce82b6be1e6c7b96110",
     "n_files": 312,
     "file_types": {
       "other": 59,
@@ -6921,7 +6930,7 @@
         ".pre-commit-config.yaml"
       ]
     },
-    "readme": "# Jupyter Docker Stacks\n\n[![GitHub Actions badge](https://github.com/jupyter/docker-stacks/actions/workflows/docker.yml/badge.svg)](https://github.com/jupyter/docker-stacks/actions/workflows/docker.yml?query=branch%3Amain \"Docker images build status\")\n[![Read the Docs badge](https://img.shields.io/readthedocs/jupyter-docker-stacks.svg)](https://jupyter-docker-stacks.readthedocs.io/en/latest/ \"Documentation build status\")\n[![pre-commit.ci status](https://results.pre-commit.ci/badge/github/jupyter/docker-stacks/main.svg)](https://results.pre-commit.ci/latest/github/jupyter/docker-stacks/main \"pre-commit.ci build status\")\n[![Discourse badge](https://img.shields.io/discourse/users.svg?color=%23f37626&server=https%3A%2F%2Fdiscourse.jupyter.org)](https://discourse.jupyter.org/ \"Jupyter Discourse Forum\")\n[![Binder badge](https://static.mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/jupyter/docker-stacks/main?urlpath=lab/tree/README.ipynb \"Launch a quay.io/jupyter/base-notebook container on mybinder.org\")\n[![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black \"Black code formatter\")\n[![OpenSSF Scorecard](https://img.shields.io/ossf-scorecard/github.com/jupyter/docker-stacks?label=openssf+scorecard)](https://scorecard.dev/viewer/?uri=github.com/jupyter/docker-stacks \"OpenSSF Scorecard\")\n[![License badge](https://img.shields.io/badge/License-BSD%203--Clause-blue.svg)](https://opensource.org/license/BSD-3-Clause \"Modified BSD License\")\n\nJupyter Docker Stacks are a set of ready-to-run [Docker images](https://quay.io/organization/jupyter) containing Jupyter applications and interactive computing tools.\nYou can use a stack image to do any of the following (and more):\n\n- Start a personal Jupyter Server with the JupyterLab frontend (default)\n- Run JupyterLab for a team using JupyterHub\n- Start a personal Jupyter Server with the Jupyter Notebook frontend in a local Docker container\n- Write your own project Dockerfile\n\n## Quick Start\n\nYou can [try the quay.io/jupyter/base-notebook image](https://mybinder.org/v2/gh/jupyter/docker-stacks/main?urlpath=lab/tree/README.ipynb) on <https://mybinder.org>.\nOtherwise, the examples below may help you get started if you [have Docker installed](https://docs.docker.com/get-started/get-docker/),\nknow [which Docker image](https://jupyter-docker-stacks.readthedocs.io/en/latest/using/selecting.html) you want to use, and want to launch a single Jupyter Application in a contain",
+    "readme": "# Jupyter Docker Stacks\n\n[![GitHub Actions badge](https://github.com/jupyter/docker-stacks/actions/workflows/docker.yml/badge.svg)](https://github.com/jupyter/docker-stacks/actions/workflows/docker.yml?query=branch%3Amain \"Docker images build status\")\n[![Read the Docs badge](https://img.shields.io/readthedocs/jupyter-docker-stacks.svg)](https://jupyter-docker-stacks.readthedocs.io/en/latest/ \"Documentation build status\")\n[![pre-commit.ci status](https://results.pre-commit.ci/badge/github/jupyter/docker-stacks/main.svg)](https://results.pre-commit.ci/latest/github/jupyter/docker-stacks/main \"pre-commit.ci build status\")\n[![Discourse badge](https://img.shields.io/discourse/users.svg?color=%23f37626&server=https%3A%2F%2Fdiscourse.jupyter.org)](https://discourse.jupyter.org/ \"Jupyter Discourse Forum\")\n[![Binder badge](https://static.mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/jupyter/docker-stacks/main?urlpath=lab/tree/README.ipynb \"Launch a quay.io/jupyter/base-notebook container on mybinder.org\")\n[![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black \"Black code formatter\")\n[![OpenSSF Scorecard](https://img.shields.io/ossf-scorecard/github.com/jupyter/docker-stacks?label=openssf+scorecard)](https://scorecard.dev/viewer/?uri=github.com/jupyter/docker-stacks \"OpenSSF Scorecard\")\n[![License badge](https://img.shields.io/badge/License-BSD%203--Clause-blue.svg)](https://opensource.org/license/BSD-3-Clause \"Modified BSD License\")\n\nJupyter Docker Stacks are a set of ready-to-run [Docker images](https://quay.io/organization/jupyter) containing Jupyter applications and interactive computing tools.\nYou can use a stack image to do any of the following (and more):\n\n- Start a personal Jupyter Server with the JupyterLab frontend (default)\n- Run JupyterLab for a team using JupyterHub\n- Start a personal Jupyter Server with the Jupyter Notebook frontend in a local Docker container\n- Write your own project Dockerfile\n\n## Quick Start\n\nYou can [try the quay.io/jupyter/base-notebook image](https://mybinder.org/v2/gh/jupyter/docker-stacks/main?urlpath=lab/tree/README.ipynb) on <https://mybinder.org>.\nOtherwise, the examples below may help you get started if you [have Docker installed](https://docs.docker.com/get-docker/),\nknow [which Docker image](https://jupyter-docker-stacks.readthedocs.io/en/latest/using/selecting.html) you want to use, and want to launch a single Jupyter Application in a container.\n\nThe [Us",
     "security_policy": {
       "path": "SECURITY.md",
       "emails": []
@@ -8376,7 +8385,7 @@
     "security_policy": null
   },
   "jupyter/notebook": {
-    "head": "6d5830760ee9eaef4440b433ee3b00833a8a8041",
+    "head": "154edfe9f1fb6a9b71d4133962021778aacfc1a9",
     "n_files": 383,
     "file_types": {
       "config": 87,
@@ -8788,7 +8797,7 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "fe87e74c1351021505a678639d5a17718e102309",
+    "head": "247be7abbfed129a621840e4811b4da460776e37",
     "n_files": 70,
     "file_types": {
       "config": 14,
@@ -9938,117 +9947,6 @@
     "readme": "# JupyterCon 2020 Website\n\n## Build Setup\n\n``` bash\n# install dependencies\n$ npm install\n\n# serve with hot reload at localhost:3000\n$ npm run dev\n\n# build for production and launch server\n$ npm run build\n$ npm run start\n\n# generate static project\n$ npm run generate\n```\n\nFor detailed explanation on how things work, check out [Nuxt.js docs](https://nuxtjs.org).\n\n# Previews\n\n- https://jupytercon.com\n- https://jupytercon.github.io/jupytercon2020-website/\n",
     "security_policy": null
   },
-  "jupytercon/jupytercon2025-developingextensions": {
-    "head": "cd76a2db4952f5179b14096bff7366f067cdb3ab",
-    "n_files": 30,
-    "file_types": {
-      "other": 4,
-      "config": 7,
-      "docs": 13,
-      "media": 5,
-      "web": 1
-    },
-    "packages": [],
-    "workflows": {
-      "count": 2,
-      "triggers": [
-        "pull_request_target",
-        "push",
-        "workflow_dispatch"
-      ],
-      "secrets": [],
-      "publishes": [
-        "website"
-      ],
-      "pull_request_target": {
-        ".github/workflows/pr-rtd-link.yml": false
-      },
-      "disabled": []
-    },
-    "uses": [
-      "actions/checkout@v4",
-      "actions/deploy-pages@v4",
-      "actions/upload-pages-artifact@v3",
-      "prefix-dev/setup-pixi@v0.8.8",
-      "readthedocs/actions@v1"
-    ],
-    "images": [],
-    "build_requires": [],
-    "mentions": {
-      "pre-commit": [
-        ".pre-commit-config.yaml"
-      ]
-    },
-    "readme": "# JupyterCon 2025 Workshop: Extension Development for Everyone!\n\n\n## Contributing\n\nThis repository uses [`pixi`](https://pixi.sh) (at least for now) for managing\ndependencies and tasks.\nTo start up a website preview server, run `pixi run preview`.\n\n\n### Checks\n\nThis repository uses [`pre-commit`](https://pre-commit.com/) for quality checks.\nTo initialize `pre-commit` on this repo:\n\n```\npre-commit install\n```\n\nYou only need to do this once!\n\n\n### Writing: quality, voice, style, formatting, andragogy, ?\n\nReference [diataxis](https://diataxis.fr/) for quality guidance.\n\nUnderstand your audience. Which of the\n[four kinds of documentation](https://diataxis.fr/start-here/#the-four-kinds-of-documentation)\nare you writing?\n\n* [Learning-oriented tutorial](https://diataxis.fr/tutorials/)\n* [Understanding-oriented explanation](https://diataxis.fr/explanation/)\n",
-    "security_policy": null
-  },
-  "jupytercon/jupytercon2025-developingextensions-demo": {
-    "head": "6df5e9939ee090b3760e511a33371a26c66b721d",
-    "n_files": 53,
-    "file_types": {
-      "config": 19,
-      "other": 4,
-      "docs": 7,
-      "code": 17,
-      "media": 4,
-      "web": 2
-    },
-    "packages": [
-      {
-        "system": "NPM",
-        "name": "jupytercon2025-extension-workshop",
-        "path": "package.json",
-        "in_test_or_example_folder": false
-      },
-      {
-        "system": "PYPI",
-        "name": "jupytercon2025_extension_workshop",
-        "path": "pyproject.toml",
-        "in_test_or_example_folder": false
-      }
-    ],
-    "workflows": {
-      "count": 7,
-      "triggers": [
-        "issue_comment",
-        "pull_request",
-        "pull_request_target",
-        "push",
-        "workflow_dispatch"
-      ],
-      "secrets": [
-        "APP_PRIVATE_KEY",
-        "NPM_TOKEN"
-      ],
-      "publishes": [
-        "npm",
-        "jupyter_releaser"
-      ],
-      "pull_request_target": {
-        ".github/workflows/binder-on-pr.yml": false
-      },
-      "disabled": []
-    },
-    "uses": [
-      "actions/cache@v4",
-      "actions/checkout@v4",
-      "actions/create-github-app-token@v1",
-      "actions/download-artifact@v4",
-      "actions/setup-python@v5",
-      "actions/upload-artifact@v4",
-      "jupyter-server/jupyter_releaser@v2",
-      "jupyterlab/maintainer-tools@v1"
-    ],
-    "images": [],
-    "build_requires": [
-      "hatch-nodejs-version",
-      "hatchling",
-      "jupyterlab"
-    ],
-    "mentions": {},
-    "readme": "# jupytercon2025_extension_workshop\n\n[![Github Actions Status](https://github.com/jupytercon/jupytercon2025-developingextensions-demo/workflows/Build/badge.svg)](https://github.com/jupytercon/jupytercon2025-developingextensions-demo/actions/workflows/build.yml)\n[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/jupytercon/jupytercon2025-developingextensions-demo/main?urlpath=lab)\n\n\nA JupyterLab extension that displays a random image and caption.\n\nThis extension is composed of a Python package named `jupytercon2025_extension_workshop`\nfor the server extension and a NPM package named `jupytercon2025-extension-workshop`\nfor the frontend extension.\n\n## Requirements\n\n- JupyterLab >= 4.0.0\n\n## Install\n\nTo install the extension, execute:\n\n```bash\npip install jupytercon2025_extension_workshop\n```\n\n## Uninstall\n\nTo remove the extension, execute:\n\n```bash\npip uninstall jupytercon2025_extension_workshop\n```\n\n## Troubleshoot\n\nIf you are seeing the frontend extension, but it is not working, check\nthat the server extension is enabled:\n\n```bash\njupyter server extension list\n```\n\nIf the server extension is installed and enabled, but you are not seeing\nthe frontend extension, check the frontend extension is installed:\n\n```bash\njupyter labextension list\n```\n\n## Contributing\n\n### Development install\n\nNote: You will need NodeJS to build the extension package.\n\nThe `jlpm` command is JupyterLab's pinned version of\n[yarn](https://yarnpkg.com/) that is installed with JupyterLab. You may use\n`yarn` or `npm` in lieu of `jlpm` below.\n\n```bash\n# Clone the repo to your local environment\n# Change directory to the jupytercon2025_extension_workshop directory\n\n# Set up a virtual environment and install package in development mode\npython -m venv .venv\nsource .venv/bin/activate\npip install --editable \".[dev,test]\"\n\n# Link your development version of the extension with JupyterLab\njupyter labextension develop . --overwrite\n# Server extension must be manually installed in develop mode\njupyter server extension enable jupytercon2025_extension_workshop\n\n# Rebuild extension Typescript source after making changes\n# IMPORTANT: Unlike the steps above which are performed only once, do this step\n# every time you make a change.\njlpm build\n```\n\nYou can watch the source directory and run JupyterLab at the same time in different terminals to watch for changes in the extension's source and automatically rebuild the extension.\n\n```bash\n# Watch the source directory in one terminal, au",
-    "security_policy": null
-  },
   "jupytercon/tutorial2020": {
     "head": "ed56a9570f7655578ddf42c37185926304a06162",
     "n_files": 11,
@@ -11097,10 +10995,10 @@
     "security_policy": null
   },
   "jupyterhub/.github": {
-    "head": "1ce38bf4a1d1480cbb16c0d7180ef8bb7fca0493",
-    "n_files": 10,
+    "head": "f12ab68d0ac7e98a97c6d25cf73b4c8738a18b33",
+    "n_files": 11,
     "file_types": {
-      "docs": 5,
+      "docs": 6,
       "config": 3,
       "media": 2
     },
@@ -11120,7 +11018,7 @@
     "security_policy": null
   },
   "jupyterhub/action-get-quayio-tags": {
-    "head": "01fab5552af5bf73c7c03d6cf9a3f6feb69a4f0c",
+    "head": "e74b6facf42391be49cb1a36f18eaf37118b4c23",
     "n_files": 30,
     "file_types": {
       "other": 6,
@@ -11143,7 +11041,7 @@
     "uses": [
       "actions/checkout@v7.0.1",
       "actions/setup-node@v7.1.0",
-      "github/codeql-action@v4.39.3",
+      "github/codeql-action@v4.39.5",
       "stefanzweifel/git-auto-commit-action@d0b01107b5db882071f96de5dd4b54961ea93f4c",
       "super-linter/super-linter@2da136927bd4a73596db63044b504547c62cb854"
     ],
@@ -11623,7 +11521,7 @@
     "security_policy": null
   },
   "jupyterhub/configurable-http-proxy": {
-    "head": "60697a8adf2d7a7b39f9dfcef339143fe39f127e",
+    "head": "ef7b279fbc1e76f914db9710801e5c6ec05e442c",
     "n_files": 42,
     "file_types": {
       "other": 9,
@@ -12208,7 +12106,7 @@
     "security_policy": null
   },
   "jupyterhub/jupyterhub": {
-    "head": "756568fa8108d3678060e24fcf09c3c6633bed96",
+    "head": "bfc912d0f6a2fd2ce5615a8398a7d63bcdd2d0a6",
     "n_files": 429,
     "file_types": {
       "other": 18,
@@ -12915,7 +12813,7 @@
     "security_policy": null
   },
   "jupyterhub/mybinder.org-deploy": {
-    "head": "7a178d2e3243a9ec542c493a66ec3f752ac25bd4",
+    "head": "ae2ee385edc431de5323fce063cd055a02b25c27",
     "n_files": 315,
     "file_types": {
       "other": 42,
@@ -14986,12 +14884,12 @@
     "security_policy": null
   },
   "jupyterlab/jupyter-ai": {
-    "head": "3c952fdd8773b97fdcf0abbed49aab6fc0b982dc",
-    "n_files": 209,
+    "head": "63c2e541c87317720eaeb42cb94162bff8947074",
+    "n_files": 207,
     "file_types": {
       "other": 21,
       "docs": 47,
-      "config": 19,
+      "config": 17,
       "code": 25,
       "media": 93,
       "web": 4
@@ -15225,13 +15123,13 @@
     "security_policy": null
   },
   "jupyterlab/jupyter-chat": {
-    "head": "6d2071cd5f6cb82d816f5211e0ade7b1433279a8",
-    "n_files": 274,
+    "head": "d0afd52f9b1dc2d52dbe68b3ac989e341fee37c2",
+    "n_files": 275,
     "file_types": {
       "config": 37,
       "other": 11,
       "docs": 16,
-      "code": 174,
+      "code": 175,
       "notebook": 1,
       "web": 12,
       "media": 23
@@ -15607,13 +15505,13 @@
     "security_policy": null
   },
   "jupyterlab/jupyterlab": {
-    "head": "47d9999820cb45bced17fdc8284585aa80820e4f",
-    "n_files": 3153,
+    "head": "ad39d6c4aa43fc841c361aace3e60e5e6154bd2d",
+    "n_files": 3157,
     "file_types": {
       "config": 607,
       "other": 24,
       "docs": 186,
-      "code": 1422,
+      "code": 1426,
       "web": 259,
       "media": 620,
       "notebook": 35
@@ -16335,7 +16233,6 @@
       ],
       "pull_request_target": {
         ".github/workflows/auto_author_assign.yml": true,
-        ".github/workflows/enforce-label.yml": true,
         ".github/workflows/labeler.yml": true
       },
       "disabled": []
@@ -16354,7 +16251,7 @@
       "astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884",
       "dessant/lock-threads@89ae32b08ed1a541efecbab17912962a5e38981c",
       "github/codeql-action@6f2ac81f5cd81fe351a197ba0b00d91d03cd2aee",
-      "jupyter-server/jupyter_releaser@22aa25e85d4813f996f30ba5ba8a9a82be495a94",
+      "jupyter-server/jupyter_releaser@5c607487b0b2e92907dc1a7eed0ac97aa0a9c482",
       "jupyterlab/maintainer-tools@7fdff066fd26a47fabe44e7f91fcc5f659e0b792",
       "toshimaru/auto-author-assign@a78a94b219445cece8ccf0d45fec60af449f212a"
     ],
@@ -17122,7 +17019,7 @@
     "security_policy": null
   },
   "jupyterlab/language-packs": {
-    "head": "99c095572bce88d030ca17e8e4a21f5c94b12794",
+    "head": "ef5babe21b34fca5500a2f47f7ed183383b8c009",
     "n_files": 832,
     "file_types": {
       "docs": 101,
@@ -17341,7 +17238,7 @@
       "actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333",
       "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
       "actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-      "crowdin/github-action@959dc74ac104447731cba99a016f85d0ae719788",
+      "crowdin/github-action@d651c77756acbe11a31d77a6fb79d8a239e1e05a",
       "pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086"
     ],
     "images": [],
@@ -17520,7 +17417,7 @@
     "security_policy": null
   },
   "jupyterlab/maintainer-tools": {
-    "head": "7fdff066fd26a47fabe44e7f91fcc5f659e0b792",
+    "head": "2b4d40a6d921e4b87a78ccefefd3f50d23293b8b",
     "n_files": 38,
     "file_types": {
       "config": 27,
@@ -18056,15 +17953,15 @@
     }
   },
   "jupyterlite/cockle": {
-    "head": "fc6d08c88a35cb74726649e266f456b6c304a4a5",
-    "n_files": 278,
+    "head": "1f8f71d03da8e8245e20bbc9b00da1e4c00eae28",
+    "n_files": 289,
     "file_types": {
       "config": 24,
-      "other": 5,
-      "docs": 6,
+      "other": 7,
+      "docs": 7,
       "media": 3,
       "web": 4,
-      "code": 236
+      "code": 244
     },
     "packages": [
       {
@@ -18115,7 +18012,7 @@
     "security_policy": null
   },
   "jupyterlite/demo": {
-    "head": "0b56844ad3965ecfc201eaa59de45831eed44334",
+    "head": "a21d402b04d3cc70e8781c8ffe099ec7a2a66d1a",
     "n_files": 31,
     "file_types": {
       "config": 3,
@@ -18139,10 +18036,10 @@
       "pull_request_target": {}
     },
     "uses": [
-      "actions/checkout@v4",
-      "actions/deploy-pages@v4",
-      "actions/setup-python@v5",
-      "actions/upload-pages-artifact@v3"
+      "actions/checkout@v7",
+      "actions/deploy-pages@v5",
+      "actions/setup-python@v7",
+      "actions/upload-pages-artifact@v5"
     ],
     "images": [],
     "build_requires": [],
@@ -18776,7 +18673,7 @@
     "security_policy": null
   },
   "jupyterlite/pyodide-kernel": {
-    "head": "2fdfe29c7aff3e19b71fae64878524b910203ca8",
+    "head": "83291c09e1cd822aa9d38af2cf1d88b6245a68f4",
     "n_files": 123,
     "file_types": {
       "config": 34,
@@ -18860,10 +18757,10 @@
     },
     "uses": [
       "actions/checkout@v7",
-      "actions/create-github-app-token@v1",
+      "actions/create-github-app-token@v3",
       "actions/download-artifact@v8",
-      "actions/github-script@v8",
-      "actions/setup-python@v6",
+      "actions/github-script@v9",
+      "actions/setup-python@v7",
       "actions/upload-artifact@v7",
       "jupyter-server/jupyter_releaser@v2",
       "jupyterlab/maintainer-tools@v1"
@@ -19060,14 +18957,14 @@
     "security_policy": null
   },
   "jupyterlite/xeus": {
-    "head": "b2d49668d0347ab4e064b814d30f88acc95b1172",
-    "n_files": 101,
+    "head": "412a91d60cc1204ecabfe70576872334edd902fe",
+    "n_files": 105,
     "file_types": {
-      "config": 47,
+      "config": 49,
       "other": 3,
       "docs": 10,
       "web": 2,
-      "code": 33,
+      "code": 35,
       "media": 2,
       "notebook": 4
     },
