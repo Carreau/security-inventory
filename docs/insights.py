@@ -725,8 +725,7 @@ def topic_json(data: Data, topic: dict) -> dict:
                     {
                         "name": p["name"],
                         "published": p["latest_published"],
-                        "requires_python": p["requires_python"],
-                        "repo_requires_python": p.get("repo_requires_python"),
+                        "downloads": p["downloads_last_month"],
                         "oldest_python": p.get("oldest_python"),
                         "repo_oldest_python": p.get("repo_oldest_python"),
                     }
