@@ -11,6 +11,7 @@ Usage: python scripts/6_build_dataset.py    Output: output/jupyter_repos.json
 import re
 
 from common import OUTPUT, load_json, pep503, prose_ratio, save_json
+from topics.supported_python import oldest_python
 
 
 def find_users(repos: list[dict], scan: dict, packages: list[dict]) -> tuple[dict, dict]:
@@ -54,6 +55,9 @@ def main():
     for p in packages:
         if p["system"] == "PYPI":
             p["repo_requires_python"] = in_repo.get((p["repo"], pep503(p["name"])))
+            # None: no Requires-Python, which installs on any Python (on PyPI) or isn't known (in the repo)
+            for key in ["requires_python", "repo_requires_python"]:
+                p[key.replace("requires", "oldest")] = oldest_python(p[key]) if p[key] else None
 
     records = []
     for repo in inventory["repos"]:

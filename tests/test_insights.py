@@ -218,5 +218,14 @@ def test_the_json_of_a_topic_has_what_jupyter_org_reads():
     data = insights.Data()
     topic = insights.topic_json(data, data.topics[0])
     assert topic.keys() >= {"updated"}
-    assert topic["repos"][0].keys() >= {"repo", "owner", "done", "partial", "evidence", "commit", "downloads", "packages"}
+    assert topic["repos"][0].keys() >= {
+        "repo",
+        "owner",
+        "done",
+        "partial",
+        "evidence",
+        "commit",
+        "downloads",
+        "packages",
+    }
     assert topic["history"][0].keys() >= {"date", "in scope", "done", "partial", "missing"}
