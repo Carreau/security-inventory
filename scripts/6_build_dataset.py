@@ -45,6 +45,16 @@ def main():
     labels = load_json(OUTPUT / "classification.json")
     ci_refs, build_users = find_users(inventory["repos"], scan, packages)
 
+    # The repo's own Requires-Python, which may be ahead of the latest release; the shallowest manifest wins.
+    in_repo = {}
+    for name, found in scan.items():
+        for p in sorted(found["packages"], key=lambda p: -len(p["path"].split("/"))):
+            if p["system"] == "PYPI" and not p["in_test_or_example_folder"]:
+                in_repo[(name, pep503(p["name"]))] = p.get("requires_python")
+    for p in packages:
+        if p["system"] == "PYPI":
+            p["repo_requires_python"] = in_repo.get((p["repo"], pep503(p["name"])))
+
     records = []
     for repo in inventory["repos"]:
         name = repo["full_name"]

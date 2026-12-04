@@ -155,7 +155,7 @@ def file_type(path: str) -> str:
 def declared_package(path: str, text: str) -> dict | None:
     """The package a manifest declares; None for private packages, templates and unreadable files."""
     filename = PurePosixPath(path).name
-    system, name, private = "PYPI", None, False
+    system, name, private, requires_python = "PYPI", None, False, None
     try:
         if filename == "package.json":
             data = json.loads(text)
@@ -163,6 +163,7 @@ def declared_package(path: str, text: str) -> dict | None:
         elif filename == "pyproject.toml":
             data = tomllib.loads(text)
             name = data.get("project", {}).get("name") or data.get("tool", {}).get("poetry", {}).get("name")
+            requires_python = data.get("project", {}).get("requires-python")
         elif filename == "setup.cfg":
             match = re.search(r"^name\s*=\s*([\w.-]+)\s*$", text, re.M)
             name = match.group(1) if match else None
@@ -181,6 +182,7 @@ def declared_package(path: str, text: str) -> dict | None:
         "name": name,
         "path": path,
         "in_test_or_example_folder": bool(set(folders) & NOT_PUBLISHED),
+        "requires_python": requires_python,
     }
 
 
