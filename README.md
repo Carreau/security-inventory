@@ -41,6 +41,8 @@ Eight scripts run in order (they depend on each other):
 - **live service**: the site or service it deploys, like mybinder.org.
 - **security boundary**: whether its bugs can be exploited over the network, because it handles logins,
   proxies traffic, runs multi-user servers or runs code and content from the network, and why.
+- **Requires-Python on PyPI** and **in repo** (PyPI table): the Python versions the latest release allows, and
+  those the repository's `pyproject.toml` allows now, which can be ahead of the release.
 
 ## Security topics
 

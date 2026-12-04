@@ -2287,10 +2287,9 @@
       "max_downloads_last_month": 0,
       "top_package_dependents": 0,
       "content": {
-        "commit": "57adc482f9bd9f774151a01683f258a6633f624c",
-        "n_files": 3,
+        "commit": "e398cd69baa2b11ef1cbd3f88b0271c60d76325c",
+        "n_files": 2,
         "file_types": {
-          "config": 1,
           "docs": 2
         },
         "prose_ratio": 1.0,
@@ -2332,7 +2331,8 @@
           "last_published": "2025-07-25",
           "latest_published": "2025-07-25",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.8"
         }
       ],
       "images": [],
@@ -2399,7 +2399,8 @@
           "last_published": "2026-09-29",
           "latest_published": "2026-09-29",
           "attested": false,
-          "requires_python": ">=3.11"
+          "requires_python": ">=3.11",
+          "repo_requires_python": ">=3.11"
         }
       ],
       "images": [],
@@ -2470,7 +2471,8 @@
           "last_published": "2017-10-23",
           "latest_published": "2017-10-23",
           "attested": false,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         }
       ],
       "images": [],
@@ -2528,7 +2530,8 @@
           "last_published": "2026-05-12",
           "latest_published": "2026-05-12",
           "attested": true,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -2595,7 +2598,8 @@
           "last_published": "2026-11-23",
           "latest_published": "2026-11-23",
           "attested": true,
-          "requires_python": ">=3.11"
+          "requires_python": ">=3.11",
+          "repo_requires_python": ">=3.11"
         }
       ],
       "images": [
@@ -2616,7 +2620,7 @@
       "max_downloads_last_month": 119538539,
       "top_package_dependents": 15497,
       "content": {
-        "commit": "3804fa83aff26219cea20920ac9082bc98b9a9be",
+        "commit": "65fa4887fa7ae76f87c958202f57b01d635aed61",
         "n_files": 511,
         "file_types": {
           "other": 18,
@@ -2729,7 +2733,8 @@
           "last_published": "2025-01-17",
           "latest_published": "2025-01-17",
           "attested": true,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.11"
         }
       ],
       "images": [],
@@ -2739,20 +2744,21 @@
       "max_downloads_last_month": 79627411,
       "top_package_dependents": 15749,
       "content": {
-        "commit": "50791e25b02ebbdc8a13f2bbaf4b1cbea93f82a7",
-        "n_files": 8,
+        "commit": "80e13a5ff8397da8beb3f74a4cf78611b9c6f664",
+        "n_files": 12,
         "file_types": {
-          "config": 3,
-          "other": 2,
+          "config": 6,
+          "other": 3,
           "docs": 1,
           "code": 2
         },
         "prose_ratio": 0.333,
         "workflows": {
-          "count": 1,
+          "count": 4,
           "triggers": [
             "pull_request",
             "push",
+            "workflow_call",
             "workflow_dispatch"
           ],
           "secrets": [],
@@ -2893,7 +2899,8 @@
           "last_published": "2026-05-08",
           "latest_published": "2026-05-08",
           "attested": true,
-          "requires_python": ">=3.9"
+          "requires_python": ">=3.9",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -2903,7 +2910,7 @@
       "max_downloads_last_month": 112603840,
       "top_package_dependents": 16819,
       "content": {
-        "commit": "072bcb1d0028a324fb43717c05f7fbd05ed5df2a",
+        "commit": "304a57caf39687137c2cc3b4dda3b1367da086d9",
         "n_files": 17,
         "file_types": {
           "config": 6,
@@ -2956,7 +2963,8 @@
           "last_published": "2018-09-25",
           "latest_published": "2018-09-25",
           "attested": false,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         }
       ],
       "images": [],
@@ -3015,7 +3023,8 @@
           "last_published": "2026-08-03",
           "latest_published": "2026-08-03",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -3823,7 +3832,8 @@
           "last_published": "2024-09-04",
           "latest_published": "2024-09-04",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.8"
         }
       ],
       "images": [],
@@ -3934,7 +3944,8 @@
           "last_published": "2026-11-25",
           "latest_published": "2026-11-25",
           "attested": true,
-          "requires_python": ">=3.9"
+          "requires_python": ">=3.9",
+          "repo_requires_python": ">=3.9"
         },
         {
           "system": "NPM",
@@ -4129,7 +4140,8 @@
           "last_published": "2026-10-02",
           "latest_published": "2026-06-17",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.8"
         },
         {
           "system": "NPM",
@@ -4512,13 +4524,13 @@
       "max_downloads_last_month": 3890,
       "top_package_dependents": 20,
       "content": {
-        "commit": "9651d65a8dffcacdca4b1de18098fcad852e82fc",
-        "n_files": 475,
+        "commit": "4b0c7896992aba9d662a2b5564fe0767b9643e2a",
+        "n_files": 474,
         "file_types": {
           "docs": 78,
-          "config": 69,
+          "config": 70,
           "code": 270,
-          "other": 20,
+          "other": 18,
           "media": 4,
           "data": 2,
           "web": 32
@@ -4724,7 +4736,8 @@
           "last_published": "2026-12-01",
           "latest_published": "2026-12-01",
           "attested": true,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.8"
         },
         {
           "system": "NPM",
@@ -5564,16 +5577,16 @@
       "max_downloads_last_month": 0,
       "top_package_dependents": 0,
       "content": {
-        "commit": "a991e042fc2264464ab5a2568ff2c5b365e16f27",
-        "n_files": 59,
+        "commit": "d04977e0721e5863d090501a88b56afad188dc56",
+        "n_files": 65,
         "file_types": {
-          "docs": 40,
-          "config": 14,
+          "docs": 41,
+          "config": 19,
           "other": 1,
           "media": 3,
           "code": 1
         },
-        "prose_ratio": 0.977,
+        "prose_ratio": 0.978,
         "workflows": {
           "count": 1,
           "triggers": [
@@ -5666,7 +5679,8 @@
           "last_published": "2025-07-07",
           "latest_published": "2025-07-07",
           "attested": false,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         }
       ],
       "images": [],
@@ -5825,7 +5839,8 @@
           "last_published": "2026-11-20",
           "latest_published": "2026-11-20",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -5938,7 +5953,8 @@
           "last_published": "2026-11-21",
           "latest_published": "2026-11-21",
           "attested": true,
-          "requires_python": ">=3.11"
+          "requires_python": ">=3.11",
+          "repo_requires_python": ">= 3.11"
         }
       ],
       "images": [],
@@ -6006,7 +6022,8 @@
           "last_published": "2026-09-07",
           "latest_published": "2026-09-07",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         }
       ],
       "images": [],
@@ -6016,7 +6033,7 @@
       "max_downloads_last_month": 1893,
       "top_package_dependents": 0,
       "content": {
-        "commit": "2d478cfd0583c6617b1f2b3240bbfd4034fa53b2",
+        "commit": "43c44cf4b6e58c191fead798248c07fe8b4730e8",
         "n_files": 160,
         "file_types": {
           "other": 12,
@@ -6077,7 +6094,8 @@
           "last_published": "2026-11-16",
           "latest_published": "2026-11-16",
           "attested": true,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         },
         {
           "system": "NPM",
@@ -6157,7 +6175,8 @@
           "last_published": "2026-08-07",
           "latest_published": "2026-08-07",
           "attested": false,
-          "requires_python": ">=3.9"
+          "requires_python": ">=3.9",
+          "repo_requires_python": ">=3.9"
         },
         {
           "system": "NPM",
@@ -6240,7 +6259,8 @@
           "last_published": "2026-11-05",
           "latest_published": "2026-11-05",
           "attested": true,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -6250,7 +6270,7 @@
       "max_downloads_last_month": 1394,
       "top_package_dependents": 0,
       "content": {
-        "commit": "ae340ad3f2f83e1a2f50b988050bf453b932e69a",
+        "commit": "a4bf7f37616a78f38a84a7db62d2af7e6a27ce67",
         "n_files": 88,
         "file_types": {
           "config": 24,
@@ -6386,7 +6406,8 @@
           "last_published": "2026-09-15",
           "latest_published": "2026-09-15",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -6459,7 +6480,8 @@
           "last_published": "2026-10-13",
           "latest_published": "2026-10-13",
           "attested": false,
-          "requires_python": ">=3.11"
+          "requires_python": ">=3.11",
+          "repo_requires_python": ">=3.11"
         }
       ],
       "images": [],
@@ -6527,7 +6549,8 @@
           "last_published": "2022-07-14",
           "latest_published": "2022-07-14",
           "attested": false,
-          "requires_python": ">=3.7"
+          "requires_python": ">=3.7",
+          "repo_requires_python": null
         }
       ],
       "images": [],
@@ -6587,7 +6610,8 @@
           "last_published": "2026-01-14",
           "latest_published": "2026-01-14",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.8"
         }
       ],
       "images": [],
@@ -6655,7 +6679,8 @@
           "last_published": "2026-11-02",
           "latest_published": "2026-11-02",
           "attested": false,
-          "requires_python": ">=3.11"
+          "requires_python": ">=3.11",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "NPM",
@@ -6739,7 +6764,8 @@
           "last_published": "2026-11-24",
           "latest_published": "2026-11-24",
           "attested": false,
-          "requires_python": ">=3.11"
+          "requires_python": ">=3.11",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -6750,7 +6776,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -6761,7 +6788,8 @@
           "last_published": "2026-11-24",
           "latest_published": "2026-11-24",
           "attested": false,
-          "requires_python": ">=3.11"
+          "requires_python": ">=3.11",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -6772,7 +6800,8 @@
           "last_published": "2026-11-09",
           "latest_published": "2026-11-09",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -6783,7 +6812,8 @@
           "last_published": "2026-10-23",
           "latest_published": "2026-10-23",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -6794,7 +6824,8 @@
           "last_published": "2026-10-23",
           "latest_published": "2026-10-23",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -6805,7 +6836,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -6816,7 +6848,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -6827,7 +6860,8 @@
           "last_published": "2026-11-24",
           "latest_published": "2026-11-24",
           "attested": false,
-          "requires_python": ">=3.11"
+          "requires_python": ">=3.11",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -6838,7 +6872,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -6849,7 +6884,8 @@
           "last_published": "2026-10-23",
           "latest_published": "2026-10-23",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -6860,7 +6896,8 @@
           "last_published": "2026-10-23",
           "latest_published": "2026-10-23",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -6871,7 +6908,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -6882,7 +6920,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -6893,7 +6932,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -6904,7 +6944,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -6915,7 +6956,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -6926,7 +6968,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -6937,7 +6980,8 @@
           "last_published": "2026-10-23",
           "latest_published": "2026-10-23",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -6948,7 +6992,8 @@
           "last_published": "2026-10-23",
           "latest_published": "2026-10-23",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -6959,7 +7004,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -6970,7 +7016,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -6981,7 +7028,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -6992,7 +7040,8 @@
           "last_published": "2026-10-23",
           "latest_published": "2026-10-23",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -7003,7 +7052,8 @@
           "last_published": "2026-10-23",
           "latest_published": "2026-10-23",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -7014,7 +7064,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -7025,7 +7076,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -7036,7 +7088,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -7047,7 +7100,8 @@
           "last_published": "2026-11-24",
           "latest_published": "2026-11-24",
           "attested": false,
-          "requires_python": ">=3.11"
+          "requires_python": ">=3.11",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -7058,7 +7112,8 @@
           "last_published": "2026-10-23",
           "latest_published": "2026-10-23",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -7069,7 +7124,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -7080,7 +7136,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -7091,7 +7148,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -7102,7 +7160,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -7113,7 +7172,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -7124,7 +7184,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -7135,7 +7196,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -7146,7 +7208,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -7157,7 +7220,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -7168,7 +7232,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -7179,7 +7244,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -7190,7 +7256,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -7201,7 +7268,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -7212,7 +7280,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -7223,7 +7292,8 @@
           "last_published": "2026-08-05",
           "latest_published": "2026-08-05",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         }
       ],
       "images": [],
@@ -7288,7 +7358,8 @@
           "last_published": "2024-03-12",
           "latest_published": "2024-03-12",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.8"
         }
       ],
       "images": [],
@@ -7358,7 +7429,8 @@
           "last_published": "2025-10-16",
           "latest_published": "2025-10-16",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -7473,7 +7545,8 @@
           "last_published": "2024-03-13",
           "latest_published": "2024-03-13",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.8"
         }
       ],
       "images": [],
@@ -7630,7 +7703,8 @@
           "last_published": "2024-12-17",
           "latest_published": "2024-12-17",
           "attested": false,
-          "requires_python": ">=3.9"
+          "requires_python": ">=3.9",
+          "repo_requires_python": ">=3.9"
         },
         {
           "system": "NPM",
@@ -7711,7 +7785,8 @@
           "last_published": "2025-06-13",
           "latest_published": "2025-06-13",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.8"
         },
         {
           "system": "PYPI",
@@ -7722,7 +7797,8 @@
           "last_published": "2025-06-13",
           "latest_published": "2025-06-13",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.8"
         },
         {
           "system": "NPM",
@@ -7797,7 +7873,8 @@
           "last_published": "2026-08-18",
           "latest_published": "2026-08-18",
           "attested": false,
-          "requires_python": ">=3.7"
+          "requires_python": ">=3.7",
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -7808,7 +7885,8 @@
           "last_published": "2026-08-18",
           "latest_published": "2026-08-18",
           "attested": false,
-          "requires_python": ">=3.7"
+          "requires_python": ">=3.7",
+          "repo_requires_python": ">=3.7"
         },
         {
           "system": "PYPI",
@@ -7819,7 +7897,8 @@
           "last_published": "2026-08-18",
           "latest_published": "2026-08-18",
           "attested": false,
-          "requires_python": ">=3.7"
+          "requires_python": ">=3.7",
+          "repo_requires_python": null
         },
         {
           "system": "NPM",
@@ -7959,7 +8038,8 @@
           "last_published": "2026-02-27",
           "latest_published": "2026-02-27",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.8"
         },
         {
           "system": "NPM",
@@ -8047,7 +8127,8 @@
           "last_published": "2019-07-12",
           "latest_published": "2019-07-12",
           "attested": false,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         }
       ],
       "images": [],
@@ -8106,7 +8187,8 @@
           "last_published": "2023-02-20",
           "latest_published": "2023-02-20",
           "attested": false,
-          "requires_python": ">=3.7"
+          "requires_python": ">=3.7",
+          "repo_requires_python": null
         },
         {
           "system": "NPM",
@@ -8220,7 +8302,8 @@
           "last_published": "2025-10-22",
           "latest_published": "2025-10-22",
           "attested": false,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         }
       ],
       "images": [],
@@ -8524,7 +8607,7 @@
       "max_downloads_last_month": 0,
       "top_package_dependents": 0,
       "content": {
-        "commit": "9e685fb0997a22855675ebb9369336f17f28b9a7",
+        "commit": "9f8a542ccd43f21946763318175461a76208af44",
         "n_files": 144,
         "file_types": {
           "other": 9,
@@ -9220,7 +9303,7 @@
       "max_downloads_last_month": 0,
       "top_package_dependents": 0,
       "content": {
-        "commit": "8495f639c7c6295e260edc0e1f5abb039f13ae60",
+        "commit": "40f92161aa1135d95ca54a0a58cdc20910b879b3",
         "n_files": 101,
         "file_types": {
           "config": 14,
@@ -9275,7 +9358,8 @@
           "last_published": "2026-08-14",
           "latest_published": "2026-08-14",
           "attested": false,
-          "requires_python": ">=3.6"
+          "requires_python": ">=3.6",
+          "repo_requires_python": null
         }
       ],
       "images": [],
@@ -9340,7 +9424,8 @@
           "last_published": "2026-07-07",
           "latest_published": "2026-07-07",
           "attested": false,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         }
       ],
       "images": [],
@@ -9406,18 +9491,18 @@
       "max_downloads_last_month": 0,
       "top_package_dependents": 0,
       "content": {
-        "commit": "33475c0b3f3bb2779ecba9c31548ecd236ea99a8",
-        "n_files": 85,
+        "commit": "93161db36c3e1bcc607f6271fd83c75193dc5524",
+        "n_files": 83,
         "file_types": {
           "docs": 11,
           "config": 13,
-          "other": 24,
+          "other": 23,
           "media": 8,
-          "code": 27,
+          "code": 26,
           "web": 1,
           "notebook": 1
         },
-        "prose_ratio": 0.438,
+        "prose_ratio": 0.447,
         "workflows": {
           "count": 3,
           "triggers": [
@@ -10123,11 +10208,11 @@
       "max_downloads_last_month": 0,
       "top_package_dependents": 0,
       "content": {
-        "commit": "8ffeaded9a652df5f3a24a25484f90c8fb543679",
-        "n_files": 50,
+        "commit": "56359bc1f85abe597b17540eb8ffd9ced69af58f",
+        "n_files": 54,
         "file_types": {
           "other": 3,
-          "docs": 39,
+          "docs": 43,
           "config": 7,
           "web": 1
         },
@@ -10569,7 +10654,7 @@
       "max_downloads_last_month": 0,
       "top_package_dependents": 0,
       "content": {
-        "commit": "da72cd141e193ab8a50075e2abfa3d9b5736e7f1",
+        "commit": "e5bcd4a39625c189ede78ce82b6be1e6c7b96110",
         "n_files": 312,
         "file_types": {
           "other": 59,
@@ -10685,7 +10770,8 @@
           "last_published": "2017-01-18",
           "latest_published": "2017-01-18",
           "attested": false,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": ">=3.8"
         }
       ],
       "images": [],
@@ -10997,7 +11083,8 @@
           "last_published": "2024-08-30",
           "latest_published": "2024-08-30",
           "attested": false,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         }
       ],
       "images": [],
@@ -11107,7 +11194,8 @@
           "last_published": "2022-08-25",
           "latest_published": "2022-08-25",
           "attested": false,
-          "requires_python": ">=3.7"
+          "requires_python": ">=3.7",
+          "repo_requires_python": ">=3.8"
         }
       ],
       "images": [],
@@ -11181,7 +11269,8 @@
           "last_published": "2023-12-28",
           "latest_published": "2023-12-28",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -11304,7 +11393,8 @@
           "last_published": "2026-08-28",
           "latest_published": "2026-08-28",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -11373,7 +11463,8 @@
           "last_published": "2023-03-06",
           "latest_published": "2023-03-06",
           "attested": false,
-          "requires_python": ">=3.7"
+          "requires_python": ">=3.7",
+          "repo_requires_python": ">=3.7"
         }
       ],
       "images": [],
@@ -11435,7 +11526,8 @@
           "last_published": "2025-10-16",
           "latest_published": "2025-10-16",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -11506,7 +11598,8 @@
           "last_published": "2026-04-20",
           "latest_published": "2026-04-20",
           "attested": false,
-          "requires_python": ">=3.9"
+          "requires_python": ">=3.9",
+          "repo_requires_python": ">=3.9"
         }
       ],
       "images": [],
@@ -11575,7 +11668,8 @@
           "last_published": "2024-03-12",
           "latest_published": "2024-03-12",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.8"
         }
       ],
       "images": [],
@@ -11915,7 +12009,8 @@
           "last_published": "2025-09-16",
           "latest_published": "2025-09-16",
           "attested": false,
-          "requires_python": ">=3.9"
+          "requires_python": ">=3.9",
+          "repo_requires_python": ">=3.9"
         }
       ],
       "images": [],
@@ -11986,7 +12081,8 @@
           "last_published": "2026-06-05",
           "latest_published": "2026-06-05",
           "attested": false,
-          "requires_python": ">=3.10.0"
+          "requires_python": ">=3.10.0",
+          "repo_requires_python": ">=3.10.0"
         }
       ],
       "images": [],
@@ -12056,7 +12152,8 @@
           "last_published": "2026-10-12",
           "latest_published": "2026-10-12",
           "attested": false,
-          "requires_python": ">=3.9"
+          "requires_python": ">=3.9",
+          "repo_requires_python": ">=3.11"
         }
       ],
       "images": [],
@@ -12173,7 +12270,8 @@
           "last_published": "2026-02-10",
           "latest_published": "2026-02-10",
           "attested": false,
-          "requires_python": ">=3.6"
+          "requires_python": ">=3.6",
+          "repo_requires_python": ">=3.10"
         },
         {
           "system": "NPM",
@@ -12270,7 +12368,8 @@
           "last_published": "2026-08-17",
           "latest_published": "2026-08-17",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         },
         {
           "system": "NPM",
@@ -12348,7 +12447,8 @@
           "last_published": "2026-09-30",
           "latest_published": "2026-09-30",
           "attested": false,
-          "requires_python": ">=3.11"
+          "requires_python": ">=3.11",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "NPM",
@@ -12490,7 +12590,8 @@
           "last_published": "2017-10-15",
           "latest_published": "2017-10-15",
           "attested": false,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [
@@ -12623,7 +12724,8 @@
           "last_published": "2026-11-30",
           "latest_published": "2026-11-06",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "NPM",
@@ -12753,18 +12855,18 @@
       "max_downloads_last_month": 30232277,
       "top_package_dependents": 3038,
       "content": {
-        "commit": "6d5830760ee9eaef4440b433ee3b00833a8a8041",
-        "n_files": 383,
+        "commit": "1fab26550e1cb59f30e16876c0dc9c3003af5eeb",
+        "n_files": 387,
         "file_types": {
-          "config": 87,
+          "config": 88,
           "other": 18,
           "docs": 32,
-          "code": 96,
+          "code": 98,
           "web": 34,
           "notebook": 16,
-          "media": 100
+          "media": 101
         },
-        "prose_ratio": 0.655,
+        "prose_ratio": 0.651,
         "workflows": {
           "count": 14,
           "triggers": [
@@ -12823,7 +12925,8 @@
           "last_published": "2024-02-14",
           "latest_published": "2024-02-14",
           "attested": false,
-          "requires_python": ">=3.7"
+          "requires_python": ">=3.7",
+          "repo_requires_python": ">=3.7"
         }
       ],
       "images": [],
@@ -12891,7 +12994,8 @@
           "last_published": "2024-03-01",
           "latest_published": "2024-03-01",
           "attested": false,
-          "requires_python": ">=3.11"
+          "requires_python": ">=3.11",
+          "repo_requires_python": ">=3.13"
         }
       ],
       "images": [],
@@ -13188,7 +13292,7 @@
       "max_downloads_last_month": 0,
       "top_package_dependents": 0,
       "content": {
-        "commit": "fe87e74c1351021505a678639d5a17718e102309",
+        "commit": "0f68fa740b6fa03faae86a02738d0300971d55f5",
         "n_files": 70,
         "file_types": {
           "config": 14,
@@ -13291,7 +13395,8 @@
           "last_published": "2020-04-27",
           "latest_published": "2020-04-27",
           "attested": false,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         }
       ],
       "images": [],
@@ -13452,7 +13557,8 @@
           "last_published": "2020-04-10",
           "latest_published": "2020-04-10",
           "attested": false,
-          "requires_python": ">=3.5"
+          "requires_python": ">=3.5",
+          "repo_requires_python": null
         }
       ],
       "images": [],
@@ -13515,7 +13621,8 @@
           "last_published": "2024-03-12",
           "latest_published": "2024-03-12",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.11"
         }
       ],
       "images": [],
@@ -13583,7 +13690,8 @@
           "last_published": "2022-02-23",
           "latest_published": "2022-02-23",
           "attested": false,
-          "requires_python": ">= 3.5"
+          "requires_python": ">= 3.5",
+          "repo_requires_python": ">= 3.8"
         }
       ],
       "images": [],
@@ -15536,7 +15644,8 @@
           "last_published": "2026-10-08",
           "latest_published": "2026-10-08",
           "attested": true,
-          "requires_python": ">=3.9"
+          "requires_python": ">=3.9",
+          "repo_requires_python": ">=3.9"
         }
       ],
       "images": [],
@@ -15599,7 +15708,8 @@
           "last_published": "2026-10-12",
           "latest_published": "2026-10-12",
           "attested": true,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -16067,7 +16177,8 @@
           "last_published": "2026-11-11",
           "latest_published": "2026-11-11",
           "attested": true,
-          "requires_python": ">=3.11"
+          "requires_python": ">=3.11",
+          "repo_requires_python": ">=3.11"
         }
       ],
       "images": [],
@@ -16375,10 +16486,10 @@
       "max_downloads_last_month": 0,
       "top_package_dependents": 0,
       "content": {
-        "commit": "1ce38bf4a1d1480cbb16c0d7180ef8bb7fca0493",
-        "n_files": 10,
+        "commit": "f12ab68d0ac7e98a97c6d25cf73b4c8738a18b33",
+        "n_files": 11,
         "file_types": {
-          "docs": 5,
+          "docs": 6,
           "config": 3,
           "media": 2
         },
@@ -16419,7 +16530,7 @@
       "max_downloads_last_month": 0,
       "top_package_dependents": 0,
       "content": {
-        "commit": "01fab5552af5bf73c7c03d6cf9a3f6feb69a4f0c",
+        "commit": "e74b6facf42391be49cb1a36f18eaf37118b4c23",
         "n_files": 30,
         "file_types": {
           "other": 6,
@@ -16702,7 +16813,8 @@
           "last_published": "2026-03-10",
           "latest_published": "2026-03-10",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -16765,7 +16877,8 @@
           "last_published": "2024-03-19",
           "latest_published": "2024-03-19",
           "attested": false,
-          "requires_python": ">=3.6"
+          "requires_python": ">=3.6",
+          "repo_requires_python": null
         }
       ],
       "images": [],
@@ -16938,7 +17051,8 @@
           "last_published": "2018-11-07",
           "latest_published": "2018-11-07",
           "attested": false,
-          "requires_python": ">=3.6"
+          "requires_python": ">=3.6",
+          "repo_requires_python": null
         },
         {
           "system": "NPM",
@@ -17045,7 +17159,8 @@
           "last_published": "2026-05-01",
           "latest_published": "2026-05-01",
           "attested": true,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -17138,7 +17253,7 @@
       "max_downloads_last_month": 43521,
       "top_package_dependents": 1,
       "content": {
-        "commit": "60697a8adf2d7a7b39f9dfcef339143fe39f127e",
+        "commit": "ef7b279fbc1e76f914db9710801e5c6ec05e442c",
         "n_files": 42,
         "file_types": {
           "other": 9,
@@ -17245,7 +17360,8 @@
           "last_published": "2023-01-02",
           "latest_published": "2023-01-02",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [
@@ -17326,7 +17442,8 @@
           "last_published": "2025-02-12",
           "latest_published": "2025-02-12",
           "attested": true,
-          "requires_python": ">=3.9"
+          "requires_python": ">=3.9",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -17390,7 +17507,8 @@
           "last_published": "2025-12-11",
           "latest_published": "2025-12-11",
           "attested": true,
-          "requires_python": ">=3.9"
+          "requires_python": ">=3.9",
+          "repo_requires_python": ">=3.9"
         }
       ],
       "images": [],
@@ -17452,7 +17570,8 @@
           "last_published": "2025-03-28",
           "latest_published": "2025-03-28",
           "attested": false,
-          "requires_python": ">=3.6"
+          "requires_python": ">=3.6",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -17518,7 +17637,8 @@
           "last_published": "2022-04-20",
           "latest_published": "2022-04-20",
           "attested": false,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -17675,7 +17795,8 @@
           "last_published": "2025-04-11",
           "latest_published": "2025-04-11",
           "attested": true,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": null
         }
       ],
       "images": [
@@ -17759,7 +17880,8 @@
           "last_published": "2026-05-12",
           "latest_published": "2026-05-12",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -17824,7 +17946,8 @@
           "last_published": "2026-11-11",
           "latest_published": "2026-11-11",
           "attested": true,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         },
         {
           "system": "NPM",
@@ -17845,7 +17968,8 @@
           "last_published": "2019-01-03",
           "latest_published": "2019-01-03",
           "attested": false,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         }
       ],
       "images": [],
@@ -17912,7 +18036,8 @@
           "last_published": "2026-11-05",
           "latest_published": "2026-11-05",
           "attested": true,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         },
         {
           "system": "NPM",
@@ -17953,7 +18078,7 @@
       "max_downloads_last_month": 344935,
       "top_package_dependents": 157,
       "content": {
-        "commit": "756568fa8108d3678060e24fcf09c3c6633bed96",
+        "commit": "bfc912d0f6a2fd2ce5615a8398a7d63bcdd2d0a6",
         "n_files": 429,
         "file_types": {
           "other": 18,
@@ -18209,7 +18334,8 @@
           "last_published": "2026-06-16",
           "latest_published": "2026-06-16",
           "attested": true,
-          "requires_python": ">=3.7"
+          "requires_python": ">=3.7",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -18370,7 +18496,8 @@
           "last_published": "2023-09-19",
           "latest_published": "2023-09-19",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.8"
         }
       ],
       "images": [],
@@ -18536,7 +18663,8 @@
           "last_published": "2026-05-27",
           "latest_published": "2026-05-27",
           "attested": true,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -18599,7 +18727,8 @@
           "last_published": "2026-11-09",
           "latest_published": "2026-11-09",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -18666,7 +18795,8 @@
           "last_published": "2024-11-06",
           "latest_published": "2024-11-06",
           "attested": false,
-          "requires_python": ">=3.9"
+          "requires_python": ">=3.9",
+          "repo_requires_python": null
         }
       ],
       "images": [],
@@ -18731,7 +18861,8 @@
           "last_published": "2026-03-26",
           "latest_published": "2026-03-26",
           "attested": true,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.8"
         }
       ],
       "images": [],
@@ -18889,7 +19020,7 @@
       "max_downloads_last_month": 0,
       "top_package_dependents": 0,
       "content": {
-        "commit": "7a178d2e3243a9ec542c493a66ec3f752ac25bd4",
+        "commit": "ae2ee385edc431de5323fce063cd055a02b25c27",
         "n_files": 315,
         "file_types": {
           "other": 42,
@@ -19000,7 +19131,8 @@
           "last_published": "2026-11-06",
           "latest_published": "2026-11-06",
           "attested": true,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -19065,7 +19197,8 @@
           "last_published": "2026-03-31",
           "latest_published": "2026-03-31",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         }
       ],
       "images": [],
@@ -19130,7 +19263,8 @@
           "last_published": "2021-11-28",
           "latest_published": "2021-11-28",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": null
         }
       ],
       "images": [],
@@ -19187,7 +19321,8 @@
           "last_published": "2021-11-28",
           "latest_published": "2021-11-28",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": null
         }
       ],
       "images": [],
@@ -19244,7 +19379,8 @@
           "last_published": "2021-11-28",
           "latest_published": "2021-11-28",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": null
         }
       ],
       "images": [],
@@ -19346,7 +19482,8 @@
           "last_published": "2026-11-09",
           "latest_published": "2026-11-09",
           "attested": true,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -19516,7 +19653,8 @@
           "last_published": "2023-04-25",
           "latest_published": "2023-04-25",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.8"
         }
       ],
       "images": [],
@@ -19580,7 +19718,8 @@
           "last_published": "2026-04-23",
           "latest_published": "2026-04-23",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [
@@ -19758,7 +19897,8 @@
           "last_published": "2023-05-18",
           "latest_published": "2023-05-18",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.8"
         }
       ],
       "images": [],
@@ -19823,7 +19963,8 @@
           "last_published": "2025-10-17",
           "latest_published": "2025-10-17",
           "attested": true,
-          "requires_python": ">=3.9"
+          "requires_python": ">=3.9",
+          "repo_requires_python": ">=3.9"
         }
       ],
       "images": [],
@@ -19887,7 +20028,8 @@
           "last_published": "2024-10-20",
           "latest_published": "2024-10-20",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -20053,7 +20195,8 @@
           "last_published": "2023-05-22",
           "latest_published": "2023-05-22",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -20116,7 +20259,8 @@
           "last_published": "2025-03-28",
           "latest_published": "2025-03-28",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": null
         }
       ],
       "images": [],
@@ -20184,7 +20328,8 @@
           "last_published": "2022-03-02",
           "latest_published": "2022-03-02",
           "attested": false,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         }
       ],
       "images": [],
@@ -20749,7 +20894,8 @@
           "last_published": "2022-03-01",
           "latest_published": "2022-03-01",
           "attested": false,
-          "requires_python": ">=3.6"
+          "requires_python": ">=3.6",
+          "repo_requires_python": ">=3.9"
         }
       ],
       "images": [],
@@ -20911,7 +21057,8 @@
           "last_published": "2026-09-18",
           "latest_published": "2026-09-18",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -20983,7 +21130,8 @@
           "last_published": "2025-07-24",
           "latest_published": "2025-07-24",
           "attested": false,
-          "requires_python": ">=3.9"
+          "requires_python": ">=3.9",
+          "repo_requires_python": ">= 3.9"
         }
       ],
       "images": [],
@@ -21085,7 +21233,8 @@
           "last_published": "2026-09-03",
           "latest_published": "2026-09-03",
           "attested": false,
-          "requires_python": ">=3.9"
+          "requires_python": ">=3.9",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -21096,7 +21245,8 @@
           "last_published": "2026-10-16",
           "latest_published": "2026-10-16",
           "attested": false,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": ">=3.11"
         }
       ],
       "images": [],
@@ -21106,12 +21256,12 @@
       "max_downloads_last_month": 71846,
       "top_package_dependents": 9,
       "content": {
-        "commit": "3c952fdd8773b97fdcf0abbed49aab6fc0b982dc",
-        "n_files": 209,
+        "commit": "63c2e541c87317720eaeb42cb94162bff8947074",
+        "n_files": 207,
         "file_types": {
           "other": 21,
           "docs": 47,
-          "config": 19,
+          "config": 17,
           "code": 25,
           "media": 93,
           "web": 4
@@ -21166,7 +21316,8 @@
           "last_published": "2026-11-23",
           "latest_published": "2026-11-23",
           "attested": true,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         },
         {
           "system": "PYPI",
@@ -21177,7 +21328,8 @@
           "last_published": "2026-11-23",
           "latest_published": "2026-11-23",
           "attested": true,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         },
         {
           "system": "PYPI",
@@ -21188,7 +21340,8 @@
           "last_published": "2026-11-23",
           "latest_published": "2026-11-23",
           "attested": true,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         },
         {
           "system": "NPM",
@@ -21278,7 +21431,8 @@
           "last_published": "2026-11-27",
           "latest_published": "2026-11-27",
           "attested": true,
-          "requires_python": ">=3.11"
+          "requires_python": ">=3.11",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "NPM",
@@ -21371,7 +21525,8 @@
           "last_published": "2026-11-27",
           "latest_published": "2026-11-27",
           "attested": true,
-          "requires_python": ">=3.11"
+          "requires_python": ">=3.11",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "NPM",
@@ -21411,18 +21566,18 @@
       "max_downloads_last_month": 28009,
       "top_package_dependents": 15,
       "content": {
-        "commit": "6d2071cd5f6cb82d816f5211e0ade7b1433279a8",
-        "n_files": 274,
+        "commit": "d0afd52f9b1dc2d52dbe68b3ac989e341fee37c2",
+        "n_files": 275,
         "file_types": {
           "config": 37,
           "other": 11,
           "docs": 16,
-          "code": 174,
+          "code": 175,
           "notebook": 1,
           "web": 12,
           "media": 23
         },
-        "prose_ratio": 0.23,
+        "prose_ratio": 0.229,
         "workflows": {
           "count": 11,
           "triggers": [
@@ -21478,7 +21633,8 @@
           "last_published": "2026-11-16",
           "latest_published": "2026-09-20",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -21489,7 +21645,8 @@
           "last_published": "2026-11-16",
           "latest_published": "2026-09-20",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -21500,7 +21657,8 @@
           "last_published": "2026-11-16",
           "latest_published": "2026-09-20",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "PYPI",
@@ -21511,7 +21669,8 @@
           "last_published": "2026-11-16",
           "latest_published": "2026-09-20",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "NPM",
@@ -21649,7 +21808,8 @@
           "last_published": "2023-05-23",
           "latest_published": "2023-05-23",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.8"
         },
         {
           "system": "PYPI",
@@ -21660,7 +21820,8 @@
           "last_published": "2023-05-23",
           "latest_published": "2023-05-23",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.8"
         },
         {
           "system": "NPM",
@@ -21691,7 +21852,8 @@
           "last_published": "2023-05-23",
           "latest_published": "2023-05-23",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.8"
         },
         {
           "system": "NPM",
@@ -21722,7 +21884,8 @@
           "last_published": "2023-05-23",
           "latest_published": "2023-05-23",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.8"
         },
         {
           "system": "PYPI",
@@ -21733,7 +21896,8 @@
           "last_published": "2023-05-23",
           "latest_published": "2023-05-23",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.8"
         }
       ],
       "images": [],
@@ -21894,7 +22058,8 @@
           "last_published": "2026-11-30",
           "latest_published": "2026-11-06",
           "attested": true,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "NPM",
@@ -22974,18 +23139,18 @@
       "max_downloads_last_month": 32890188,
       "top_package_dependents": 3937,
       "content": {
-        "commit": "47d9999820cb45bced17fdc8284585aa80820e4f",
-        "n_files": 3153,
+        "commit": "ad39d6c4aa43fc841c361aace3e60e5e6154bd2d",
+        "n_files": 3157,
         "file_types": {
           "config": 607,
           "other": 24,
           "docs": 186,
-          "code": 1422,
+          "code": 1426,
           "web": 259,
           "media": 620,
           "notebook": 35
         },
-        "prose_ratio": 0.436,
+        "prose_ratio": 0.435,
         "workflows": {
           "count": 30,
           "triggers": [
@@ -23011,7 +23176,6 @@
           ],
           "pull_request_target": {
             ".github/workflows/auto_author_assign.yml": true,
-            ".github/workflows/enforce-label.yml": true,
             ".github/workflows/labeler.yml": true
           },
           "disabled": []
@@ -23271,7 +23435,8 @@
           "last_published": "2026-10-07",
           "latest_published": "2026-10-07",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         },
         {
           "system": "PYPI",
@@ -23282,7 +23447,8 @@
           "last_published": "2026-10-07",
           "latest_published": "2026-10-07",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         },
         {
           "system": "NPM",
@@ -23369,7 +23535,8 @@
           "last_published": "2023-08-03",
           "latest_published": "2023-08-03",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.8"
         },
         {
           "system": "NPM",
@@ -23451,7 +23618,8 @@
           "last_published": "2023-03-08",
           "latest_published": "2023-03-08",
           "attested": false,
-          "requires_python": ">=3.6"
+          "requires_python": ">=3.6",
+          "repo_requires_python": null
         },
         {
           "system": "NPM",
@@ -23529,7 +23697,8 @@
           "last_published": "2025-12-17",
           "latest_published": "2025-12-17",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.8"
         },
         {
           "system": "NPM",
@@ -23660,7 +23829,8 @@
           "last_published": "2024-05-15",
           "latest_published": "2024-05-15",
           "attested": false,
-          "requires_python": ">=3.7"
+          "requires_python": ">=3.7",
+          "repo_requires_python": ">=3.7"
         }
       ],
       "images": [],
@@ -23722,7 +23892,8 @@
           "last_published": "2023-01-13",
           "latest_published": "2023-01-13",
           "attested": false,
-          "requires_python": ">=3.7"
+          "requires_python": ">=3.7",
+          "repo_requires_python": ">=3.8"
         }
       ],
       "images": [],
@@ -23795,7 +23966,8 @@
           "last_published": "2023-11-23",
           "latest_published": "2023-11-23",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.8"
         },
         {
           "system": "NPM",
@@ -23882,7 +24054,8 @@
           "last_published": "2026-09-15",
           "latest_published": "2026-09-15",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -23998,7 +24171,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24009,7 +24183,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24020,7 +24195,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24031,7 +24207,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24042,7 +24219,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24053,7 +24231,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24064,7 +24243,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24075,7 +24255,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24086,7 +24267,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24097,7 +24279,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24108,7 +24291,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24119,7 +24303,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24130,7 +24315,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24141,7 +24327,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24152,7 +24339,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24163,7 +24351,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24174,7 +24363,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24185,7 +24375,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24196,7 +24387,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24207,7 +24399,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24218,7 +24411,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24229,7 +24423,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24240,7 +24435,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24251,7 +24447,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24262,7 +24459,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24273,7 +24471,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24284,7 +24483,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24295,7 +24495,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24306,7 +24507,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         },
         {
           "system": "PYPI",
@@ -24317,7 +24519,8 @@
           "last_published": "2026-04-13",
           "latest_published": "2026-04-13",
           "attested": true,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         }
       ],
       "images": [],
@@ -24327,7 +24530,7 @@
       "max_downloads_last_month": 9225,
       "top_package_dependents": 4,
       "content": {
-        "commit": "99c095572bce88d030ca17e8e4a21f5c94b12794",
+        "commit": "ef5babe21b34fca5500a2f47f7ed183383b8c009",
         "n_files": 832,
         "file_types": {
           "docs": 101,
@@ -24632,7 +24835,7 @@
       "max_downloads_last_month": 0,
       "top_package_dependents": 0,
       "content": {
-        "commit": "7fdff066fd26a47fabe44e7f91fcc5f659e0b792",
+        "commit": "2b4d40a6d921e4b87a78ccefefd3f50d23293b8b",
         "n_files": 38,
         "file_types": {
           "config": 27,
@@ -24772,7 +24975,8 @@
           "last_published": "2026-05-06",
           "latest_published": "2026-05-06",
           "attested": false,
-          "requires_python": ">=3.9"
+          "requires_python": ">=3.9",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "NPM",
@@ -24916,7 +25120,8 @@
           "last_published": "2024-04-10",
           "latest_published": "2020-07-29",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -25186,7 +25391,8 @@
           "last_published": "2026-07-03",
           "latest_published": "2026-07-03",
           "attested": false,
-          "requires_python": ">=3.9"
+          "requires_python": ">=3.9",
+          "repo_requires_python": ">=3.9"
         }
       ],
       "images": [],
@@ -25407,17 +25613,17 @@
       "max_downloads_last_month": 3520,
       "top_package_dependents": 3,
       "content": {
-        "commit": "fc6d08c88a35cb74726649e266f456b6c304a4a5",
-        "n_files": 278,
+        "commit": "753caeac44c4d2a987bf40bb9b4422f37b2b1499",
+        "n_files": 285,
         "file_types": {
           "config": 24,
-          "other": 5,
-          "docs": 6,
+          "other": 7,
+          "docs": 7,
           "media": 3,
           "web": 4,
-          "code": 236
+          "code": 240
         },
-        "prose_ratio": 0.052,
+        "prose_ratio": 0.055,
         "workflows": {
           "count": 7,
           "triggers": [
@@ -25467,7 +25673,7 @@
       "max_downloads_last_month": 0,
       "top_package_dependents": 0,
       "content": {
-        "commit": "0b56844ad3965ecfc201eaa59de45831eed44334",
+        "commit": "a21d402b04d3cc70e8781c8ffe099ec7a2a66d1a",
         "n_files": 31,
         "file_types": {
           "config": 3,
@@ -25531,7 +25737,8 @@
           "last_published": "2025-11-26",
           "latest_published": "2025-11-26",
           "attested": false,
-          "requires_python": ">=3.9"
+          "requires_python": ">=3.9",
+          "repo_requires_python": ">=3.9"
         }
       ],
       "images": [],
@@ -25610,7 +25817,8 @@
           "last_published": "2026-07-14",
           "latest_published": "2024-03-26",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.10"
         },
         {
           "system": "NPM",
@@ -25691,7 +25899,8 @@
           "last_published": "2022-04-22",
           "latest_published": "2022-04-22",
           "attested": false,
-          "requires_python": ">=3.7"
+          "requires_python": ">=3.7",
+          "repo_requires_python": null
         },
         {
           "system": "NPM",
@@ -25769,7 +25978,8 @@
           "last_published": "2026-12-01",
           "latest_published": "2026-10-30",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "NPM",
@@ -25840,7 +26050,8 @@
           "last_published": "2026-12-01",
           "latest_published": "2026-10-30",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "NPM",
@@ -25950,7 +26161,7 @@
       "max_downloads_last_month": 70072,
       "top_package_dependents": 21,
       "content": {
-        "commit": "9e837d343c4634f389486807a54fbbd6262277ba",
+        "commit": "4cd9718bd5ca90f876e7b7d7458b4f96ec4689d7",
         "n_files": 506,
         "file_types": {
           "config": 94,
@@ -26065,7 +26276,8 @@
           "last_published": "2026-08-11",
           "latest_published": "2026-08-11",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -26136,7 +26348,8 @@
           "last_published": "2026-09-15",
           "latest_published": "2026-09-15",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.8"
         },
         {
           "system": "NPM",
@@ -26220,7 +26433,8 @@
           "last_published": "2026-03-09",
           "latest_published": "2025-12-02",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         },
         {
           "system": "NPM",
@@ -26315,7 +26529,8 @@
           "last_published": "2026-11-10",
           "latest_published": "2026-11-05",
           "attested": true,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "NPM",
@@ -26345,7 +26560,7 @@
       "max_downloads_last_month": 56954,
       "top_package_dependents": 8,
       "content": {
-        "commit": "2fdfe29c7aff3e19b71fae64878524b910203ca8",
+        "commit": "83291c09e1cd822aa9d38af2cf1d88b6245a68f4",
         "n_files": 123,
         "file_types": {
           "config": 34,
@@ -26409,7 +26624,8 @@
           "last_published": "2022-11-02",
           "latest_published": "2022-11-02",
           "attested": false,
-          "requires_python": ">=3.6"
+          "requires_python": ">=3.6",
+          "repo_requires_python": null
         }
       ],
       "images": [],
@@ -26522,7 +26738,8 @@
           "last_published": "2026-11-20",
           "latest_published": "2026-11-20",
           "attested": true,
-          "requires_python": ">=3.11"
+          "requires_python": ">=3.11",
+          "repo_requires_python": ">=3.11"
         },
         {
           "system": "NPM",
@@ -26654,7 +26871,8 @@
           "last_published": "2026-11-30",
           "latest_published": "2026-11-30",
           "attested": true,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         },
         {
           "system": "NPM",
@@ -26694,18 +26912,18 @@
       "max_downloads_last_month": 2940,
       "top_package_dependents": 2,
       "content": {
-        "commit": "b2d49668d0347ab4e064b814d30f88acc95b1172",
-        "n_files": 101,
+        "commit": "412a91d60cc1204ecabfe70576872334edd902fe",
+        "n_files": 105,
         "file_types": {
-          "config": 47,
+          "config": 49,
           "other": 3,
           "docs": 10,
           "web": 2,
-          "code": 33,
+          "code": 35,
           "media": 2,
           "notebook": 4
         },
-        "prose_ratio": 0.353,
+        "prose_ratio": 0.34,
         "workflows": {
           "count": 6,
           "triggers": [
@@ -26849,7 +27067,8 @@
           "last_published": "2021-03-31",
           "latest_published": "2021-03-31",
           "attested": false,
-          "requires_python": "~=3.7"
+          "requires_python": "~=3.7",
+          "repo_requires_python": null
         }
       ],
       "images": [],
@@ -26959,7 +27178,8 @@
           "last_published": "2025-12-30",
           "latest_published": "2025-12-30",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         },
         {
           "system": "PYPI",
@@ -26970,7 +27190,8 @@
           "last_published": "2025-12-30",
           "latest_published": "2025-12-30",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         }
       ],
       "images": [],
@@ -27150,7 +27371,8 @@
           "last_published": "2026-09-04",
           "latest_published": "2026-09-04",
           "attested": false,
-          "requires_python": ">=3.10"
+          "requires_python": ">=3.10",
+          "repo_requires_python": ">=3.10"
         },
         {
           "system": "NPM",
@@ -27363,7 +27585,8 @@
           "last_published": "2024-02-06",
           "latest_published": "2024-02-06",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.8"
         },
         {
           "system": "NPM",
@@ -27545,7 +27768,8 @@
           "last_published": "2023-03-07",
           "latest_published": "2023-03-07",
           "attested": false,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         }
       ],
       "images": [],
@@ -27695,7 +27919,8 @@
           "last_published": "2023-08-22",
           "latest_published": "2023-08-22",
           "attested": false,
-          "requires_python": ">=3.8"
+          "requires_python": ">=3.8",
+          "repo_requires_python": ">=3.8"
         },
         {
           "system": "NPM",
@@ -27773,7 +27998,8 @@
           "last_published": "2022-11-11",
           "latest_published": "2022-11-11",
           "attested": false,
-          "requires_python": null
+          "requires_python": null,
+          "repo_requires_python": null
         }
       ],
       "images": [],

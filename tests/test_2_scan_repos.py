@@ -18,6 +18,8 @@ jobs:
 
 def test_declared_package_skips_private_packages_and_templates():
     assert scan.declared_package("pyproject.toml", '[project]\nname = "jupyterhub"')["name"] == "jupyterhub"
+    pyproject = '[project]\nname = "jupyterhub"\nrequires-python = ">=3.10"'
+    assert scan.declared_package("pyproject.toml", pyproject)["requires_python"] == ">=3.10"
     assert scan.declared_package("package.json", '{"name": "demo", "private": true}') is None
     assert scan.declared_package("setup.py", 'setup(name="{{ cookiecutter.name }}")') is None
 

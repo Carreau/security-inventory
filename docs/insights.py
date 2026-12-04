@@ -424,14 +424,16 @@ def package_table(data: Data, system: str, names) -> Table:
     found = [(name, p) for name, p in published(data, system) if name in names]
     rows = [
         [p["name"], data.repos[name]["org"], name, p["downloads_last_month"], p["dependents"], p["last_published"]]
+        + ([p.get("requires_python"), p.get("repo_requires_python")] if system == "PYPI" else [])
         for name, p in found
     ]
-    return Table(PACKAGE_HEADER, rows, [package_cells(system, row) for row in rows])
+    header = PACKAGE_HEADER + (["Requires-Python on PyPI", "Requires-Python in repo"] if system == "PYPI" else [])
+    return Table(header, rows, [package_cells(system, row) for row in rows])
 
 
 def package_cells(system: str, row: list) -> list:
     """A row of a package table with links to the package, its organization and its repo."""
-    name, org, repo, downloads, dependents, last_published = row
+    name, org, repo, downloads, dependents, last_published, *requires_python = row
     key = f"{system}:{name}"
     return [
         f"[{plain(name)}]({registry_url(key)})",
@@ -440,6 +442,7 @@ def package_cells(system: str, row: list) -> list:
         stats(key, n(downloads)),
         n(dependents),
         date(last_published),
+        *(plain(value) for value in requires_python),
     ]
 
 
@@ -718,6 +721,16 @@ def topic_json(data: Data, topic: dict) -> dict:
                 "done": answer["status"] == "done",
                 "partial": answer["status"] == "partial",
                 **{key: answer[key] for key in ["via", "reason", "evidence"]},
+                "packages": [
+                    {
+                        "name": p["name"],
+                        "published": p["latest_published"],
+                        "requires_python": p["requires_python"],
+                        "repo_requires_python": p.get("repo_requires_python"),
+                    }
+                    for p in repo["packages"]
+                    if p["system"] == "PYPI"
+                ],
             }
         )
     return {
