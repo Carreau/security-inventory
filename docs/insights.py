@@ -727,6 +727,8 @@ def topic_json(data: Data, topic: dict) -> dict:
                         "published": p["latest_published"],
                         "requires_python": p["requires_python"],
                         "repo_requires_python": p.get("repo_requires_python"),
+                        "oldest_python": p.get("oldest_python"),
+                        "repo_oldest_python": p.get("repo_oldest_python"),
                     }
                     for p in repo["packages"]
                     if p["system"] == "PYPI"
