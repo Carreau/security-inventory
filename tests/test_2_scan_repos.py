@@ -24,6 +24,15 @@ def test_declared_package_skips_private_packages_and_templates():
     assert scan.declared_package("setup.py", 'setup(name="{{ cookiecutter.name }}")') is None
 
 
+def test_newest_tested_python_reads_matrices_and_skips_workflows_without_tests():
+    matrix = 'run: pytest\nmatrix:\n  python-version: ["3.9", "3.10"]\n  include:\n    - python: "3.12"\n'
+    block = 'run: pytest\npython-version:\n  - "3.11"\n  - "3.13"\n  - "pypy-3.15"\n# python-version: "3.16"'
+    release = 'runs-on: ubuntu-latest\npython-version: "3.14"'
+    assert scan.newest_tested_python([matrix]) == "3.12"
+    assert scan.newest_tested_python([matrix, block, release]) == "3.13"
+    assert scan.newest_tested_python([release]) is None
+
+
 def test_summarize_workflows_finds_triggers_secrets_and_publishing():
     reviewed = "on:  # zizmor: ignore[dangerous-triggers] only labels\n  pull_request_target:"
     assert scan.summarize_workflows({"a.yml": WORKFLOW, "b.yml": reviewed, "c.yml": "on: push"}) == {

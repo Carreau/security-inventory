@@ -1,6 +1,7 @@
 {
   "binder-examples/.github": {
     "head": "5e53dc746262e25542518f21dd27899a081defe7",
+    "last_commit": "2019-09-24",
     "n_files": 2,
     "file_types": {
       "other": 1,
@@ -12,7 +13,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -23,6 +25,7 @@
   },
   "binder-examples/appmode": {
     "head": "ef9cb16bf8002bde4a2dc39c8c40ed7ebbeab971",
+    "last_commit": "2019-03-26",
     "n_files": 7,
     "file_types": {
       "other": 3,
@@ -36,7 +39,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -47,6 +51,7 @@
   },
   "binder-examples/apt_install": {
     "head": "9d3102b9cd84bc7322779216f6493f6cbe8d82bb",
+    "last_commit": "2019-03-04",
     "n_files": 5,
     "file_types": {
       "other": 2,
@@ -59,7 +64,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -70,6 +76,7 @@
   },
   "binder-examples/binder-r-description": {
     "head": "435def5c37d4e3839396ef30854a6b4db0482252",
+    "last_commit": "2019-03-26",
     "n_files": 6,
     "file_types": {
       "other": 3,
@@ -83,7 +90,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -94,6 +102,7 @@
   },
   "binder-examples/bokeh": {
     "head": "407bbe93bbfd2d0a1e3bcd10e2571a61a55661aa",
+    "last_commit": "2020-04-03",
     "n_files": 9,
     "file_types": {
       "other": 3,
@@ -108,7 +117,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -119,6 +129,7 @@
   },
   "binder-examples/conda": {
     "head": "f00a783146e9c6a2ed9726f01fc09fbfbad2f89e",
+    "last_commit": "2023-02-16",
     "n_files": 5,
     "file_types": {
       "config": 2,
@@ -137,6 +148,7 @@
       "pull_request_target": {
         ".github/workflows/binder-badge.yml": false
       },
+      "tested_python": null,
       "disabled": []
     },
     "uses": [
@@ -150,6 +162,7 @@
   },
   "binder-examples/conda-freeze": {
     "head": "cce6dde7701a9f360c611fc9c20c32ab39ae8580",
+    "last_commit": "2019-03-02",
     "n_files": 3,
     "file_types": {
       "other": 1,
@@ -162,7 +175,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -173,6 +187,7 @@
   },
   "binder-examples/continuous-build": {
     "head": "17f9fa885d25cb6f9f37ce6efb3db60bc6da0940",
+    "last_commit": "2019-03-05",
     "n_files": 5,
     "file_types": {
       "config": 1,
@@ -186,7 +201,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -197,6 +213,7 @@
   },
   "binder-examples/data-quilt": {
     "head": "0aab7e952c5baf46bfa990e89d45922bc9c1865b",
+    "last_commit": "2019-07-09",
     "n_files": 6,
     "file_types": {
       "other": 2,
@@ -210,7 +227,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -221,6 +239,7 @@
   },
   "binder-examples/demo-julia": {
     "head": "5eebe6232eefc320e67457e65a3fb2fe5471d6af",
+    "last_commit": "2025-11-21",
     "n_files": 5,
     "file_types": {
       "other": 1,
@@ -234,7 +253,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -245,6 +265,7 @@
   },
   "binder-examples/dockerfile-rstudio": {
     "head": "249838f2ac7e018fdf560b930780cb4770faf049",
+    "last_commit": "2018-02-22",
     "n_files": 5,
     "file_types": {
       "other": 1,
@@ -259,7 +280,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -270,6 +292,7 @@
   },
   "binder-examples/getting-data": {
     "head": "fec63da8fed0a5b6866d6157a55a2f496c528bc8",
+    "last_commit": "2021-01-07",
     "n_files": 6,
     "file_types": {
       "other": 2,
@@ -283,7 +306,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -294,6 +318,7 @@
   },
   "binder-examples/getting-data-xroot": {
     "head": "c13d2a92cd8e0e2e81773ea21029ef85ac8eabd8",
+    "last_commit": "2019-05-24",
     "n_files": 2,
     "file_types": {
       "other": 1,
@@ -305,7 +330,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -316,6 +342,7 @@
   },
   "binder-examples/julia-python": {
     "head": "9b0da630e28b765a0fba777d7ade2a13457f2805",
+    "last_commit": "2024-05-29",
     "n_files": 9,
     "file_types": {
       "other": 2,
@@ -329,7 +356,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -340,6 +368,7 @@
   },
   "binder-examples/jupyter-extension": {
     "head": "fb927f1e7b7fcfbdc071cada312d3cc5104fa277",
+    "last_commit": "2021-09-16",
     "n_files": 5,
     "file_types": {
       "other": 2,
@@ -352,7 +381,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -363,6 +393,7 @@
   },
   "binder-examples/jupyter-rise": {
     "head": "b8fd564fb853102ea1577474ac2132467dae9dd1",
+    "last_commit": "2020-06-29",
     "n_files": 5,
     "file_types": {
       "other": 2,
@@ -376,7 +407,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -387,6 +419,7 @@
   },
   "binder-examples/jupyter-sos": {
     "head": "b1e5b13c99944371fc0257808d50c15b92e459da",
+    "last_commit": "2023-04-10",
     "n_files": 15,
     "file_types": {
       "other": 4,
@@ -401,7 +434,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -412,6 +446,7 @@
   },
   "binder-examples/jupyter-stacks": {
     "head": "b33625eac93e25f8433ed56f6ad09f000f2987e8",
+    "last_commit": "2019-03-26",
     "n_files": 3,
     "file_types": {
       "other": 2,
@@ -423,7 +458,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -434,6 +470,7 @@
   },
   "binder-examples/jupyter-stacks-datascience": {
     "head": "2df974bf0ba288933a34ae4da1a95e823cd046e9",
+    "last_commit": "2020-06-30",
     "n_files": 4,
     "file_types": {
       "other": 3,
@@ -445,7 +482,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -456,6 +494,7 @@
   },
   "binder-examples/jupyterlab": {
     "head": "be84880214e57de971825161a2cd02137de3b4ef",
+    "last_commit": "2019-09-16",
     "n_files": 8,
     "file_types": {
       "other": 4,
@@ -469,7 +508,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -480,6 +520,7 @@
   },
   "binder-examples/latex": {
     "head": "c5fb3dcf9f70e25f286b857e2d2f1b80d61d50ab",
+    "last_commit": "2021-07-04",
     "n_files": 9,
     "file_types": {
       "other": 3,
@@ -494,7 +535,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -505,6 +547,7 @@
   },
   "binder-examples/matplotlib-versions": {
     "head": "31e07abfcd47d2bf33322eca29e7ba53bd82b2d6",
+    "last_commit": "2019-02-15",
     "n_files": 3,
     "file_types": {
       "other": 1,
@@ -517,7 +560,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -528,6 +572,7 @@
   },
   "binder-examples/minimal-dockerfile": {
     "head": "2cd2202f6e6fa8c47c644a38262eb0c093f82d15",
+    "last_commit": "2021-09-22",
     "n_files": 3,
     "file_types": {
       "other": 2,
@@ -539,7 +584,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -550,6 +596,7 @@
   },
   "binder-examples/multi-language-demo": {
     "head": "faab8aaba6cb14ae30192e808847e7be90c3535f",
+    "last_commit": "2019-09-20",
     "n_files": 13,
     "file_types": {
       "other": 3,
@@ -564,7 +611,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -575,6 +623,7 @@
   },
   "binder-examples/nix": {
     "head": "296e5735fac9806f8331abde0355c8603861473e",
+    "last_commit": "2019-07-10",
     "n_files": 5,
     "file_types": {
       "other": 1,
@@ -588,7 +637,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -599,6 +649,7 @@
   },
   "binder-examples/octave": {
     "head": "83421cd1049dfeaead12f4a12e85e6b6c4426a96",
+    "last_commit": "2025-04-25",
     "n_files": 6,
     "file_types": {
       "other": 2,
@@ -612,7 +663,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -623,6 +675,7 @@
   },
   "binder-examples/pipfile": {
     "head": "21d4a4022b4af8302c892d935d6f890a7c74266f",
+    "last_commit": "2019-06-26",
     "n_files": 7,
     "file_types": {
       "other": 2,
@@ -637,7 +690,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -648,6 +702,7 @@
   },
   "binder-examples/python-conda_pip": {
     "head": "3b7126f39253f92bb13ce7ea155fd8a121082afe",
+    "last_commit": "2019-05-06",
     "n_files": 5,
     "file_types": {
       "other": 2,
@@ -661,7 +716,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -672,6 +728,7 @@
   },
   "binder-examples/python2_runtime": {
     "head": "d38469bff97fc3cb859f7405bffec513b05e65fa",
+    "last_commit": "2020-01-31",
     "n_files": 6,
     "file_types": {
       "other": 2,
@@ -684,7 +741,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -695,6 +753,7 @@
   },
   "binder-examples/python2_with_3": {
     "head": "9818f3ef34a08095e9180adc1eca866dff9de0d9",
+    "last_commit": "2019-03-26",
     "n_files": 8,
     "file_types": {
       "other": 2,
@@ -707,7 +766,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -718,6 +778,7 @@
   },
   "binder-examples/r": {
     "head": "41e70868b8ab1d59df91d555d6571f3a072d24c7",
+    "last_commit": "2025-12-17",
     "n_files": 14,
     "file_types": {
       "config": 1,
@@ -737,6 +798,7 @@
       "pull_request_target": {
         ".github/workflows/binder-badge.yml": false
       },
+      "tested_python": null,
       "disabled": []
     },
     "uses": [
@@ -750,6 +812,7 @@
   },
   "binder-examples/r-conda": {
     "head": "2092b79b5be4258ae193915519313076e49085e5",
+    "last_commit": "2026-09-26",
     "n_files": 3,
     "file_types": {
       "config": 2,
@@ -766,6 +829,7 @@
       "pull_request_target": {
         ".github/workflows/binder-badge.yml": false
       },
+      "tested_python": null,
       "disabled": []
     },
     "uses": [
@@ -779,6 +843,7 @@
   },
   "binder-examples/r_with_python": {
     "head": "b96091697eb5d8424464b702293a752c736c8dc8",
+    "last_commit": "2019-03-26",
     "n_files": 11,
     "file_types": {
       "other": 5,
@@ -793,7 +858,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -804,6 +870,7 @@
   },
   "binder-examples/remote_storage": {
     "head": "f7188a95afd848dae65d4ee944912cfdf3d81884",
+    "last_commit": "2019-03-26",
     "n_files": 4,
     "file_types": {
       "other": 1,
@@ -816,7 +883,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -827,6 +895,7 @@
   },
   "binder-examples/requirements": {
     "head": "505a59f0430cb6414a4acbdd88803ce33c7fd953",
+    "last_commit": "2026-03-09",
     "n_files": 7,
     "file_types": {
       "config": 2,
@@ -845,6 +914,7 @@
       "pull_request_target": {
         ".github/workflows/binder-badge.yml": false
       },
+      "tested_python": null,
       "disabled": []
     },
     "uses": [
@@ -858,6 +928,7 @@
   },
   "binder-examples/rocker": {
     "head": "0040956c9b1b1b6972e6182f5f1420109aac1db2",
+    "last_commit": "2019-03-26",
     "n_files": 13,
     "file_types": {
       "other": 6,
@@ -871,7 +942,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -882,6 +954,7 @@
   },
   "binder-examples/setup.py": {
     "head": "3f0437065094b5d70ed9856d0821927b58a62b16",
+    "last_commit": "2018-10-09",
     "n_files": 9,
     "file_types": {
       "other": 2,
@@ -896,7 +969,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -907,6 +981,7 @@
   },
   "binder-examples/stencila-multi": {
     "head": "7a049d68dffc3a1ca983affa6350b528b92e00bf",
+    "last_commit": "2018-11-21",
     "n_files": 11,
     "file_types": {
       "other": 8,
@@ -919,7 +994,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -930,6 +1006,7 @@
   },
   "binder-examples/stencila-py": {
     "head": "8b4466168142da743d970df304ff21668cd48d1a",
+    "last_commit": "2018-11-21",
     "n_files": 5,
     "file_types": {
       "other": 4,
@@ -941,7 +1018,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -952,6 +1030,7 @@
   },
   "binder-examples/stencila-r": {
     "head": "8b7e8ce10452db16b8388b4009b284906e30f2d1",
+    "last_commit": "2018-11-21",
     "n_files": 6,
     "file_types": {
       "other": 5,
@@ -963,7 +1042,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -974,6 +1054,7 @@
   },
   "binder-examples/tensorboard": {
     "head": "4a93712656de76499f636b61130aedb8f41c6a60",
+    "last_commit": "2020-01-23",
     "n_files": 9,
     "file_types": {
       "docs": 1,
@@ -988,7 +1069,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -999,6 +1081,7 @@
   },
   "binder-examples/voila": {
     "head": "049705607f6e85040ee1b6e9904200057585efde",
+    "last_commit": "2021-09-10",
     "n_files": 4,
     "file_types": {
       "other": 1,
@@ -1012,7 +1095,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -1023,6 +1107,7 @@
   },
   "binder-examples/zero-to-binder": {
     "head": "165d994d9191559da9eb9a48b1d85f52b088b29b",
+    "last_commit": "2019-01-29",
     "n_files": 10,
     "file_types": {
       "other": 2,
@@ -1037,7 +1122,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -1048,6 +1134,7 @@
   },
   "binder-examples/zero-to-jupyterhub-k8s": {
     "head": "d078c0eac148f3bee443f3d0cd18d1dbfacafe01",
+    "last_commit": "2023-03-07",
     "n_files": 205,
     "file_types": {
       "config": 69,
@@ -1078,7 +1165,8 @@
         "website",
         "cloud"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.11"
     },
     "uses": [
       "actions/checkout@v3",
@@ -1114,6 +1202,7 @@
   },
   "binderhub-ci-repos/cached-minimal-dockerfile": {
     "head": "596b52f10efb0c9befc0c4ae850cc5175297d71c",
+    "last_commit": "2020-11-18",
     "n_files": 2,
     "file_types": {
       "other": 1,
@@ -1125,7 +1214,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -1136,6 +1226,7 @@
   },
   "binderhub-ci-repos/lfs": {
     "head": "9abf54a17c3d31823b037b80e9ab0903c0e40694",
+    "last_commit": "2019-06-13",
     "n_files": 5,
     "file_types": {
       "other": 4,
@@ -1147,7 +1238,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -1158,6 +1250,7 @@
   },
   "binderhub-ci-repos/minimal-dockerfile": {
     "head": "fcf68531397429cffbe85135b5a07ee01368286c",
+    "last_commit": "2025-10-25",
     "n_files": 3,
     "file_types": {
       "config": 1,
@@ -1179,7 +1272,8 @@
       "publishes": [
         "container"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v5"
@@ -1192,6 +1286,7 @@
   },
   "binderhub-ci-repos/repo2docker-ci-clone-depth": {
     "head": "703322e9c6635ba1835d3b92eafbabeca0042c3e",
+    "last_commit": "2017-10-26",
     "n_files": 3,
     "file_types": {
       "other": 1,
@@ -1203,7 +1298,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -1214,6 +1310,7 @@
   },
   "binderhub-ci-repos/repo2docker-subdir-support": {
     "head": "cff1a76da66a249822fdcaf3b858ee5536e37876",
+    "last_commit": "2018-10-16",
     "n_files": 3,
     "file_types": {
       "docs": 3
@@ -1224,7 +1321,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -1235,6 +1333,7 @@
   },
   "binderhub-ci-repos/requirements": {
     "head": "20c4fe55a9b2c5011d228545e821b1c7b1723652",
+    "last_commit": "2018-09-17",
     "n_files": 4,
     "file_types": {
       "docs": 2,
@@ -1246,7 +1345,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -1257,6 +1357,7 @@
   },
   "ipython/.github": {
     "head": "e398cd69baa2b11ef1cbd3f88b0271c60d76325c",
+    "last_commit": "2026-12-03",
     "n_files": 2,
     "file_types": {
       "docs": 2
@@ -1267,7 +1368,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -1283,6 +1385,7 @@
   },
   "ipython/comm": {
     "head": "ba1c862a4cdb28d2aebc9b77c3b9616dbcffc44c",
+    "last_commit": "2026-09-02",
     "n_files": 17,
     "file_types": {
       "config": 8,
@@ -1314,7 +1417,8 @@
       "publishes": [
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.13"
     },
     "uses": [
       "actions/checkout@v5",
@@ -1337,6 +1441,7 @@
   },
   "ipython/ipykernel": {
     "head": "7940a0972ab7c1521eb652e5cd8ea36d31d144d4",
+    "last_commit": "2026-11-09",
     "n_files": 114,
     "file_types": {
       "other": 6,
@@ -1370,7 +1475,8 @@
       "publishes": [
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -1402,6 +1508,7 @@
   },
   "ipython/ipynb": {
     "head": "f82fe63596bff08c7e98743264b4a2a9dcf3b73f",
+    "last_commit": "2023-01-14",
     "n_files": 26,
     "file_types": {
       "other": 4,
@@ -1424,7 +1531,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -1435,6 +1543,7 @@
   },
   "ipython/ipyparallel": {
     "head": "37fddc92a7d7476843ce4f10bc1d130ab3d1930f",
+    "last_commit": "2026-12-01",
     "n_files": 305,
     "file_types": {
       "config": 42,
@@ -1466,7 +1575,8 @@
         "pypi",
         "container"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/cache@v6.1.0",
@@ -1500,6 +1610,7 @@
   },
   "ipython/ipython": {
     "head": "65fa4887fa7ae76f87c958202f57b01d635aed61",
+    "last_commit": "2026-12-02",
     "n_files": 511,
     "file_types": {
       "other": 18,
@@ -1538,7 +1649,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.15"
     },
     "uses": [
       "actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
@@ -1565,6 +1677,7 @@
   },
   "ipython/ipython-in-depth": {
     "head": "b2f9442aa52118dec44ccb0ee749ea63ac578bba",
+    "last_commit": "2021-09-10",
     "n_files": 249,
     "file_types": {
       "other": 22,
@@ -1582,7 +1695,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -1593,6 +1707,7 @@
   },
   "ipython/ipython-pygments-lexers": {
     "head": "80e13a5ff8397da8beb3f74a4cf78611b9c6f664",
+    "last_commit": "2026-12-03",
     "n_files": 12,
     "file_types": {
       "config": 6,
@@ -1621,7 +1736,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.15"
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -1648,6 +1764,7 @@
   },
   "ipython/ipython-website": {
     "head": "5088348a051aec0ccf5159f96ae0fa3335dd16e7",
+    "last_commit": "2025-10-05",
     "n_files": 112,
     "file_types": {
       "other": 6,
@@ -1663,7 +1780,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -1674,6 +1792,7 @@
   },
   "ipython/ipython.github.com": {
     "head": "f4cb7dcf177990f6bf65bbe5b8c3c789ecb91613",
+    "last_commit": "2026-06-02",
     "n_files": 107,
     "file_types": {
       "other": 20,
@@ -1704,7 +1823,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -1720,6 +1840,7 @@
   },
   "ipython/matplotlib-inline": {
     "head": "304a57caf39687137c2cc3b4dda3b1367da086d9",
+    "last_commit": "2026-12-02",
     "n_files": 17,
     "file_types": {
       "config": 6,
@@ -1747,7 +1868,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.15"
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -1770,6 +1892,7 @@
   },
   "ipython/pickleshare": {
     "head": "9f0a267b02063bc01bd8a44c54909dab62a590a8",
+    "last_commit": "2026-09-02",
     "n_files": 10,
     "file_types": {
       "config": 4,
@@ -1793,7 +1916,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.12"
     },
     "uses": [
       "actions/checkout@v4",
@@ -1807,6 +1931,7 @@
   },
   "ipython/traitlets": {
     "head": "a576f243ec6c7be0ac3d00b3ba294408a84b068e",
+    "last_commit": "2026-10-20",
     "n_files": 94,
     "file_types": {
       "other": 6,
@@ -1840,7 +1965,8 @@
       "publishes": [
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -1870,6 +1996,7 @@
   },
   "ipython/xkcd-font": {
     "head": "07bbde819cb01bf3f2476abe677149eeb7d64988",
+    "last_commit": "2026-11-04",
     "n_files": 135,
     "file_types": {
       "other": 8,
@@ -1896,6 +2023,7 @@
       "pull_request_target": {
         ".github/workflows/preview-link.yml": true
       },
+      "tested_python": null,
       "disabled": []
     },
     "uses": [
@@ -1925,6 +2053,7 @@
   },
   "jupyter-book/.github": {
     "head": "7080fd253008b9c8d77a7bdbf7211da0feeaadc2",
+    "last_commit": "2026-06-22",
     "n_files": 2,
     "file_types": {
       "config": 1,
@@ -1941,7 +2070,8 @@
         "GH_APP_PRIVATE_KEY"
       ],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "jupyter/pr-triage-board-bot@main"
@@ -1954,6 +2084,7 @@
   },
   "jupyter-book/blog": {
     "head": "29f4fa3fb560c5a4a14a6ddc7c83d572e544cf76",
+    "last_commit": "2026-11-19",
     "n_files": 52,
     "file_types": {
       "docs": 33,
@@ -1974,7 +2105,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -1991,6 +2123,7 @@
   },
   "jupyter-book/blog-plugin": {
     "head": "6afb81be34d73ae15e3bec34ba7d9694e4d51c0e",
+    "last_commit": "2025-12-17",
     "n_files": 21,
     "file_types": {
       "config": 7,
@@ -2010,7 +2143,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -2028,6 +2162,7 @@
   },
   "jupyter-book/book-theme-tailwind-quickstart": {
     "head": "6b49a1f0518723fc359368dd2da380849885c73c",
+    "last_commit": "2025-06-16",
     "n_files": 11,
     "file_types": {
       "config": 4,
@@ -2046,7 +2181,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -2063,6 +2199,7 @@
   },
   "jupyter-book/demo-scipy-2025": {
     "head": "5e7778b1b37af881cec3ff74465004ec62f501f9",
+    "last_commit": "2025-07-01",
     "n_files": 12,
     "file_types": {
       "config": 2,
@@ -2080,7 +2217,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -2098,6 +2236,7 @@
   },
   "jupyter-book/example-js-anywidget": {
     "head": "580c7a34f676338ababf659efb1bce671a0a532d",
+    "last_commit": "2026-03-04",
     "n_files": 9,
     "file_types": {
       "config": 5,
@@ -2124,7 +2263,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -2142,6 +2282,7 @@
   },
   "jupyter-book/example-js-plugin": {
     "head": "74feec2024b4f3e1f4d1c93eb5d47628fa8e92e6",
+    "last_commit": "2026-02-09",
     "n_files": 9,
     "file_types": {
       "config": 5,
@@ -2168,7 +2309,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -2187,6 +2329,7 @@
   },
   "jupyter-book/example-landing-pages": {
     "head": "427009bc9e9ae43866e24a61afcc57de6e3c8ae8",
+    "last_commit": "2025-07-01",
     "n_files": 14,
     "file_types": {
       "config": 2,
@@ -2205,7 +2348,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -2222,6 +2366,7 @@
   },
   "jupyter-book/example-multi-language-book": {
     "head": "79f60983934ebcde494250f3c8e97874db548385",
+    "last_commit": "2026-03-04",
     "n_files": 2,
     "file_types": {
       "other": 1,
@@ -2233,7 +2378,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -2244,6 +2390,7 @@
   },
   "jupyter-book/example-outputs": {
     "head": "d7ee89ea1ee65f9eac0261e99ba866392e832689",
+    "last_commit": "2026-01-31",
     "n_files": 27,
     "file_types": {
       "config": 2,
@@ -2262,7 +2409,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -2280,6 +2428,7 @@
   },
   "jupyter-book/example-python-plugin": {
     "head": "9795d0499c627384940bb988952394eaae968367",
+    "last_commit": "2025-05-14",
     "n_files": 7,
     "file_types": {
       "config": 2,
@@ -2297,7 +2446,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -2315,6 +2465,7 @@
   },
   "jupyter-book/example-stylesheets": {
     "head": "e4e99d4fef4acfb205dde38c351597eae958724b",
+    "last_commit": "2025-05-14",
     "n_files": 10,
     "file_types": {
       "config": 2,
@@ -2332,7 +2483,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -2349,6 +2501,7 @@
   },
   "jupyter-book/example-widgets": {
     "head": "a1710bb8e3102cb1122b36e0e8ab6334eb6869de",
+    "last_commit": "2026-02-24",
     "n_files": 8,
     "file_types": {
       "other": 1,
@@ -2370,7 +2523,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -2381,6 +2535,7 @@
   },
   "jupyter-book/github-action-playground": {
     "head": "0491103009f6ea6a8fb0970961cc75b873f01d31",
+    "last_commit": "2026-05-18",
     "n_files": 9,
     "file_types": {
       "config": 5,
@@ -2394,7 +2549,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v3",
@@ -2408,6 +2564,7 @@
   },
   "jupyter-book/hatch-deps-selector": {
     "head": "d36eb9c0e3957c1aac163fa601d8ae5b464afad7",
+    "last_commit": "2024-09-04",
     "n_files": 11,
     "file_types": {
       "config": 2,
@@ -2436,7 +2593,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -2454,6 +2612,7 @@
   },
   "jupyter-book/jb1-redirect-generator": {
     "head": "d70ce6d7df9f2dfc83bb1d409336c0cc3e20697f",
+    "last_commit": "2026-02-26",
     "n_files": 5,
     "file_types": {
       "other": 2,
@@ -2466,7 +2625,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -2477,6 +2637,7 @@
   },
   "jupyter-book/jupyter-book": {
     "head": "580c5fcc20293d72d11b1db04e1771f5a4664e18",
+    "last_commit": "2026-11-25",
     "n_files": 80,
     "file_types": {
       "config": 17,
@@ -2518,7 +2679,8 @@
         "jupyter_releaser",
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.13"
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -2544,6 +2706,7 @@
   },
   "jupyter-book/jupyter_releaser": {
     "head": "844b46d3bbc499831c32ed3a53469f55334dc9c3",
+    "last_commit": "2024-10-29",
     "n_files": 88,
     "file_types": {
       "config": 24,
@@ -2582,7 +2745,8 @@
         "npm",
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.12"
     },
     "uses": [
       "actions/checkout@v4",
@@ -2606,6 +2770,7 @@
   },
   "jupyter-book/jupyterbook.org": {
     "head": "ccb4857f9b10f607e29ce70f83be6e735135bf49",
+    "last_commit": "2026-10-21",
     "n_files": 52,
     "file_types": {
       "config": 6,
@@ -2627,7 +2792,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -2638,6 +2804,7 @@
   },
   "jupyter-book/jupyterlab-myst": {
     "head": "3aa2c99fe031a92727a49bf0f3ce083e8597de05",
+    "last_commit": "2026-11-12",
     "n_files": 122,
     "file_types": {
       "config": 28,
@@ -2687,6 +2854,7 @@
       "pull_request_target": {
         ".github/workflows/binder-on-pr.yml": false
       },
+      "tested_python": "3.12",
       "disabled": []
     },
     "uses": [
@@ -2715,6 +2883,7 @@
   },
   "jupyter-book/jupyterlab-myst-quickstart": {
     "head": "f6ef75642e3251876633c359b63b0cd76a5c2ce1",
+    "last_commit": "2023-07-05",
     "n_files": 11,
     "file_types": {
       "other": 1,
@@ -2728,7 +2897,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -2739,6 +2909,7 @@
   },
   "jupyter-book/legacy-demo-book": {
     "head": "8e2b450cf57313bb018aedde922015f82187f51e",
+    "last_commit": "2024-11-13",
     "n_files": 15,
     "file_types": {
       "config": 3,
@@ -2757,7 +2928,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v3",
@@ -2773,6 +2945,7 @@
   },
   "jupyter-book/myst-enhancement-proposals": {
     "head": "d3027b25abd427c24038739aac8c817cc5229d07",
+    "last_commit": "2026-03-22",
     "n_files": 22,
     "file_types": {
       "docs": 10,
@@ -2800,7 +2973,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -2972,7 +3146,8 @@
         "jupyter_releaser",
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v3",
@@ -2992,6 +3167,7 @@
   },
   "jupyter-book/mystmd": {
     "head": "c5cd9dfb996c54f30bf64338ba7d0f3f373da9af",
+    "last_commit": "2026-12-01",
     "n_files": 1803,
     "file_types": {
       "docs": 473,
@@ -3282,6 +3458,7 @@
       "pull_request_target": {
         ".github/workflows/enforce-label.yml": false
       },
+      "tested_python": null,
       "disabled": []
     },
     "uses": [
@@ -3309,6 +3486,7 @@
   },
   "jupyter-book/mystmd-quickstart": {
     "head": "caadbd885c2dee8a02b38ead4049d900678dc385",
+    "last_commit": "2025-01-03",
     "n_files": 13,
     "file_types": {
       "other": 1,
@@ -3322,7 +3500,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -3333,6 +3512,7 @@
   },
   "jupyter-book/mystmd.org": {
     "head": "78f0db446fb3e8c5bee106483bd9f2ffa8a976cc",
+    "last_commit": "2026-09-21",
     "n_files": 78,
     "file_types": {
       "config": 8,
@@ -3356,7 +3536,8 @@
         "VERCEL_TOKEN"
       ],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v3",
@@ -3370,6 +3551,7 @@
   },
   "jupyter-book/renaissance2026-myst": {
     "head": "547ca233e1f9e79151bc85ab4b64b1484b6502d4",
+    "last_commit": "2026-06-08",
     "n_files": 7,
     "file_types": {
       "other": 1,
@@ -3381,7 +3563,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -3392,6 +3575,7 @@
   },
   "jupyter-book/team-compass": {
     "head": "4fc155c35c4a08022f9d95f615eddd0db24f3dbb",
+    "last_commit": "2026-10-26",
     "n_files": 22,
     "file_types": {
       "other": 2,
@@ -3414,7 +3598,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -3425,6 +3610,7 @@
   },
   "jupyter-book/test-repo": {
     "head": "e64cbcbdbf5bf00b744ce874d993452d69fe2239",
+    "last_commit": "2026-01-09",
     "n_files": 1,
     "file_types": {
       "docs": 1
@@ -3435,7 +3621,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -3446,6 +3633,7 @@
   },
   "jupyter-book/thebe": {
     "head": "0e0c6879dc957b7749825b4da9295e8d88b52f4d",
+    "last_commit": "2026-06-22",
     "n_files": 296,
     "file_types": {
       "docs": 66,
@@ -3508,7 +3696,8 @@
         "npm",
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.9"
     },
     "uses": [
       "JamesIves/github-pages-deploy-action@v4",
@@ -3530,6 +3719,7 @@
   },
   "jupyter-book/thebe-binder-base": {
     "head": "0f4b0682ec70647edd1c8845d7a48b6eaae594cd",
+    "last_commit": "2023-04-27",
     "n_files": 2,
     "file_types": {
       "docs": 2
@@ -3540,7 +3730,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -3551,6 +3742,7 @@
   },
   "jupyter-book/vscode-mystmd": {
     "head": "4766925df74501e20e5118dde3b3fbb32309eb2d",
+    "last_commit": "2024-10-22",
     "n_files": 25,
     "file_types": {
       "code": 5,
@@ -3573,7 +3765,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -3584,6 +3777,7 @@
   },
   "jupyter-book/workshop-template": {
     "head": "96f3bb3f7ac89f5b946eb94ce03236ba154a94bf",
+    "last_commit": "2026-11-10",
     "n_files": 55,
     "file_types": {
       "other": 3,
@@ -3601,7 +3795,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "FreekPols/JB-workflows@main"
@@ -3614,6 +3809,7 @@
   },
   "jupyter-governance/.github": {
     "head": "850678d8a65a245f9081edf3b393df8f84109dfc",
+    "last_commit": "2025-04-16",
     "n_files": 3,
     "file_types": {
       "other": 1,
@@ -3625,7 +3821,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -3636,6 +3833,7 @@
   },
   "jupyter-governance/ec-team-compass": {
     "head": "b6730b35cdfc4edf1a311ad313399cd77a12b02d",
+    "last_commit": "2026-09-23",
     "n_files": 28,
     "file_types": {
       "config": 3,
@@ -3652,7 +3850,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -3682,7 +3881,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v7",
@@ -3699,6 +3899,7 @@
   },
   "jupyter-governance/jupyter-foundation-governing-board": {
     "head": "342afb672f020a0539abd31c66c45d172c667c06",
+    "last_commit": "2026-08-24",
     "n_files": 22,
     "file_types": {
       "config": 2,
@@ -3716,7 +3917,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -3733,6 +3935,7 @@
   },
   "jupyter-incubator/sparkmagic": {
     "head": "b29ce25afbaf943af7241061af79468638b87890",
+    "last_commit": "2026-11-20",
     "n_files": 194,
     "file_types": {
       "config": 28,
@@ -3770,7 +3973,8 @@
         "pypi",
         "container"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.12"
     },
     "uses": [
       "actions/checkout@v4",
@@ -3799,6 +4003,7 @@
   },
   "jupyter-server/.github": {
     "head": "23c98846f685b1ab6dee63fd9ecec03c410646a9",
+    "last_commit": "2026-11-23",
     "n_files": 10,
     "file_types": {
       "docs": 5,
@@ -3811,7 +4016,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -3827,6 +4033,7 @@
   },
   "jupyter-server/contributing-hour": {
     "head": "f8f67d039027e829e58edd3062e8829509805ce6",
+    "last_commit": "2022-06-02",
     "n_files": 1,
     "file_types": {
       "docs": 1
@@ -3837,7 +4044,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -3848,6 +4056,7 @@
   },
   "jupyter-server/enterprise_gateway": {
     "head": "849ba86aef3115215b43e6d5c0744edce14b5561",
+    "last_commit": "2026-11-20",
     "n_files": 342,
     "file_types": {
       "other": 31,
@@ -3876,7 +4085,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.11"
     },
     "uses": [
       "actions/checkout@v7",
@@ -3901,6 +4111,7 @@
   },
   "jupyter-server/extension-cookiecutter": {
     "head": "c03fda1fc878fd873b6482e77e9d34a9977e40b6",
+    "last_commit": "2022-12-07",
     "n_files": 27,
     "file_types": {
       "config": 10,
@@ -3918,7 +4129,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.11"
     },
     "uses": [
       "actions/checkout@v2",
@@ -3939,6 +4151,7 @@
   },
   "jupyter-server/fps": {
     "head": "ee24271002fb1039c22f1a50ffc92ca066c598ae",
+    "last_commit": "2026-11-21",
     "n_files": 39,
     "file_types": {
       "config": 8,
@@ -3971,7 +4184,8 @@
         "npm",
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.15"
     },
     "uses": [
       "actions/checkout@v7",
@@ -3995,6 +4209,7 @@
   },
   "jupyter-server/gateway_provisioners": {
     "head": "43c44cf4b6e58c191fead798248c07fe8b4730e8",
+    "last_commit": "2026-12-02",
     "n_files": 160,
     "file_types": {
       "other": 12,
@@ -4030,7 +4245,8 @@
         "npm",
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@v7",
@@ -4057,6 +4273,7 @@
   },
   "jupyter-server/jupyter-resource-usage": {
     "head": "793dafbc08ec05e321eddc23d300d89690f5cb2e",
+    "last_commit": "2026-11-20",
     "n_files": 77,
     "file_types": {
       "other": 5,
@@ -4098,7 +4315,8 @@
         "npm",
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.13"
     },
     "uses": [
       "actions/checkout@v4",
@@ -4119,6 +4337,7 @@
   },
   "jupyter-server/jupyter-scheduler": {
     "head": "955883c1b33a7c366df0e3e7d9a9523dff48c9b4",
+    "last_commit": "2026-02-09",
     "n_files": 197,
     "file_types": {
       "other": 9,
@@ -4163,7 +4382,8 @@
         "npm",
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.11"
     },
     "uses": [
       "actions/cache@v3",
@@ -4186,6 +4406,7 @@
   },
   "jupyter-server/jupyter_releaser": {
     "head": "a4bf7f37616a78f38a84a7db62d2af7e6a27ce67",
+    "last_commit": "2026-12-03",
     "n_files": 88,
     "file_types": {
       "config": 24,
@@ -4224,7 +4445,8 @@
         "npm",
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.13"
     },
     "uses": [
       "actions/checkout@v4",
@@ -4248,6 +4470,7 @@
   },
   "jupyter-server/jupyter_server": {
     "head": "c4c5a51d2cf77d31a266376582ee05c4d661ad4b",
+    "last_commit": "2026-11-18",
     "n_files": 342,
     "file_types": {
       "other": 14,
@@ -4297,7 +4520,8 @@
       "publishes": [
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.15"
     },
     "uses": [
       "actions/checkout@v6",
@@ -4324,6 +4548,7 @@
   },
   "jupyter-server/jupyter_server_fileid": {
     "head": "c2902acd44b63a421e7226c3bc8b6856943d4c0d",
+    "last_commit": "2026-10-13",
     "n_files": 35,
     "file_types": {
       "other": 5,
@@ -4356,7 +4581,8 @@
       "publishes": [
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.15"
     },
     "uses": [
       "actions/checkout@v4",
@@ -4383,6 +4609,7 @@
   },
   "jupyter-server/jupyter_server_mathjax": {
     "head": "286f3852ae2490f649c663638f3f2f2503599cf8",
+    "last_commit": "2022-07-14",
     "n_files": 19,
     "file_types": {
       "config": 7,
@@ -4407,7 +4634,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.10"
     },
     "uses": [
       "actions/cache@v2",
@@ -4426,6 +4654,7 @@
   },
   "jupyter-server/jupyter_server_terminals": {
     "head": "46563c0797a2d21526d0cc95c70dafc4e0e0440a",
+    "last_commit": "2026-01-14",
     "n_files": 39,
     "file_types": {
       "other": 5,
@@ -4458,7 +4687,8 @@
       "publishes": [
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.12"
     },
     "uses": [
       "actions/checkout@v4",
@@ -4481,6 +4711,7 @@
   },
   "jupyter-server/jupyter_ydoc": {
     "head": "7969ea4af3c992e7c0cc625df5f1a9e027dd8fff",
+    "last_commit": "2026-11-27",
     "n_files": 76,
     "file_types": {
       "config": 22,
@@ -4526,6 +4757,7 @@
         ".github/workflows/auto_author_assign.yml": false,
         ".github/workflows/enforce-label.yml": false
       },
+      "tested_python": "3.15",
       "disabled": []
     },
     "uses": [
@@ -4556,6 +4788,7 @@
   },
   "jupyter-server/jupyverse": {
     "head": "4d8ee287025a0fff3458f6df8fb89f93bbfa7fc6",
+    "last_commit": "2026-11-24",
     "n_files": 401,
     "file_types": {
       "config": 53,
@@ -4893,7 +5126,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.15"
     },
     "uses": [
       "actions/checkout@v6",
@@ -4911,6 +5145,7 @@
   },
   "jupyter-server/kernel_gateway": {
     "head": "8c483ff06e6b88a579137b5045d3b90c2826b8b0",
+    "last_commit": "2024-03-12",
     "n_files": 92,
     "file_types": {
       "other": 5,
@@ -4945,7 +5180,8 @@
       "publishes": [
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.12"
     },
     "uses": [
       "actions/checkout@v4",
@@ -4968,6 +5204,7 @@
   },
   "jupyter-server/pytest-jupyter": {
     "head": "9509dd22d3a29122373d8a5ae134632f10abce21",
+    "last_commit": "2025-10-16",
     "n_files": 33,
     "file_types": {
       "config": 9,
@@ -4999,7 +5236,8 @@
       "publishes": [
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@v4",
@@ -5022,6 +5260,7 @@
   },
   "jupyter-server/server-side-documents": {
     "head": "07842eb6e0d2834f128890e0e40f83fa8658975b",
+    "last_commit": "2026-11-17",
     "n_files": 16,
     "file_types": {
       "other": 3,
@@ -5038,7 +5277,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -5056,6 +5296,7 @@
   },
   "jupyter-server/synchronizer": {
     "head": "faa25ac7ba7683021a9026ac9e0512deadd837c8",
+    "last_commit": "2024-03-13",
     "n_files": 27,
     "file_types": {
       "config": 8,
@@ -5087,7 +5328,8 @@
       "publishes": [
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.12"
     },
     "uses": [
       "actions/checkout@v4",
@@ -5110,6 +5352,7 @@
   },
   "jupyter-server/team-compass": {
     "head": "945d10d11e3a73e29b9c2905615feab001ab3d74",
+    "last_commit": "2026-10-20",
     "n_files": 21,
     "file_types": {
       "other": 3,
@@ -5125,7 +5368,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -5136,6 +5380,7 @@
   },
   "jupyter-standards/.github": {
     "head": "fdeed5444fcdaaf32e99cf45931f4c1e2d843e93",
+    "last_commit": "2023-10-09",
     "n_files": 3,
     "file_types": {
       "other": 1,
@@ -5147,7 +5392,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -5158,6 +5404,7 @@
   },
   "jupyter-widgets/ipydatagrid": {
     "head": "0685635938395866ba3f9b62bcca8fa4c973d7d7",
+    "last_commit": "2026-01-15",
     "n_files": 328,
     "file_types": {
       "other": 3,
@@ -5200,7 +5447,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.12"
     },
     "uses": [
       "actions/checkout@v4",
@@ -5230,6 +5478,7 @@
   },
   "jupyter-widgets/ipyleaflet": {
     "head": "612f4ebb800e50c0bae84e4d2b6bd3e622b7a12c",
+    "last_commit": "2026-05-07",
     "n_files": 295,
     "file_types": {
       "config": 27,
@@ -5273,7 +5522,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.11"
     },
     "uses": [
       "actions/checkout@v2",
@@ -5294,6 +5544,7 @@
   },
   "jupyter-widgets/ipywidgets": {
     "head": "8ada3542abe85fdc52e2bfeeecc07f8db351cb9c",
+    "last_commit": "2026-08-19",
     "n_files": 494,
     "file_types": {
       "other": 35,
@@ -5389,6 +5640,7 @@
       "pull_request_target": {
         ".github/workflows/binder-on-pr.yml": false
       },
+      "tested_python": "3.13",
       "disabled": []
     },
     "uses": [
@@ -5420,6 +5672,7 @@
   },
   "jupyter-widgets/jupyterlab-sidecar": {
     "head": "02d394841ef3dbd4258b44a5d4ade750ea3167a6",
+    "last_commit": "2026-02-27",
     "n_files": 50,
     "file_types": {
       "other": 7,
@@ -5459,7 +5712,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.9"
     },
     "uses": [
       "actions/checkout@v3",
@@ -5481,6 +5735,7 @@
   },
   "jupyter-widgets/midicontrols": {
     "head": "54e1cc31842984c7e4b2e9b52960abb7546d25f8",
+    "last_commit": "2019-11-18",
     "n_files": 60,
     "file_types": {
       "other": 5,
@@ -5511,7 +5766,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -5522,6 +5778,7 @@
   },
   "jupyter-widgets/pythreejs": {
     "head": "584fe393ff593319ce33cd53dd94c8625aa01c88",
+    "last_commit": "2023-02-20",
     "n_files": 172,
     "file_types": {
       "config": 11,
@@ -5555,7 +5812,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.10"
     },
     "uses": [
       "actions/cache@v1",
@@ -5577,6 +5835,7 @@
   },
   "jupyter-widgets/team-compass": {
     "head": "1be9a4dd290ca82b1747108e5ad70497adb0bdf7",
+    "last_commit": "2025-12-12",
     "n_files": 2,
     "file_types": {
       "docs": 2
@@ -5587,7 +5846,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -5598,6 +5858,7 @@
   },
   "jupyter-widgets/traittypes": {
     "head": "9a1db7c182bf2884110958303bc3f54f9ed8414f",
+    "last_commit": "2025-10-22",
     "n_files": 25,
     "file_types": {
       "config": 3,
@@ -5622,7 +5883,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -5636,6 +5898,7 @@
   },
   "jupyter-widgets/tutorial": {
     "head": "95da869df06b890bd79a7e569672dd8a2725ce01",
+    "last_commit": "2024-06-14",
     "n_files": 144,
     "file_types": {
       "config": 5,
@@ -5660,6 +5923,7 @@
       "pull_request_target": {
         ".github/workflows/binder-badge.yml": false
       },
+      "tested_python": null,
       "disabled": []
     },
     "uses": [
@@ -5678,6 +5942,7 @@
   },
   "jupyter-widgets/tutorial-jupyterlite": {
     "head": "5cc14dcfea0e6a01a90b089d81683665bc2efe11",
+    "last_commit": "2022-07-12",
     "n_files": 6,
     "file_types": {
       "config": 2,
@@ -5695,7 +5960,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "JamesIves/github-pages-deploy-action@4.1.3",
@@ -5712,6 +5978,7 @@
   },
   "jupyter-widgets/widget-cookiecutter": {
     "head": "347b812631f9e92f32bd2a8ccd78958a8fa8abed",
+    "last_commit": "2024-01-22",
     "n_files": 26,
     "file_types": {
       "config": 9,
@@ -5728,7 +5995,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.10"
     },
     "uses": [
       "actions/checkout@v2",
@@ -5747,6 +6015,7 @@
   },
   "jupyter-widgets/widget-ts-cookiecutter": {
     "head": "7e3339c6d32fc21396c5d32c750db9ea246a9346",
+    "last_commit": "2024-02-07",
     "n_files": 62,
     "file_types": {
       "config": 17,
@@ -5765,7 +6034,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.10"
     },
     "uses": [
       "actions/checkout@v2",
@@ -5783,6 +6053,7 @@
   },
   "jupyter-xeus/.github": {
     "head": "4bdd59730a3c2a0a93ebf71254ad55eb7f243f0c",
+    "last_commit": "2024-01-12",
     "n_files": 2,
     "file_types": {
       "other": 1,
@@ -5794,7 +6065,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -5805,6 +6077,7 @@
   },
   "jupyter-xeus/cpp-terminal": {
     "head": "9f8a542ccd43f21946763318175461a76208af44",
+    "last_commit": "2026-12-02",
     "n_files": 144,
     "file_types": {
       "other": 9,
@@ -5826,7 +6099,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v7",
@@ -5858,6 +6132,7 @@
   },
   "jupyter-xeus/jupyter-xeus.github.io": {
     "head": "34caebc71cda1171698172dd28dd3a886d69b198",
+    "last_commit": "2019-12-16",
     "n_files": 6,
     "file_types": {
       "other": 1,
@@ -5870,7 +6145,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -5881,6 +6157,7 @@
   },
   "jupyter-xeus/xcanvas": {
     "head": "67ea6606673c3f4d8a3f1949b7ee34994b0a6b6a",
+    "last_commit": "2026-11-14",
     "n_files": 15,
     "file_types": {
       "config": 6,
@@ -5899,7 +6176,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "SimenB/github-actions-cpu-cores@v1",
@@ -5914,6 +6192,7 @@
   },
   "jupyter-xeus/xena": {
     "head": "4b8077be0abaf697907775ea82408f475ffae173",
+    "last_commit": "2020-12-15",
     "n_files": 10,
     "file_types": {
       "other": 2,
@@ -5927,7 +6206,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -5938,6 +6218,7 @@
   },
   "jupyter-xeus/xeus": {
     "head": "b0504f4c21762a7673a6575151dbf9d1f14f70d1",
+    "last_commit": "2026-11-17",
     "n_files": 107,
     "file_types": {
       "other": 6,
@@ -5957,7 +6238,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "SimenB/github-actions-cpu-cores@v2",
@@ -5973,6 +6255,7 @@
   },
   "jupyter-xeus/xeus-brainfuck": {
     "head": "0302ecf698b8bace54030eb8eae452110e7418ea",
+    "last_commit": "2026-03-20",
     "n_files": 50,
     "file_types": {
       "other": 4,
@@ -5989,7 +6272,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -6000,6 +6284,7 @@
   },
   "jupyter-xeus/xeus-client-test": {
     "head": "07d3a839ccfaf1d626e908d78689fbbc253fe9a0",
+    "last_commit": "2025-12-16",
     "n_files": 2,
     "file_types": {
       "other": 2
@@ -6010,7 +6295,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -6021,6 +6307,7 @@
   },
   "jupyter-xeus/xeus-cling": {
     "head": "3788b129dbacda2c5653e787412bbfb0319d6c7b",
+    "last_commit": "2025-10-27",
     "n_files": 96,
     "file_types": {
       "config": 16,
@@ -6037,7 +6324,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -6048,6 +6336,7 @@
   },
   "jupyter-xeus/xeus-cookiecutter": {
     "head": "6a656cbf823141020a21b9ad33be593e873a4e7d",
+    "last_commit": "2026-03-16",
     "n_files": 62,
     "file_types": {
       "docs": 13,
@@ -6069,7 +6358,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "SimenB/github-actions-cpu-cores@v2",
@@ -6085,6 +6375,7 @@
   },
   "jupyter-xeus/xeus-haskell": {
     "head": "9328563fc9794cd00717ff4776f9406d324a6c7b",
+    "last_commit": "2026-11-14",
     "n_files": 84,
     "file_types": {
       "other": 10,
@@ -6107,7 +6398,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/cache@v4",
@@ -6125,6 +6417,7 @@
   },
   "jupyter-xeus/xeus-lite": {
     "head": "d70c6cf9f2d6883b0669990886533b2fbb86a9dd",
+    "last_commit": "2026-11-17",
     "n_files": 25,
     "file_types": {
       "config": 6,
@@ -6143,7 +6436,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "SimenB/github-actions-cpu-cores@v2",
@@ -6158,6 +6452,7 @@
   },
   "jupyter-xeus/xeus-lua": {
     "head": "757dc513e5d8a1e495b90ad90dfcff63cd9f0375",
+    "last_commit": "2026-12-01",
     "n_files": 74,
     "file_types": {
       "docs": 8,
@@ -6179,7 +6474,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -6197,6 +6493,7 @@
   },
   "jupyter-xeus/xeus-nelson": {
     "head": "786e575970f8e6d34ea9807de67e430371512739",
+    "last_commit": "2024-07-12",
     "n_files": 42,
     "file_types": {
       "docs": 7,
@@ -6216,7 +6513,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -6230,6 +6528,7 @@
   },
   "jupyter-xeus/xeus-octave": {
     "head": "b203877568c000ebf46811d378fa67893351e470",
+    "last_commit": "2026-03-11",
     "n_files": 89,
     "file_types": {
       "docs": 11,
@@ -6252,7 +6551,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/cache@v5",
@@ -6295,7 +6595,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v5",
@@ -6311,6 +6612,7 @@
   },
   "jupyter-xeus/xeus-python-shell": {
     "head": "154993acb4aa49d34453dc5495de232c5fa52846",
+    "last_commit": "2026-08-14",
     "n_files": 11,
     "file_types": {
       "config": 2,
@@ -6340,7 +6642,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.13"
     },
     "uses": [
       "actions/checkout@v4",
@@ -6355,6 +6658,7 @@
   },
   "jupyter-xeus/xeus-python-wheel": {
     "head": "310bd3bc96438e4881a56825b5e0f33bdb40d53b",
+    "last_commit": "2026-11-05",
     "n_files": 26,
     "file_types": {
       "config": 12,
@@ -6387,7 +6691,8 @@
         "pypi",
         "container"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.15"
     },
     "uses": [
       "actions/checkout@v7",
@@ -6435,7 +6740,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v6",
@@ -6452,6 +6758,7 @@
   },
   "jupyter-xeus/xeus-sql": {
     "head": "545244a14554184eda41d281a1e7468820c80430",
+    "last_commit": "2026-11-17",
     "n_files": 52,
     "file_types": {
       "config": 8,
@@ -6472,7 +6779,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "SimenB/github-actions-cpu-cores@v2",
@@ -6487,6 +6795,7 @@
   },
   "jupyter-xeus/xeus-sqlite": {
     "head": "5ddf6bd99f2a7ef1daa1425400eddd7ae510c667",
+    "last_commit": "2026-11-17",
     "n_files": 46,
     "file_types": {
       "config": 10,
@@ -6509,7 +6818,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "SimenB/github-actions-cpu-cores@v2",
@@ -6526,6 +6836,7 @@
   },
   "jupyter-xeus/xeus-zmq": {
     "head": "435f5d40f28419a40f96592e3f3ade4f10bde3d7",
+    "last_commit": "2026-11-17",
     "n_files": 116,
     "file_types": {
       "config": 9,
@@ -6545,7 +6856,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -6560,6 +6872,7 @@
   },
   "jupyter-xeus/xhale": {
     "head": "2027eece5c6c971706b48916dfbe07609621dfac",
+    "last_commit": "2025-10-27",
     "n_files": 21,
     "file_types": {
       "config": 5,
@@ -6583,7 +6896,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -6594,6 +6908,7 @@
   },
   "jupyter-xeus/xleaflet": {
     "head": "fb418a2774ff627e05186f24c74bf5ccb9455ea6",
+    "last_commit": "2026-11-13",
     "n_files": 159,
     "file_types": {
       "config": 11,
@@ -6614,7 +6929,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "SimenB/github-actions-cpu-cores@v2",
@@ -6629,6 +6945,7 @@
   },
   "jupyter-xeus/xproperty": {
     "head": "d4fa869a37d7bcbea3c65a339f47cb2ab574d740",
+    "last_commit": "2026-11-11",
     "n_files": 32,
     "file_types": {
       "config": 5,
@@ -6649,7 +6966,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "SimenB/github-actions-cpu-cores@v2",
@@ -6664,6 +6982,7 @@
   },
   "jupyter-xeus/xvega": {
     "head": "78e9e6d0abd47dee3145a151c8b0ce44be785d46",
+    "last_commit": "2026-11-13",
     "n_files": 290,
     "file_types": {
       "config": 5,
@@ -6681,7 +7000,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -6695,6 +7015,7 @@
   },
   "jupyter-xeus/xvega-bindings": {
     "head": "0adb7d4b1c59b2af8f0e9c49dea0d9e1cb2f0d36",
+    "last_commit": "2026-11-14",
     "n_files": 13,
     "file_types": {
       "config": 3,
@@ -6712,7 +7033,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "SimenB/github-actions-cpu-cores@v2",
@@ -6727,6 +7049,7 @@
   },
   "jupyter-xeus/xwidgets": {
     "head": "559e0af175259890bdd52f369950dba7100af72c",
+    "last_commit": "2026-11-11",
     "n_files": 145,
     "file_types": {
       "other": 6,
@@ -6749,7 +7072,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "SimenB/github-actions-cpu-cores@v2",
@@ -6773,6 +7097,7 @@
   },
   "jupyter/.github": {
     "head": "c240347f9e5185e6dc1b14af678cbc0532ae3dcf",
+    "last_commit": "2026-09-14",
     "n_files": 3,
     "file_types": {
       "docs": 3
@@ -6783,7 +7108,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -6799,6 +7125,7 @@
   },
   "jupyter/accessibility": {
     "head": "e47d627a7f804f3d6a1395ea08326201555c28f1",
+    "last_commit": "2026-11-18",
     "n_files": 160,
     "file_types": {
       "config": 14,
@@ -6826,6 +7153,7 @@
       "pull_request_target": {
         ".github/workflows/docs-preview.yml": false
       },
+      "tested_python": null,
       "disabled": []
     },
     "uses": [
@@ -6846,6 +7174,7 @@
   },
   "jupyter/atom-notebook": {
     "head": "117e3171eb50f68e3dd22ca87e34e6020e041f6c",
+    "last_commit": "2020-10-29",
     "n_files": 19,
     "file_types": {
       "other": 7,
@@ -6868,7 +7197,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -6879,6 +7209,7 @@
   },
   "jupyter/cdn.jupyter.org": {
     "head": "a2076225aaaa169086015b62adc83a084c3be9f8",
+    "last_commit": "2020-03-04",
     "n_files": 14,
     "file_types": {
       "other": 11,
@@ -6891,7 +7222,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -6924,7 +7256,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -6945,6 +7278,7 @@
   },
   "jupyter/cookiecutter-docker-stacks": {
     "head": "f80c1af0855781a744dd5a7aa8e266d68f15be67",
+    "last_commit": "2026-11-03",
     "n_files": 43,
     "file_types": {
       "other": 7,
@@ -6962,7 +7296,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.12"
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -6981,6 +7316,7 @@
   },
   "jupyter/council": {
     "head": "2e51f59aac5c6fb54d0ee20e12ddd8d086ca3fb9",
+    "last_commit": "2026-05-22",
     "n_files": 3,
     "file_types": {
       "config": 1,
@@ -6993,7 +7329,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -7004,6 +7341,7 @@
   },
   "jupyter/design": {
     "head": "969b623cd3b7428822a758952b8a7d6646fff658",
+    "last_commit": "2025-01-09",
     "n_files": 104,
     "file_types": {
       "other": 11,
@@ -7017,7 +7355,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -7028,6 +7367,7 @@
   },
   "jupyter/distinguished-contributors": {
     "head": "cf8e054ae4dce9e9a9aa57a7ef28685a75bb7cd9",
+    "last_commit": "2025-11-07",
     "n_files": 5,
     "file_types": {
       "other": 2,
@@ -7039,7 +7379,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -7081,7 +7422,8 @@
       "publishes": [
         "container"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -7112,6 +7454,7 @@
   },
   "jupyter/docs-team-compass": {
     "head": "1ddc14e6cbfbe4eae04056581106a80dcc2a9ec4",
+    "last_commit": "2025-02-19",
     "n_files": 12,
     "file_types": {
       "config": 1,
@@ -7131,7 +7474,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -7145,6 +7489,7 @@
   },
   "jupyter/echo_kernel": {
     "head": "ad2ff4f47e9c9ef6b63c440ed5f8739a19b8ad12",
+    "last_commit": "2025-09-09",
     "n_files": 12,
     "file_types": {
       "config": 3,
@@ -7172,7 +7517,8 @@
       "publishes": [
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.12"
     },
     "uses": [
       "actions/checkout@v2",
@@ -7190,6 +7536,7 @@
   },
   "jupyter/enhancement-proposals": {
     "head": "6e4edce4445bd6d4cbd57741723d33f27a57cc4f",
+    "last_commit": "2026-11-06",
     "n_files": 56,
     "file_types": {
       "docs": 35,
@@ -7212,7 +7559,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v2",
@@ -7228,6 +7576,7 @@
   },
   "jupyter/foundations-and-standards-team-compass": {
     "head": "ebee4937dfddf2cf081d52520d995c9b78a09b28",
+    "last_commit": "2024-10-23",
     "n_files": 17,
     "file_types": {
       "config": 2,
@@ -7243,7 +7592,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -7254,6 +7604,7 @@
   },
   "jupyter/github-data": {
     "head": "6e358088ba18fab5a0fb8a811c995d191e39f6d4",
+    "last_commit": "2026-09-11",
     "n_files": 15,
     "file_types": {
       "config": 4,
@@ -7276,7 +7627,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -7297,6 +7649,7 @@
   },
   "jupyter/governance": {
     "head": "e2ba5352344f3b336d3dc43ed0bfe8ebab8533df",
+    "last_commit": "2026-10-30",
     "n_files": 64,
     "file_types": {
       "docs": 46,
@@ -7325,7 +7678,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/cache@v4",
@@ -7343,6 +7697,7 @@
   },
   "jupyter/ideas": {
     "head": "37bdd6acde0e72515b45e06f35d1f14a6b97b7a2",
+    "last_commit": "2018-09-12",
     "n_files": 1,
     "file_types": {
       "docs": 1
@@ -7353,7 +7708,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -7364,6 +7720,7 @@
   },
   "jupyter/jupyter": {
     "head": "9b003dddd744c1b82a21b24646c24f9656f9ec02",
+    "last_commit": "2026-11-20",
     "n_files": 238,
     "file_types": {
       "other": 56,
@@ -7394,7 +7751,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v2",
@@ -7410,6 +7768,7 @@
   },
   "jupyter/jupyter-communitycalls": {
     "head": "cf0213d47b84b2c10630f64d6773d7903ac48d83",
+    "last_commit": "2024-02-01",
     "n_files": 15,
     "file_types": {
       "docs": 9,
@@ -7422,7 +7781,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -7433,6 +7793,7 @@
   },
   "jupyter/jupyter-packaging": {
     "head": "4915fc8e36e38111b96c23e28e37b2873ca57907",
+    "last_commit": "2024-04-05",
     "n_files": 27,
     "file_types": {
       "other": 3,
@@ -7460,7 +7821,8 @@
       "publishes": [
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.12"
     },
     "uses": [
       "actions/checkout@v2",
@@ -7481,6 +7843,7 @@
   },
   "jupyter/jupyter-sphinx": {
     "head": "254f2905e921ac2fe48a39b35d2e95bacb06c645",
+    "last_commit": "2026-11-30",
     "n_files": 72,
     "file_types": {
       "config": 8,
@@ -7515,7 +7878,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.15"
     },
     "uses": [
       "actions/checkout@v7",
@@ -7535,6 +7899,7 @@
   },
   "jupyter/jupyter.github.io": {
     "head": "66623fc00697b9a521b2bb00b11a3fe85250c952",
+    "last_commit": "2026-12-01",
     "n_files": 331,
     "file_types": {
       "media": 240,
@@ -7556,7 +7921,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "Cyb3r-Jak3/html5validator-action@v7.1.1",
@@ -7578,6 +7944,7 @@
   },
   "jupyter/jupyter_client": {
     "head": "e8043c08887a26ae1186b7547512e9c8ad8706e2",
+    "last_commit": "2026-11-06",
     "n_files": 101,
     "file_types": {
       "config": 11,
@@ -7609,7 +7976,8 @@
       "publishes": [
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@v4",
@@ -7634,6 +8002,7 @@
   },
   "jupyter/jupyter_console": {
     "head": "29f882adec78a60a0891c69087436503493905ce",
+    "last_commit": "2026-09-14",
     "n_files": 32,
     "file_types": {
       "config": 4,
@@ -7660,7 +8029,8 @@
       "publishes": [
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.11"
     },
     "uses": [
       "actions/checkout@v2",
@@ -7712,7 +8082,8 @@
       "publishes": [
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.15"
     },
     "uses": [
       "actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
@@ -7744,6 +8115,7 @@
   },
   "jupyter/jupyter_events": {
     "head": "deb61b4924d808234d295fe316360f6478584acb",
+    "last_commit": "2026-09-28",
     "n_files": 62,
     "file_types": {
       "config": 21,
@@ -7777,7 +8149,8 @@
       "publishes": [
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.13"
     },
     "uses": [
       "actions/checkout@v4",
@@ -7799,6 +8172,7 @@
   },
   "jupyter/jupyter_kernel_test": {
     "head": "5f2c65271b48dc95fc75a9585cb1d6db0bb55557",
+    "last_commit": "2024-03-12",
     "n_files": 20,
     "file_types": {
       "other": 3,
@@ -7830,7 +8204,8 @@
       "publishes": [
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.12"
     },
     "uses": [
       "actions/checkout@v4",
@@ -7854,6 +8229,7 @@
   },
   "jupyter/jvm-magics": {
     "head": "4cba58776d3ceec4b195d9c91a8464321bbca8f7",
+    "last_commit": "2019-02-19",
     "n_files": 17,
     "file_types": {
       "other": 7,
@@ -7867,7 +8243,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -7878,6 +8255,7 @@
   },
   "jupyter/jvm-repr": {
     "head": "2e50ad4f70bde84018a1f1ee469517d2b63cd343",
+    "last_commit": "2020-01-16",
     "n_files": 21,
     "file_types": {
       "other": 7,
@@ -7891,7 +8269,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -7902,6 +8281,7 @@
   },
   "jupyter/kernel-protocol": {
     "head": "ea6f3c873925afd0ccd7faf9259ab16555855184",
+    "last_commit": "2023-06-12",
     "n_files": 12,
     "file_types": {
       "other": 3,
@@ -7916,7 +8296,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -7927,6 +8308,7 @@
   },
   "jupyter/kernel_gateway_demos": {
     "head": "cf92ed7115390c410b50487b490ec92a55fc22f0",
+    "last_commit": "2020-10-07",
     "n_files": 73,
     "file_types": {
       "other": 31,
@@ -7942,7 +8324,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -7953,6 +8336,7 @@
   },
   "jupyter/kernels-team-compass": {
     "head": "b7e090737d7ee542bfcb2596f1299d51338852f0",
+    "last_commit": "2025-03-13",
     "n_files": 18,
     "file_types": {
       "other": 3,
@@ -7968,7 +8352,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -7979,6 +8364,7 @@
   },
   "jupyter/markdown": {
     "head": "1165869d3967593bdf622c113ce103ff718ab569",
+    "last_commit": "2023-07-04",
     "n_files": 2,
     "file_types": {
       "other": 1,
@@ -7990,7 +8376,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -8001,6 +8388,7 @@
   },
   "jupyter/nbclassic": {
     "head": "7ee522cb50cccbab2453f698f3c6a1912ec9b9eb",
+    "last_commit": "2026-11-19",
     "n_files": 464,
     "file_types": {
       "other": 35,
@@ -8036,7 +8424,8 @@
         "npm",
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.13"
     },
     "uses": [
       "actions/cache@668228422ae6a00e4ad889ee87cd7109ec5666a7",
@@ -8068,6 +8457,7 @@
   },
   "jupyter/nbclient": {
     "head": "0811ff44c63c9853c4d6ba7265d7042ca7f8742a",
+    "last_commit": "2026-06-05",
     "n_files": 71,
     "file_types": {
       "config": 11,
@@ -8102,7 +8492,8 @@
       "publishes": [
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
@@ -8132,6 +8523,7 @@
   },
   "jupyter/nbconvert": {
     "head": "3793bf8574408dc6c38266b8c9a80be015285386",
+    "last_commit": "2026-11-30",
     "n_files": 276,
     "file_types": {
       "other": 10,
@@ -8167,7 +8559,8 @@
         "npm",
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@v6",
@@ -8191,6 +8584,7 @@
   },
   "jupyter/nbconvert-examples": {
     "head": "039724f4251cc8183f85534785fbee14809248ac",
+    "last_commit": "2019-01-13",
     "n_files": 56,
     "file_types": {
       "other": 14,
@@ -8205,7 +8599,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -8216,6 +8611,7 @@
   },
   "jupyter/nbdime": {
     "head": "744c97897e2c33a1b3f04f5834ee6e70478219a2",
+    "last_commit": "2026-06-10",
     "n_files": 417,
     "file_types": {
       "other": 9,
@@ -8271,6 +8667,7 @@
       "pull_request_target": {
         ".github/workflows/binder-badge.yml": false
       },
+      "tested_python": "3.14",
       "disabled": []
     },
     "uses": [
@@ -8299,6 +8696,7 @@
   },
   "jupyter/nbformat": {
     "head": "cfb73afdd2a7f358953f2a34f747fd0d0e9d6288",
+    "last_commit": "2026-10-15",
     "n_files": 130,
     "file_types": {
       "other": 7,
@@ -8338,7 +8736,8 @@
       "publishes": [
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@v7",
@@ -8367,6 +8766,7 @@
   },
   "jupyter/nbgrader": {
     "head": "0695a7585b9286df2a75a6836d3d00fef4c34b73",
+    "last_commit": "2026-11-30",
     "n_files": 609,
     "file_types": {
       "other": 38,
@@ -8422,6 +8822,7 @@
       "pull_request_target": {
         ".github/workflows/binder.yaml": false
       },
+      "tested_python": "3.14",
       "disabled": []
     },
     "uses": [
@@ -8446,6 +8847,7 @@
   },
   "jupyter/nbmanager": {
     "head": "dd26a71c0b625773dab582d47d713d574f2af84b",
+    "last_commit": "2019-01-27",
     "n_files": 28,
     "file_types": {
       "other": 3,
@@ -8467,7 +8869,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -8478,6 +8881,7 @@
   },
   "jupyter/nbviewer": {
     "head": "5fde5fecfbe2c1bdb19d451ca7e2ab698f985aa2",
+    "last_commit": "2026-09-04",
     "n_files": 184,
     "file_types": {
       "other": 9,
@@ -8517,7 +8921,8 @@
       "publishes": [
         "container"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@v6",
@@ -8541,6 +8946,7 @@
   },
   "jupyter/nbviewer.org-deploy": {
     "head": "46d27d053886a4ed2e2ee70b3abc754858476cdd",
+    "last_commit": "2026-09-04",
     "n_files": 26,
     "file_types": {
       "other": 7,
@@ -8571,7 +8977,8 @@
       "publishes": [
         "cloud"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.13"
     },
     "uses": [
       "actions/checkout@v7",
@@ -8592,6 +8999,7 @@
   },
   "jupyter/notebook": {
     "head": "1fab26550e1cb59f30e16876c0dc9c3003af5eeb",
+    "last_commit": "2026-12-04",
     "n_files": 387,
     "file_types": {
       "config": 88,
@@ -8720,6 +9128,7 @@
         ".github/workflows/auto_author_assign.yml": false,
         ".github/workflows/binder.yml": false
       },
+      "tested_python": "3.15",
       "disabled": []
     },
     "uses": [
@@ -8758,6 +9167,7 @@
   },
   "jupyter/notebook_shim": {
     "head": "e1baccba8e2201e41991eb1c6bd96ff94efa10cc",
+    "last_commit": "2026-10-15",
     "n_files": 26,
     "file_types": {
       "config": 9,
@@ -8790,7 +9200,8 @@
         "npm",
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.13"
     },
     "uses": [
       "actions/checkout@v2",
@@ -8848,7 +9259,8 @@
       "publishes": [
         "container"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -8876,6 +9288,7 @@
   },
   "jupyter/pr-triage-board-bot": {
     "head": "a2b556b277251241f05e394cfdfed5f1ad717893",
+    "last_commit": "2026-06-01",
     "n_files": 26,
     "file_types": {
       "config": 6,
@@ -8904,7 +9317,8 @@
         "GH_APP_PRIVATE_KEY"
       ],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -8919,6 +9333,7 @@
   },
   "jupyter/practice": {
     "head": "a32a166b71874d575bab44d69dbd6a0460b58b8f",
+    "last_commit": "2018-08-25",
     "n_files": 1,
     "file_types": {
       "docs": 1
@@ -8929,7 +9344,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -8940,6 +9356,7 @@
   },
   "jupyter/roadmap": {
     "head": "40c95da21278fd3c1ecf641777febb0259671ba5",
+    "last_commit": "2019-07-16",
     "n_files": 20,
     "file_types": {
       "other": 2,
@@ -8951,7 +9368,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -8962,6 +9380,7 @@
   },
   "jupyter/schema": {
     "head": "d36ebab55dd07d04d35058b24017d2b92234feb3",
+    "last_commit": "2026-11-06",
     "n_files": 13,
     "file_types": {
       "other": 3,
@@ -8984,7 +9403,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -8997,6 +9417,7 @@
   },
   "jupyter/security": {
     "head": "e93391ac0bd7496f35be2280fb34bb6223d27a90",
+    "last_commit": "2026-11-16",
     "n_files": 75,
     "file_types": {
       "other": 5,
@@ -9011,7 +9432,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -9052,7 +9474,8 @@
         "DEEPSEEK_API_KEY"
       ],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -9070,6 +9493,7 @@
   },
   "jupyter/software-steering-council-team-compass": {
     "head": "0fb17b29f685a3fe6e2c62fb1cdf0a4cd989ea14",
+    "last_commit": "2026-08-31",
     "n_files": 13,
     "file_types": {
       "other": 2,
@@ -9085,7 +9509,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -9096,6 +9521,7 @@
   },
   "jupyter/sphinxcontrib_github_alt": {
     "head": "d53e47dba537ae17ebecd66e1d23ff05ad94cce3",
+    "last_commit": "2020-04-27",
     "n_files": 6,
     "file_types": {
       "config": 2,
@@ -9112,7 +9538,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v2",
@@ -9128,6 +9555,7 @@
   },
   "jupyter/surveys": {
     "head": "81bbb9b0bc578f7c03387da60cd217b09ca34a92",
+    "last_commit": "2026-09-07",
     "n_files": 71,
     "file_types": {
       "config": 3,
@@ -9150,7 +9578,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -9167,6 +9596,7 @@
   },
   "jupyter/team-compass-template": {
     "head": "c12f15423ce3ffda5c68bed4dc614c02eb438ddf",
+    "last_commit": "2022-05-25",
     "n_files": 21,
     "file_types": {
       "other": 4,
@@ -9182,7 +9612,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -9193,6 +9624,7 @@
   },
   "jupyter/telemetry": {
     "head": "2975fcac06cb3ffa5872258669990f488547e0c1",
+    "last_commit": "2024-05-10",
     "n_files": 40,
     "file_types": {
       "config": 7,
@@ -9220,7 +9652,8 @@
       "publishes": [
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.9"
     },
     "uses": [
       "actions/cache@v2",
@@ -9240,6 +9673,7 @@
   },
   "jupyter/terminado": {
     "head": "7a851918a821d62e890ed7abbfd1b824f0a3fae5",
+    "last_commit": "2026-11-30",
     "n_files": 46,
     "file_types": {
       "other": 5,
@@ -9272,7 +9706,8 @@
       "publishes": [
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.15"
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -9302,6 +9737,7 @@
   },
   "jupyter/testpath": {
     "head": "5c6ccfda4db8ac9d5b89c304c1ede54a6d3d91c6",
+    "last_commit": "2026-09-15",
     "n_files": 28,
     "file_types": {
       "config": 4,
@@ -9326,7 +9762,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@v7",
@@ -9375,6 +9812,7 @@
       "pull_request_target": {
         ".github/workflows/rtd-preview.yml": false
       },
+      "tested_python": null,
       "disabled": []
     },
     "uses": [
@@ -9394,6 +9832,7 @@
   },
   "jupyter/try.jupyter.org": {
     "head": "e86948f0248b6a7fb9ffff988c503446b68cfd1d",
+    "last_commit": "2018-03-03",
     "n_files": 9,
     "file_types": {
       "other": 3,
@@ -9407,7 +9846,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -9418,6 +9858,7 @@
   },
   "jupytercon/2020-Cheukting": {
     "head": "5b2c1c5e59b80fa063547605abf0ab8924e2bfd1",
+    "last_commit": "2020-10-08",
     "n_files": 19,
     "file_types": {
       "config": 1,
@@ -9437,7 +9878,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v2",
@@ -9452,6 +9894,7 @@
   },
   "jupytercon/2020-ClusteringAlgorithms": {
     "head": "fd2eb8bd5f93b7b5f6a3f7f6418e49447a413f86",
+    "last_commit": "2020-10-06",
     "n_files": 50,
     "file_types": {
       "config": 1,
@@ -9471,7 +9914,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v2",
@@ -9486,6 +9930,7 @@
   },
   "jupytercon/2020-ericmjl": {
     "head": "e972b5a4cf50cf236d04a081ee1c49444e8b7416",
+    "last_commit": "2020-11-27",
     "n_files": 94,
     "file_types": {
       "docs": 10,
@@ -9508,7 +9953,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -9519,6 +9965,7 @@
   },
   "jupytercon/2020-eteq": {
     "head": "29f4c1223135cc3d705e28f09cc425dce9cb719b",
+    "last_commit": "2020-10-08",
     "n_files": 20,
     "file_types": {
       "config": 1,
@@ -9537,7 +9984,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v2",
@@ -9552,6 +10000,7 @@
   },
   "jupytercon/2020-ethics-culture-opensource-tutorial": {
     "head": "693475bdd8bbef6eae8f86574ce84d38d8bbafc3",
+    "last_commit": "2020-10-13",
     "n_files": 11,
     "file_types": {
       "config": 1,
@@ -9568,7 +10017,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v2",
@@ -9583,6 +10033,7 @@
   },
   "jupytercon/2020-jedbrown": {
     "head": "cab67b4b9d5591b27ee27265377ee3358884fa75",
+    "last_commit": "2020-09-21",
     "n_files": 11,
     "file_types": {
       "config": 1,
@@ -9599,7 +10050,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v2",
@@ -9614,6 +10066,7 @@
   },
   "jupytercon/2020-juanklopper": {
     "head": "a29a820280890ac09afbb988b3def13143a49ab7",
+    "last_commit": "2020-10-12",
     "n_files": 15,
     "file_types": {
       "other": 1,
@@ -9628,7 +10081,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -9639,6 +10093,7 @@
   },
   "jupytercon/2020-jupyterbook-with-turing-way": {
     "head": "7d7baf2b8df420299e6ea0af054693680857a503",
+    "last_commit": "2020-10-28",
     "n_files": 143,
     "file_types": {
       "config": 11,
@@ -9657,7 +10112,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v2",
@@ -9672,6 +10128,7 @@
   },
   "jupytercon/2020-mattharrison": {
     "head": "2124d7e14b1912b508e4fc7d3193e6f8015b15ad",
+    "last_commit": "2020-09-10",
     "n_files": 31,
     "file_types": {
       "config": 1,
@@ -9689,7 +10146,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v2",
@@ -9704,6 +10162,7 @@
   },
   "jupytercon/2020-OpenSourceCommunities": {
     "head": "1c0cec10a92a78185900afe4672cb28b513f7efb",
+    "last_commit": "2020-10-01",
     "n_files": 27,
     "file_types": {
       "config": 1,
@@ -9721,7 +10180,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v2",
@@ -9736,6 +10196,7 @@
   },
   "jupytercon/2020-OpenSourceFunding": {
     "head": "6416d0e8c541cc1db44fc79ca9614a9ea1acf248",
+    "last_commit": "2020-10-09",
     "n_files": 23,
     "file_types": {
       "config": 3,
@@ -9753,7 +10214,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v2",
@@ -9768,6 +10230,7 @@
   },
   "jupytercon/2020-posters-033-stix": {
     "head": "d4d7a030fcc2ccd3dd5e6b65de0f744fbefc5a83",
+    "last_commit": "2020-10-13",
     "n_files": 2,
     "file_types": {
       "notebook": 1,
@@ -9779,7 +10242,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -9790,6 +10254,7 @@
   },
   "jupytercon/2020-posters-047-lee": {
     "head": "b9632556c31a231d336c617a18464b777d3ef410",
+    "last_commit": "2020-10-13",
     "n_files": 2,
     "file_types": {
       "notebook": 1,
@@ -9801,7 +10266,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -9812,6 +10278,7 @@
   },
   "jupytercon/2020-posters-048-Grosch": {
     "head": "cddde46a5e62a70629f33d8c787c77cda8e66060",
+    "last_commit": "2020-10-13",
     "n_files": 5,
     "file_types": {
       "notebook": 4,
@@ -9823,7 +10290,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -9834,6 +10302,7 @@
   },
   "jupytercon/2020-posters-057-lippert": {
     "head": "3d381f12b34096584a6c321f23d173c15c704b40",
+    "last_commit": "2020-10-13",
     "n_files": 2,
     "file_types": {
       "notebook": 1,
@@ -9845,7 +10314,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -9856,6 +10326,7 @@
   },
   "jupytercon/2020-posters-103-brochart": {
     "head": "bd33d4ad4f86c9378476c16fd5f7c18190318cf1",
+    "last_commit": "2020-10-13",
     "n_files": 2,
     "file_types": {
       "notebook": 1,
@@ -9867,7 +10338,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -9878,6 +10350,7 @@
   },
   "jupytercon/2020-sdruskat": {
     "head": "25da3574f48c7ea33905f543817f527fc1fb4979",
+    "last_commit": "2020-10-09",
     "n_files": 14,
     "file_types": {
       "config": 1,
@@ -9896,7 +10369,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v2",
@@ -9911,6 +10385,7 @@
   },
   "jupytercon/2020-shlomihod": {
     "head": "c992e2b547192b1fa1c0c5dc9579f03d6ca718bc",
+    "last_commit": "2020-10-06",
     "n_files": 143,
     "file_types": {
       "config": 1,
@@ -9930,7 +10405,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v2",
@@ -9945,6 +10421,7 @@
   },
   "jupytercon/2020-tracks": {
     "head": "0ca4f83411e39908594949f1552247500ee52735",
+    "last_commit": "2020-10-11",
     "n_files": 19,
     "file_types": {
       "docs": 1,
@@ -9956,7 +10433,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -9967,6 +10445,7 @@
   },
   "jupytercon/2020-widgets-tutorial": {
     "head": "d29de1826a1788a611e3fd5bbaf01dc690fe2f3d",
+    "last_commit": "2026-10-26",
     "n_files": 114,
     "file_types": {
       "config": 3,
@@ -9988,7 +10467,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v2",
@@ -10003,6 +10483,7 @@
   },
   "jupytercon/2020-willingc": {
     "head": "8eda34a294cc8f1e9572fd49cb7aa7c794e762c2",
+    "last_commit": "2020-10-10",
     "n_files": 24,
     "file_types": {
       "config": 1,
@@ -10020,7 +10501,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v2",
@@ -10035,6 +10517,7 @@
   },
   "jupytercon/2020-zronaghi": {
     "head": "b88a9683105d8ed0599b329e3a4b4a35ac8a5897",
+    "last_commit": "2020-10-05",
     "n_files": 22,
     "file_types": {
       "config": 2,
@@ -10054,7 +10537,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v2",
@@ -10069,6 +10553,7 @@
   },
   "jupytercon/conf-session2020": {
     "head": "d3345dcdc2a67ae35981f0ae9849e7b24b5c2ea6",
+    "last_commit": "2020-08-28",
     "n_files": 4,
     "file_types": {
       "docs": 4
@@ -10079,7 +10564,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -10090,6 +10576,7 @@
   },
   "jupytercon/jupytercon2020-developingextensions": {
     "head": "5b9b902aae6b2ecf28592322160d68503c03d0e8",
+    "last_commit": "2020-10-08",
     "n_files": 39,
     "file_types": {
       "config": 5,
@@ -10132,7 +10619,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v2",
@@ -10147,6 +10635,7 @@
   },
   "jupytercon/jupytercon2020-website": {
     "head": "50e3ab8c5f247526e6e3b001ca6e08f11bfd529d",
+    "last_commit": "2022-10-21",
     "n_files": 174,
     "file_types": {
       "config": 7,
@@ -10167,7 +10656,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "JamesIves/github-pages-deploy-action@releases/v3",
@@ -10182,6 +10672,7 @@
   },
   "jupytercon/tutorial2020": {
     "head": "ed56a9570f7655578ddf42c37185926304a06162",
+    "last_commit": "2020-09-07",
     "n_files": 11,
     "file_types": {
       "config": 1,
@@ -10198,7 +10689,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v2",
@@ -10213,6 +10705,7 @@
   },
   "jupyterhealth/.github": {
     "head": "54e19bd6cd7d319ec36e3f09141af77ae0fc5b7f",
+    "last_commit": "2026-10-22",
     "n_files": 1,
     "file_types": {
       "docs": 1
@@ -10223,7 +10716,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -10234,6 +10728,7 @@
   },
   "jupyterhealth/demos": {
     "head": "2238d949729466053d100298041173268b9985fd",
+    "last_commit": "2026-10-26",
     "n_files": 63,
     "file_types": {
       "config": 4,
@@ -10255,7 +10750,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -10276,6 +10772,7 @@
   },
   "jupyterhealth/edgemed-demo-app": {
     "head": "246acc62c92d9124e3a954111e1ddbb9ed1b0d92",
+    "last_commit": "2026-10-20",
     "n_files": 257,
     "file_types": {
       "other": 161,
@@ -10290,7 +10787,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -10301,6 +10799,7 @@
   },
   "jupyterhealth/fhir-cross-version": {
     "head": "8113cd23751e23824816298af4bed8d41018beb0",
+    "last_commit": "2026-03-25",
     "n_files": 3462,
     "file_types": {
       "other": 1207,
@@ -10314,7 +10813,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -10325,6 +10825,7 @@
   },
   "jupyterhealth/helm-charts": {
     "head": "b6a373bc8588467ef1ab9f42245848c78e9b1f66",
+    "last_commit": "2026-11-11",
     "n_files": 54,
     "file_types": {
       "config": 44,
@@ -10352,7 +10853,8 @@
       "publishes": [
         "container"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.13"
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -10379,6 +10881,7 @@
   },
   "jupyterhealth/hub": {
     "head": "6d82819685895ca683f8f22afe48c18bd03d866d",
+    "last_commit": "2026-10-05",
     "n_files": 17,
     "file_types": {
       "config": 2,
@@ -10398,7 +10901,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -10414,6 +10918,7 @@
   },
   "jupyterhealth/initiatives": {
     "head": "dba239a3648634610f9a85415ce2510ad929d3f0",
+    "last_commit": "2026-10-14",
     "n_files": 22,
     "file_types": {
       "config": 7,
@@ -10439,7 +10944,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd",
@@ -10466,6 +10972,7 @@
   },
   "jupyterhealth/jhe-smart-demo": {
     "head": "dd1fa7e1d5204a4f7e68ea5864f941579bf4bca4",
+    "last_commit": "2026-02-04",
     "n_files": 31,
     "file_types": {
       "other": 7,
@@ -10482,7 +10989,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -10497,6 +11005,7 @@
   },
   "jupyterhealth/jhe-stress": {
     "head": "2c118bfb90ee6ab082d6963bfcc7d357559d8164",
+    "last_commit": "2026-09-23",
     "n_files": 9,
     "file_types": {
       "other": 3,
@@ -10519,7 +11028,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -10540,6 +11050,7 @@
   },
   "jupyterhealth/jupyter-smart-on-fhir": {
     "head": "a0a31bb850d0c53d5e3b61a7326a36ca6bba5c31",
+    "last_commit": "2026-10-07",
     "n_files": 22,
     "file_types": {
       "config": 6,
@@ -10567,7 +11078,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.12"
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -10595,6 +11107,7 @@
   },
   "jupyterhealth/jupyterhealth-client": {
     "head": "15d88eb66276a393f3f6cf0f94ebab42a7e93953",
+    "last_commit": "2026-10-12",
     "n_files": 25,
     "file_types": {
       "config": 8,
@@ -10623,7 +11136,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -10650,6 +11164,7 @@
   },
   "jupyterhealth/jupyterhealth-demo-deploy": {
     "head": "b0dfebbd89329843264dd6b1ff58edab69a544ea",
+    "last_commit": "2026-11-11",
     "n_files": 34,
     "file_types": {
       "config": 26,
@@ -10668,7 +11183,8 @@
       "publishes": [
         "cloud"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.13"
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -10692,6 +11208,7 @@
   },
   "jupyterhealth/jupyterhealth-exchange": {
     "head": "f31d3655f9a604a3d3a93e2f3a7090a2ef8ac784",
+    "last_commit": "2026-11-20",
     "n_files": 948,
     "file_types": {
       "other": 10,
@@ -10740,7 +11257,8 @@
       "publishes": [
         "container"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.11"
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -10771,6 +11289,7 @@
   },
   "jupyterhealth/jupyterhealth-sof-provider-template": {
     "head": "4a86d186a433c326504378bdb49983848d6f9623",
+    "last_commit": "2026-10-07",
     "n_files": 35,
     "file_types": {
       "other": 6,
@@ -10799,7 +11318,8 @@
       "publishes": [
         "container"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.11"
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -10824,6 +11344,7 @@
   },
   "jupyterhealth/jupyterhealth-software": {
     "head": "dcf1b072fcd06488968716019d2fe5b59890c96e",
+    "last_commit": "2024-06-20",
     "n_files": 1,
     "file_types": {
       "docs": 1
@@ -10834,7 +11355,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -10845,6 +11367,7 @@
   },
   "jupyterhealth/jupyterhealth.github.io": {
     "head": "f9f9cc02f407d35aea35ca01ba46165ac0c2f137",
+    "last_commit": "2026-10-23",
     "n_files": 20,
     "file_types": {
       "config": 3,
@@ -10864,7 +11387,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -10880,6 +11404,7 @@
   },
   "jupyterhealth/jupyterhealth.org": {
     "head": "48476c650fb35be0fb0a5b9991a1644fc7a835f1",
+    "last_commit": "2026-11-16",
     "n_files": 963,
     "file_types": {
       "config": 57,
@@ -10916,7 +11441,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v6",
@@ -10936,6 +11462,7 @@
   },
   "jupyterhealth/myst-site-article": {
     "head": "43d27b4bf59c8a990df2dab2a3473c9043e05dd3",
+    "last_commit": "2024-04-22",
     "n_files": 24,
     "file_types": {
       "config": 4,
@@ -10953,7 +11480,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -10970,6 +11498,7 @@
   },
   "jupyterhealth/myst-site-book": {
     "head": "f27d0813090423b11d7466ea0e2971a792da2b2d",
+    "last_commit": "2024-05-08",
     "n_files": 24,
     "file_types": {
       "config": 4,
@@ -10987,7 +11516,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -11004,6 +11534,7 @@
   },
   "jupyterhealth/omh-shim": {
     "head": "77dd95d081968342c4c7cdf42e19f117ee303d0a",
+    "last_commit": "2026-11-11",
     "n_files": 145,
     "file_types": {
       "config": 117,
@@ -11032,7 +11563,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd",
@@ -11055,6 +11587,7 @@
   },
   "jupyterhealth/partner-client-docker": {
     "head": "27e63298a95c92071beba854ace9bbcc0d1717e4",
+    "last_commit": "2024-04-07",
     "n_files": 16,
     "file_types": {
       "other": 4,
@@ -11068,7 +11601,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -11079,6 +11613,7 @@
   },
   "jupyterhealth/singleuser-image": {
     "head": "e980a453ad2d7a7871a55747b4d3c45dd29c1595",
+    "last_commit": "2026-10-14",
     "n_files": 16,
     "file_types": {
       "config": 6,
@@ -11101,7 +11636,8 @@
       "publishes": [
         "container"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v7",
@@ -11119,6 +11655,7 @@
   },
   "jupyterhealth/sof-cgm-demo": {
     "head": "c69e01f6639bfa509434cff4098c4d909e813d5e",
+    "last_commit": "2026-10-08",
     "n_files": 36,
     "file_types": {
       "other": 6,
@@ -11147,7 +11684,8 @@
       "publishes": [
         "container"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.11"
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -11172,6 +11710,7 @@
   },
   "jupyterhealth/software-documentation": {
     "head": "322bbee610eae3db7a442fd18be154d001c46210",
+    "last_commit": "2026-11-09",
     "n_files": 71,
     "file_types": {
       "config": 12,
@@ -11200,7 +11739,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -11221,6 +11761,7 @@
   },
   "jupyterhealth/team-compass": {
     "head": "86708c186b15aa68cfa41b316655d50ef68fced5",
+    "last_commit": "2025-09-15",
     "n_files": 3,
     "file_types": {
       "other": 2,
@@ -11232,7 +11773,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -11243,6 +11785,7 @@
   },
   "jupyterhub/.github": {
     "head": "f12ab68d0ac7e98a97c6d25cf73b4c8738a18b33",
+    "last_commit": "2026-12-03",
     "n_files": 11,
     "file_types": {
       "docs": 6,
@@ -11255,7 +11798,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -11266,6 +11810,7 @@
   },
   "jupyterhub/action-get-quayio-tags": {
     "head": "e74b6facf42391be49cb1a36f18eaf37118b4c23",
+    "last_commit": "2026-12-03",
     "n_files": 30,
     "file_types": {
       "other": 6,
@@ -11283,7 +11828,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v7.0.1",
@@ -11300,6 +11846,7 @@
   },
   "jupyterhub/action-k3s-helm": {
     "head": "6da89b79178a4f74d94114306c5c39df06d28b1c",
+    "last_commit": "2026-07-01",
     "n_files": 18,
     "file_types": {
       "config": 13,
@@ -11319,7 +11866,8 @@
       "publishes": [
         "cloud"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "Actions-R-Us/actions-tagger@v2",
@@ -11339,6 +11887,7 @@
   },
   "jupyterhub/action-k8s-await-workloads": {
     "head": "f2f60c4ab11cea683b3ac272a1476d0a6643c03b",
+    "last_commit": "2026-01-12",
     "n_files": 38,
     "file_types": {
       "other": 6,
@@ -11359,7 +11908,8 @@
       "publishes": [
         "cloud"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.12"
     },
     "uses": [
       "Actions-R-Us/actions-tagger@330ddfac760021349fef7ff62b372f2f691c20fb",
@@ -11383,6 +11933,7 @@
   },
   "jupyterhub/action-k8s-namespace-report": {
     "head": "c218f103e8e9aa6169879b4317401469c2e925ed",
+    "last_commit": "2026-03-16",
     "n_files": 14,
     "file_types": {
       "config": 9,
@@ -11402,7 +11953,8 @@
       "publishes": [
         "cloud"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "Actions-R-Us/actions-tagger@v2",
@@ -11417,6 +11969,7 @@
   },
   "jupyterhub/action-major-minor-tag-calculator": {
     "head": "907fffd734898682c7f622b3d9a81821c4a2f207",
+    "last_commit": "2026-12-01",
     "n_files": 21,
     "file_types": {
       "other": 5,
@@ -11442,7 +11995,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "Actions-R-Us/actions-tagger@330ddfac760021349fef7ff62b372f2f691c20fb",
@@ -11458,6 +12012,7 @@
   },
   "jupyterhub/autodoc-traits": {
     "head": "339425f57a35c47a1435b0b3330749f3f1d7f1b8",
+    "last_commit": "2026-08-11",
     "n_files": 33,
     "file_types": {
       "other": 3,
@@ -11485,7 +12040,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -11510,6 +12066,7 @@
   },
   "jupyterhub/batchspawner": {
     "head": "451dcf171cff7883904845d5de8c5e5e250b64d9",
+    "last_commit": "2025-10-01",
     "n_files": 23,
     "file_types": {
       "other": 3,
@@ -11540,7 +12097,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.12"
     },
     "uses": [
       "actions/checkout@v5",
@@ -11563,6 +12121,7 @@
   },
   "jupyterhub/binder-billing": {
     "head": "03da4faf549955782326cbc3e4d1e30da8be6eb2",
+    "last_commit": "2020-01-03",
     "n_files": 5,
     "file_types": {
       "other": 2,
@@ -11576,7 +12135,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -11587,6 +12147,7 @@
   },
   "jupyterhub/binder-data": {
     "head": "c66d69e6aa14a5edae56b9b874e0e8b93d31224f",
+    "last_commit": "2026-06-05",
     "n_files": 13,
     "file_types": {
       "config": 4,
@@ -11607,7 +12168,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -11627,6 +12189,7 @@
   },
   "jupyterhub/binderhub": {
     "head": "092a0351d1ca51fa49614076bcff5c1374792d87",
+    "last_commit": "2026-12-01",
     "n_files": 232,
     "file_types": {
       "other": 20,
@@ -11681,7 +12244,8 @@
         "website",
         "cloud"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.15"
     },
     "uses": [
       "actions/checkout@v7",
@@ -11742,7 +12306,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd",
@@ -11811,7 +12376,8 @@
         "npm",
         "container"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v7",
@@ -11834,6 +12400,7 @@
   },
   "jupyterhub/design": {
     "head": "a037b7487f24e3735bd0b534d55823fedfcd8edc",
+    "last_commit": "2025-09-16",
     "n_files": 79,
     "file_types": {
       "other": 2,
@@ -11848,7 +12415,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -11863,6 +12431,7 @@
   },
   "jupyterhub/docker-image-cleaner": {
     "head": "b305d4fd0fd20c0ea38b2fbb6f93c83d3faaed19",
+    "last_commit": "2026-08-27",
     "n_files": 21,
     "file_types": {
       "other": 5,
@@ -11897,7 +12466,8 @@
         "pypi",
         "container"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.13"
     },
     "uses": [
       "actions/checkout@v7",
@@ -11953,7 +12523,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.13"
     },
     "uses": [
       "actions/checkout@v7",
@@ -11976,6 +12547,7 @@
   },
   "jupyterhub/escapism": {
     "head": "ae458c5ad90e66d42c5e55e97e1b72e128cf0b99",
+    "last_commit": "2026-06-02",
     "n_files": 12,
     "file_types": {
       "config": 5,
@@ -12002,7 +12574,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@v6",
@@ -12027,6 +12600,7 @@
   },
   "jupyterhub/firstuseauthenticator": {
     "head": "439b3a7d8920e9ec6ade8e1f38ffedae03d12603",
+    "last_commit": "2026-10-23",
     "n_files": 16,
     "file_types": {
       "config": 4,
@@ -12057,7 +12631,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.12"
     },
     "uses": [
       "actions/cache@v6",
@@ -12076,6 +12651,7 @@
   },
   "jupyterhub/gh-scoped-creds": {
     "head": "fe538a4bbc189ae3240301e125828984dc0abf89",
+    "last_commit": "2026-08-27",
     "n_files": 11,
     "file_types": {
       "other": 3,
@@ -12104,7 +12680,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.13"
     },
     "uses": [
       "actions/checkout@v7",
@@ -12128,6 +12705,7 @@
   },
   "jupyterhub/grafana-dashboards": {
     "head": "f8bf30b77c8bab4c109349f46ba6ec655c7d17c6",
+    "last_commit": "2026-10-12",
     "n_files": 390,
     "file_types": {
       "other": 124,
@@ -12146,7 +12724,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v6"
@@ -12163,6 +12742,7 @@
   },
   "jupyterhub/helm-chart": {
     "head": "63e6e91495bbee32e8dd240719e7d071ab209b98",
+    "last_commit": "2023-06-01",
     "n_files": 2,
     "file_types": {
       "other": 1,
@@ -12174,7 +12754,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -12185,6 +12766,7 @@
   },
   "jupyterhub/jupyter-remote-desktop-proxy": {
     "head": "390c824aeb5d90633b1803b9009195313dce0ff3",
+    "last_commit": "2026-09-01",
     "n_files": 38,
     "file_types": {
       "code": 11,
@@ -12222,6 +12804,7 @@
       "pull_request_target": {
         ".github/workflows/binder-badge.yaml": false
       },
+      "tested_python": "3.11",
       "disabled": []
     },
     "uses": [
@@ -12248,6 +12831,7 @@
   },
   "jupyterhub/jupyter-rsession-proxy": {
     "head": "5fa36637fe14b483519efd59d920f9b952f7764c",
+    "last_commit": "2026-11-09",
     "n_files": 15,
     "file_types": {
       "config": 5,
@@ -12277,7 +12861,8 @@
         "pypi",
         "container"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.12"
     },
     "uses": [
       "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
@@ -12295,6 +12880,7 @@
   },
   "jupyterhub/jupyter-server-proxy": {
     "head": "65c1c8b1424975d7e11b81236940b587c190e9ec",
+    "last_commit": "2026-12-01",
     "n_files": 90,
     "file_types": {
       "other": 10,
@@ -12340,7 +12926,8 @@
         "pypi",
         "npm"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -12417,7 +13004,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -12451,6 +13039,7 @@
   },
   "jupyterhub/jupyterhub-container-images": {
     "head": "feb526056d627a0622462a6319b031e71417b325",
+    "last_commit": "2026-12-01",
     "n_files": 20,
     "file_types": {
       "config": 8,
@@ -12485,7 +13074,8 @@
       "publishes": [
         "container"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@v7",
@@ -12530,7 +13120,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v7",
@@ -12561,7 +13152,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -12586,7 +13178,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -12597,6 +13190,7 @@
   },
   "jupyterhub/jupyterhub-idle-culler": {
     "head": "e4da944f28627bab2bdb2bcda919e8d0fc0ef513",
+    "last_commit": "2026-11-09",
     "n_files": 18,
     "file_types": {
       "other": 2,
@@ -12624,7 +13218,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0",
@@ -12651,6 +13246,7 @@
   },
   "jupyterhub/jupyterhub-on-hadoop": {
     "head": "b4e4171732016e9c27bbb52a854a460c2bf54d7a",
+    "last_commit": "2019-07-16",
     "n_files": 58,
     "file_types": {
       "other": 14,
@@ -12666,7 +13262,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -12677,6 +13274,7 @@
   },
   "jupyterhub/jupyterhub-python-repo-template": {
     "head": "5b85be121e621968239cf688d3d4e5c32d9e9ec1",
+    "last_commit": "2026-11-23",
     "n_files": 25,
     "file_types": {
       "other": 5,
@@ -12704,7 +13302,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.12"
     },
     "uses": [
       "actions/checkout@v6",
@@ -12730,6 +13329,7 @@
   },
   "jupyterhub/jupyterhub-sphinx-theme": {
     "head": "33139829eb7840b41cfcdcbff603701e7e468391",
+    "last_commit": "2025-05-15",
     "n_files": 29,
     "file_types": {
       "other": 4,
@@ -12759,7 +13359,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.11"
     },
     "uses": [
       "actions/checkout@v3",
@@ -12780,6 +13381,7 @@
   },
   "jupyterhub/jupyterhub-the-hard-way": {
     "head": "d938ac4ab17e194e3d15c7b86fa54dfeb5661b90",
+    "last_commit": "2025-12-06",
     "n_files": 25,
     "file_types": {
       "config": 5,
@@ -12797,7 +13399,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.13"
     },
     "uses": [
       "actions/checkout@v6",
@@ -12815,6 +13418,7 @@
   },
   "jupyterhub/jupyterhub.github.io": {
     "head": "67775f679908656e04e3cd5c77ad5646cdc784a8",
+    "last_commit": "2026-12-01",
     "n_files": 20,
     "file_types": {
       "config": 4,
@@ -12835,7 +13439,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v3",
@@ -12852,6 +13457,7 @@
   },
   "jupyterhub/kerberosauthenticator": {
     "head": "df0ae81d802f34466293fcffc16c5232153865b4",
+    "last_commit": "2026-12-01",
     "n_files": 37,
     "file_types": {
       "other": 8,
@@ -12879,7 +13485,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -12907,6 +13514,7 @@
   },
   "jupyterhub/kubespawner": {
     "head": "4a5772bf658bc362f704fe58d8f980ce90a132a6",
+    "last_commit": "2026-11-09",
     "n_files": 68,
     "file_types": {
       "other": 6,
@@ -12938,7 +13546,8 @@
         "pypi",
         "cloud"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.13"
     },
     "uses": [
       "actions/checkout@v7",
@@ -12962,6 +13571,7 @@
   },
   "jupyterhub/ldapauthenticator": {
     "head": "9d2759a3ca3ab8a311398fbae8f8d4cd114f66b0",
+    "last_commit": "2026-07-01",
     "n_files": 20,
     "file_types": {
       "other": 3,
@@ -12991,7 +13601,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.12"
     },
     "uses": [
       "actions/checkout@v7",
@@ -13011,6 +13622,7 @@
   },
   "jupyterhub/ltiauthenticator": {
     "head": "c0c3bf3a7a12f81fe09ad858a102a3d6a17fe5d7",
+    "last_commit": "2026-07-01",
     "n_files": 65,
     "file_types": {
       "other": 4,
@@ -13040,7 +13652,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.13"
     },
     "uses": [
       "actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8",
@@ -13067,6 +13680,7 @@
   },
   "jupyterhub/mybinder-tools": {
     "head": "fa690516b9bf9fa2079fd13474611cbf970d423a",
+    "last_commit": "2018-07-12",
     "n_files": 8,
     "file_types": {
       "other": 2,
@@ -13079,7 +13693,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -13090,6 +13705,7 @@
   },
   "jupyterhub/mybinder.org-deploy": {
     "head": "ae2ee385edc431de5323fce063cd055a02b25c27",
+    "last_commit": "2026-12-02",
     "n_files": 315,
     "file_types": {
       "other": 42,
@@ -13120,7 +13736,8 @@
         "container",
         "cloud"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v7",
@@ -13155,6 +13772,7 @@
   },
   "jupyterhub/mybinder.org-user-guide": {
     "head": "1a4084931e8296769eab9b2ea75c5e29ac8e618b",
+    "last_commit": "2026-09-27",
     "n_files": 50,
     "file_types": {
       "docs": 28,
@@ -13170,7 +13788,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -13181,6 +13800,7 @@
   },
   "jupyterhub/nativeauthenticator": {
     "head": "f899019b2811c5da7ae8fc2df13912e9e3f749ba",
+    "last_commit": "2026-11-06",
     "n_files": 53,
     "file_types": {
       "other": 6,
@@ -13210,7 +13830,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -13235,6 +13856,7 @@
   },
   "jupyterhub/nbgitpuller": {
     "head": "f7dce435044a769dfab00ed1214a7851f0b60797",
+    "last_commit": "2026-03-31",
     "n_files": 54,
     "file_types": {
       "docs": 15,
@@ -13264,7 +13886,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.12"
     },
     "uses": [
       "actions/checkout@v6",
@@ -13288,6 +13911,7 @@
   },
   "jupyterhub/nbgitpuller-downloader-dropbox": {
     "head": "d81fa98630cb8a7a35d00365020b5f8c66a6fa76",
+    "last_commit": "2021-11-26",
     "n_files": 9,
     "file_types": {
       "other": 2,
@@ -13309,7 +13933,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -13323,6 +13948,7 @@
   },
   "jupyterhub/nbgitpuller-downloader-generic-web": {
     "head": "3d6080c92a610d72f02bf1d15a65fbf15b625604",
+    "last_commit": "2021-11-26",
     "n_files": 8,
     "file_types": {
       "other": 2,
@@ -13344,7 +13970,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -13358,6 +13985,7 @@
   },
   "jupyterhub/nbgitpuller-downloader-googledrive": {
     "head": "4e3688f0ba0a225f71f9e6215eddd6adefbbb125",
+    "last_commit": "2021-11-26",
     "n_files": 8,
     "file_types": {
       "other": 2,
@@ -13379,7 +14007,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -13393,6 +14022,7 @@
   },
   "jupyterhub/nbgitpuller-downloader-plugins": {
     "head": "646857507fb21a6f2a7222bdd7610d7184492e69",
+    "last_commit": "2022-01-19",
     "n_files": 24,
     "file_types": {
       "other": 10,
@@ -13414,7 +14044,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -13428,6 +14059,7 @@
   },
   "jupyterhub/oauthenticator": {
     "head": "7569d8b0a5f0b66de626a5aa7d5b9c3bb53a1124",
+    "last_commit": "2026-11-23",
     "n_files": 97,
     "file_types": {
       "other": 9,
@@ -13458,7 +14090,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0",
@@ -13485,6 +14118,7 @@
   },
   "jupyterhub/pamela": {
     "head": "0894fff26692355414b6e6080acd60ed56613355",
+    "last_commit": "2024-12-18",
     "n_files": 15,
     "file_types": {
       "other": 4,
@@ -13512,7 +14146,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.13"
     },
     "uses": [
       "actions/checkout@v3",
@@ -13538,6 +14173,7 @@
   },
   "jupyterhub/pebble-helm-chart": {
     "head": "17abfdfb3dd0b44ad75c1fadcdcd56fd633c81b9",
+    "last_commit": "2026-10-12",
     "n_files": 29,
     "file_types": {
       "config": 17,
@@ -13559,7 +14195,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v7",
@@ -13580,6 +14217,7 @@
   },
   "jupyterhub/pytest-jupyterhub": {
     "head": "0bc90cdd06c01c2a63ae56e36878ea25ce7642fd",
+    "last_commit": "2026-06-02",
     "n_files": 33,
     "file_types": {
       "other": 4,
@@ -13608,7 +14246,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.11"
     },
     "uses": [
       "actions/checkout@v6",
@@ -13631,6 +14270,7 @@
   },
   "jupyterhub/repo2docker": {
     "head": "6d928bce54d755b05b5e5bf7363444ba783319f4",
+    "last_commit": "2026-11-19",
     "n_files": 383,
     "file_types": {
       "config": 73,
@@ -13694,7 +14334,8 @@
         "pypi",
         "container"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.13"
     },
     "uses": [
       "actions/checkout@v7",
@@ -13723,6 +14364,7 @@
   },
   "jupyterhub/repo2docker-action": {
     "head": "92fefcbd2b46dd9716f5263a9e740cbc972f6dd9",
+    "last_commit": "2026-02-23",
     "n_files": 25,
     "file_types": {
       "config": 9,
@@ -13743,7 +14385,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "Actions-R-Us/actions-tagger@release/v2",
@@ -13758,6 +14401,7 @@
   },
   "jupyterhub/roadmap": {
     "head": "039f274863b3c19e3345623a447f4de1b47fc982",
+    "last_commit": "2026-05-06",
     "n_files": 5,
     "file_types": {
       "config": 2,
@@ -13770,7 +14414,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -13788,6 +14433,7 @@
   },
   "jupyterhub/simpervisor": {
     "head": "40d651d06f65eca42338bc1c3c0f82fd9075abd5",
+    "last_commit": "2026-11-16",
     "n_files": 23,
     "file_types": {
       "other": 3,
@@ -13817,7 +14463,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.12"
     },
     "uses": [
       "actions/checkout@v7",
@@ -13866,7 +14513,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.13"
     },
     "uses": [
       "actions/checkout@v7",
@@ -13889,6 +14537,7 @@
   },
   "jupyterhub/systemdspawner": {
     "head": "4b0a447b5994a64ad2c1d957f42b04cde9acd91c",
+    "last_commit": "2026-11-08",
     "n_files": 21,
     "file_types": {
       "other": 4,
@@ -13916,7 +14565,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.12"
     },
     "uses": [
       "actions/checkout@v7",
@@ -13960,7 +14610,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.13"
     },
     "uses": [
       "JasonEtco/create-an-issue@v2",
@@ -13977,6 +14628,7 @@
   },
   "jupyterhub/the-littlest-jupyterhub": {
     "head": "4ad828943d8acaa631708b317a5cfbddb258d3db",
+    "last_commit": "2026-11-05",
     "n_files": 236,
     "file_types": {
       "config": 8,
@@ -14010,7 +14662,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@v6",
@@ -14029,6 +14682,7 @@
   },
   "jupyterhub/tmpauthenticator": {
     "head": "cb77416b5c202864e1a243028651a6ed9fd641e6",
+    "last_commit": "2026-11-01",
     "n_files": 16,
     "file_types": {
       "other": 3,
@@ -14056,7 +14710,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.13"
     },
     "uses": [
       "actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0",
@@ -14084,6 +14739,7 @@
   },
   "jupyterhub/traefik-proxy": {
     "head": "d17479605b873158226cccaebefe377531979182",
+    "last_commit": "2026-08-27",
     "n_files": 98,
     "file_types": {
       "other": 8,
@@ -14116,7 +14772,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.12"
     },
     "uses": [
       "actions/checkout@v7",
@@ -14167,7 +14824,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v2",
@@ -14181,6 +14839,7 @@
   },
   "jupyterhub/zero-to-jupyterhub-k8s": {
     "head": "8c708078bff35bcf276dbb5f676c6e4adb8917a9",
+    "last_commit": "2026-11-30",
     "n_files": 211,
     "file_types": {
       "other": 24,
@@ -14213,7 +14872,8 @@
         "website",
         "cloud"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.11"
     },
     "uses": [
       "actions/checkout@v7",
@@ -14249,6 +14909,7 @@
   },
   "jupyterlab/.github": {
     "head": "486879676b42459f54bb0c54b8895dcc78f5a94f",
+    "last_commit": "2025-09-16",
     "n_files": 12,
     "file_types": {
       "docs": 5,
@@ -14266,7 +14927,8 @@
         "GH_APP_PRIVATE_KEY"
       ],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "yuvipanda/pr-triage-board-bot@main"
@@ -14284,6 +14946,7 @@
   },
   "jupyterlab/assets": {
     "head": "03509a95ff70aafef768dd98f093953cfde106ca",
+    "last_commit": "2025-11-05",
     "n_files": 6,
     "file_types": {
       "other": 1,
@@ -14296,7 +14959,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -14307,6 +14971,7 @@
   },
   "jupyterlab/benchmarks": {
     "head": "66ed34aa639ed69a236d44a1c45b7dbaa113ec98",
+    "last_commit": "2023-05-28",
     "n_files": 353,
     "file_types": {
       "config": 43,
@@ -14407,7 +15072,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.10"
     },
     "uses": [
       "actions/cache@v1",
@@ -14434,6 +15100,7 @@
   },
   "jupyterlab/eslint-plugin": {
     "head": "a65f54326180900cbd047378dce40d7d02bdfbeb",
+    "last_commit": "2026-11-27",
     "n_files": 144,
     "file_types": {
       "config": 23,
@@ -14503,7 +15170,8 @@
         "npm",
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.11"
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -14527,6 +15195,7 @@
   },
   "jupyterlab/extension-cookiecutter-js": {
     "head": "040d26ddbf6271886dd1ff0a69b22860480c538d",
+    "last_commit": "2023-01-06",
     "n_files": 22,
     "file_types": {
       "config": 8,
@@ -14545,7 +15214,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v2",
@@ -14562,6 +15232,7 @@
   },
   "jupyterlab/extension-cookiecutter-ts": {
     "head": "91d717421398e632d4066d7333b0ef870a422873",
+    "last_commit": "2026-09-04",
     "n_files": 53,
     "file_types": {
       "config": 23,
@@ -14580,7 +15251,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.11"
     },
     "uses": [
       "actions/cache@v3",
@@ -14599,6 +15271,7 @@
   },
   "jupyterlab/extension-examples": {
     "head": "0ff7dc53f876a2ad9388eb71c188156a572014fc",
+    "last_commit": "2026-04-08",
     "n_files": 751,
     "file_types": {
       "other": 96,
@@ -15024,7 +15697,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.11"
     },
     "uses": [
       "actions/cache@v4",
@@ -15046,6 +15720,7 @@
   },
   "jupyterlab/extension-template": {
     "head": "c11b36056477806a4c28fae5e2810489af59e40f",
+    "last_commit": "2026-11-18",
     "n_files": 56,
     "file_types": {
       "config": 9,
@@ -15067,7 +15742,8 @@
       "publishes": [
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.15"
     },
     "uses": [
       "actions/cache@v4",
@@ -15085,6 +15761,7 @@
   },
   "jupyterlab/frontends-team-compass": {
     "head": "49628ed0e6c203ccdcd79bc7ad7750a19581f391",
+    "last_commit": "2026-11-23",
     "n_files": 21,
     "file_types": {
       "other": 3,
@@ -15100,7 +15777,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -15111,6 +15789,7 @@
   },
   "jupyterlab/hatch-jupyter-builder": {
     "head": "ad96c5ef867666de4241abf96f578419e1c7c0b1",
+    "last_commit": "2026-11-21",
     "n_files": 132,
     "file_types": {
       "config": 32,
@@ -15186,7 +15865,8 @@
       "publishes": [
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@v4",
@@ -15213,6 +15893,7 @@
   },
   "jupyterlab/hatch-nodejs-version": {
     "head": "81c4612da14dec4b260bc956225fa24ab62b377e",
+    "last_commit": "2025-07-24",
     "n_files": 25,
     "file_types": {
       "other": 2,
@@ -15246,7 +15927,8 @@
         "npm",
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.13"
     },
     "uses": [
       "actions/checkout@v4",
@@ -15314,7 +15996,8 @@
         "npm",
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.11"
     },
     "uses": [
       "actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
@@ -15344,6 +16027,7 @@
   },
   "jupyterlab/jupyter-ai-lite": {
     "head": "b974f035ad61c27daf2b2cafc29ebe0e126bdfe8",
+    "last_commit": "2026-11-24",
     "n_files": 158,
     "file_types": {
       "config": 35,
@@ -15420,7 +16104,8 @@
         "jupyter_releaser",
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/cache@v5",
@@ -15449,6 +16134,7 @@
   },
   "jupyterlab/jupyter-builder": {
     "head": "3424ceb5f1060cd78e6dedca3cb8c537f37a8376",
+    "last_commit": "2026-11-28",
     "n_files": 66,
     "file_types": {
       "config": 19,
@@ -15487,7 +16173,8 @@
         "npm",
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.15"
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -15517,6 +16204,7 @@
   },
   "jupyterlab/jupyter-chat": {
     "head": "d0afd52f9b1dc2d52dbe68b3ac989e341fee37c2",
+    "last_commit": "2026-12-03",
     "n_files": 275,
     "file_types": {
       "config": 37,
@@ -15586,6 +16274,7 @@
         ".github/workflows/auto_author_assign.yml": false,
         ".github/workflows/binder-badge.yml": false
       },
+      "tested_python": "3.15",
       "disabled": []
     },
     "uses": [
@@ -15612,6 +16301,7 @@
   },
   "jupyterlab/jupyter-collaboration": {
     "head": "806a99da398b8ffd1dd82f9654c89aa1cd4070a6",
+    "last_commit": "2026-11-27",
     "n_files": 211,
     "file_types": {
       "other": 14,
@@ -15717,6 +16407,7 @@
       "pull_request_target": {
         ".github/workflows/binder-badge.yml": false
       },
+      "tested_python": "3.15",
       "disabled": []
     },
     "uses": [
@@ -15750,6 +16441,7 @@
   },
   "jupyterlab/jupyter-renderers": {
     "head": "b89c093bce24c8d7394177f08a111b3895ed6870",
+    "last_commit": "2025-02-20",
     "n_files": 191,
     "file_types": {
       "other": 30,
@@ -15847,6 +16539,7 @@
       "pull_request_target": {
         ".github/workflows/binder.yaml": false
       },
+      "tested_python": null,
       "disabled": []
     },
     "uses": [
@@ -15868,6 +16561,7 @@
   },
   "jupyterlab/jupytercon-jupyterlab-training": {
     "head": "05cbf7eca20a34bc084d090afab45f0dbb893f2f",
+    "last_commit": "2018-08-22",
     "n_files": 1,
     "file_types": {
       "docs": 1
@@ -15878,7 +16572,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -15889,6 +16584,7 @@
   },
   "jupyterlab/jupytercon-jupyterlab-tutorial": {
     "head": "c14db2b591c9c0484200cde7759efd57f71b7631",
+    "last_commit": "2018-08-22",
     "n_files": 37,
     "file_types": {
       "other": 6,
@@ -15914,7 +16610,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -16769,6 +17466,7 @@
         ".github/workflows/auto_author_assign.yml": true,
         ".github/workflows/labeler.yml": true
       },
+      "tested_python": "3.15",
       "disabled": []
     },
     "uses": [
@@ -16808,6 +17506,7 @@
   },
   "jupyterlab/jupyterlab-commenting": {
     "head": "5196c9787c21b7aebfeb5dde3aa30e27dde28675",
+    "last_commit": "2020-05-01",
     "n_files": 74,
     "file_types": {
       "other": 8,
@@ -16842,7 +17541,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.6"
     },
     "uses": [
       "actions/checkout@v1",
@@ -16858,6 +17558,7 @@
   },
   "jupyterlab/jupyterlab-demo": {
     "head": "fe0c447c1af3faa361075c2a79f1d9dfb9613ffd",
+    "last_commit": "2025-08-27",
     "n_files": 40,
     "file_types": {
       "config": 7,
@@ -16883,6 +17584,7 @@
       "pull_request_target": {
         ".github/workflows/binder_on_pr.yml": false
       },
+      "tested_python": null,
       "disabled": []
     },
     "uses": [
@@ -16898,6 +17600,7 @@
   },
   "jupyterlab/jupyterlab-desktop": {
     "head": "9107ff402a715a38eb82fc04e62a8802614b0b37",
+    "last_commit": "2026-11-11",
     "n_files": 223,
     "file_types": {
       "other": 15,
@@ -16938,7 +17641,8 @@
       "publishes": [
         "container"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
@@ -16970,6 +17674,7 @@
   },
   "jupyterlab/jupyterlab-git": {
     "head": "ecdd22b658ddffd187eeb2a599386ad44492b1a5",
+    "last_commit": "2026-11-12",
     "n_files": 258,
     "file_types": {
       "other": 10,
@@ -17046,6 +17751,7 @@
       "pull_request_target": {
         ".github/workflows/binder-on-pr.yml": false
       },
+      "tested_python": "3.14",
       "disabled": []
     },
     "uses": [
@@ -17071,6 +17777,7 @@
   },
   "jupyterlab/jupyterlab-github": {
     "head": "6ab46858aa5dc0b93510b8fdb52e9066178847ea",
+    "last_commit": "2024-03-25",
     "n_files": 45,
     "file_types": {
       "other": 7,
@@ -17114,6 +17821,7 @@
       "pull_request_target": {
         ".github/workflows/binder-on-pr.yaml": false
       },
+      "tested_python": null,
       "disabled": []
     },
     "uses": [
@@ -17138,6 +17846,7 @@
   },
   "jupyterlab/jupyterlab-hdf5": {
     "head": "31ef7b732dbfe98c85d54dfab0f28699a1ab6f62",
+    "last_commit": "2023-10-11",
     "n_files": 77,
     "file_types": {
       "config": 16,
@@ -17177,6 +17886,7 @@
       "pull_request_target": {
         ".github/workflows/binder-on-pr.yml": false
       },
+      "tested_python": "3.9",
       "disabled": []
     },
     "uses": [
@@ -17195,6 +17905,7 @@
   },
   "jupyterlab/jupyterlab-latex": {
     "head": "4a1d91de0277f47378ffc2894f13dbcc286e2531",
+    "last_commit": "2025-12-17",
     "n_files": 66,
     "file_types": {
       "config": 18,
@@ -17239,6 +17950,7 @@
       "pull_request_target": {
         ".github/workflows/binder-on-pr.yml": false
       },
+      "tested_python": "3.9",
       "disabled": []
     },
     "uses": [
@@ -17262,6 +17974,7 @@
   },
   "jupyterlab/jupyterlab-probot": {
     "head": "aa41ba7d8cad42cc643ee5e1c33796326d43c9fe",
+    "last_commit": "2023-12-26",
     "n_files": 23,
     "file_types": {
       "other": 6,
@@ -17278,7 +17991,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v2",
@@ -17292,6 +18006,7 @@
   },
   "jupyterlab/jupyterlab-translate": {
     "head": "079f26cd59e457b4e50200e2f177dd0d1d95e486",
+    "last_commit": "2026-11-16",
     "n_files": 30,
     "file_types": {
       "config": 8,
@@ -17318,7 +18033,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.12"
     },
     "uses": [
       "actions/checkout@v4",
@@ -17340,6 +18056,7 @@
   },
   "jupyterlab/jupyterlab_apod": {
     "head": "397639e908826072b040aeec20fa050dc11046d4",
+    "last_commit": "2024-07-10",
     "n_files": 38,
     "file_types": {
       "config": 18,
@@ -17384,6 +18101,7 @@
       "pull_request_target": {
         ".github/workflows/binder-on-pr.yml": false
       },
+      "tested_python": "3.9",
       "disabled": []
     },
     "uses": [
@@ -17408,6 +18126,7 @@
   },
   "jupyterlab/jupyterlab_pygments": {
     "head": "c3380f5c973c74e13f7832504749d6ec11c5f491",
+    "last_commit": "2023-11-23",
     "n_files": 31,
     "file_types": {
       "config": 14,
@@ -17456,6 +18175,7 @@
       "pull_request_target": {
         ".github/workflows/binder-on-pr.yml": false
       },
+      "tested_python": "3.9",
       "disabled": []
     },
     "uses": [
@@ -17526,7 +18246,8 @@
         "npm",
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -17552,6 +18273,7 @@
   },
   "jupyterlab/language-pack-cookiecutter": {
     "head": "1ff479f99e2827724cc33bfaa47d9f76f6e6878e",
+    "last_commit": "2023-05-27",
     "n_files": 12,
     "file_types": {
       "other": 2,
@@ -17566,7 +18288,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -17577,6 +18300,7 @@
   },
   "jupyterlab/language-packs": {
     "head": "ef5babe21b34fca5500a2f47f7ed183383b8c009",
+    "last_commit": "2026-12-03",
     "n_files": 832,
     "file_types": {
       "docs": 101,
@@ -17819,7 +18543,8 @@
       "publishes": [
         "pypi"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -17839,6 +18564,7 @@
   },
   "jupyterlab/lumino": {
     "head": "6586ee6a167e39a2fb8e1e0a0056919fd0e65044",
+    "last_commit": "2026-11-26",
     "n_files": 475,
     "file_types": {
       "other": 13,
@@ -18000,6 +18726,7 @@
         ".github/workflows/enforce-label.yml": false,
         ".github/workflows/license-header.yml": false
       },
+      "tested_python": null,
       "disabled": [
         ".github/workflows/license-header.yml"
       ]
@@ -18024,6 +18751,7 @@
   },
   "jupyterlab/maintainer-tools": {
     "head": "2b4d40a6d921e4b87a78ccefefd3f50d23293b8b",
+    "last_commit": "2026-12-03",
     "n_files": 38,
     "file_types": {
       "config": 27,
@@ -18055,7 +18783,8 @@
       "publishes": [
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.15"
     },
     "uses": [
       "actions/cache@cdf6c1fa76f9f475f3d7449005a359c84ca0f306",
@@ -18141,6 +18870,7 @@
       "pull_request_target": {
         ".github/workflows/preview-badges-on-pr.yml": false
       },
+      "tested_python": "3.15",
       "disabled": []
     },
     "uses": [
@@ -18171,6 +18901,7 @@
   },
   "jupyterlab/pull-requests": {
     "head": "869adab376890eab0bf33816ae69b0964b2fc27f",
+    "last_commit": "2024-12-16",
     "n_files": 91,
     "file_types": {
       "other": 7,
@@ -18197,7 +18928,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.9"
     },
     "uses": [
       "actions/cache@v2",
@@ -18215,6 +18947,7 @@
   },
   "jupyterlab/pytest-check-links": {
     "head": "92c89c079d595f8319403fa7d2d1a4df6cf71ad5",
+    "last_commit": "2026-06-25",
     "n_files": 36,
     "file_types": {
       "other": 4,
@@ -18248,7 +18981,8 @@
       "publishes": [
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.14"
     },
     "uses": [
       "actions/checkout@v4",
@@ -18271,6 +19005,7 @@
   },
   "jupyterlab/richoutput-js": {
     "head": "36c7cc43f9a662bc68d2331bc2c5c6c95a63dc8a",
+    "last_commit": "2022-11-01",
     "n_files": 22,
     "file_types": {
       "other": 5,
@@ -18304,7 +19039,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.8"
     },
     "uses": [
       "actions/checkout@v2",
@@ -18324,6 +19060,7 @@
   },
   "jupyterlab/scipy2018-jupyterlab-tutorial": {
     "head": "b3f8e31a1fb3031bc36dbbb777dfe79999248035",
+    "last_commit": "2025-08-27",
     "n_files": 38,
     "file_types": {
       "other": 4,
@@ -18349,7 +19086,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -18360,6 +19098,7 @@
   },
   "jupyterlab/scipy2019-jupyterlab-tutorial": {
     "head": "70308c2aa7df74aa31c7661f1bbca581d5006a8d",
+    "last_commit": "2019-07-10",
     "n_files": 37,
     "file_types": {
       "other": 6,
@@ -18385,7 +19124,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -18396,6 +19136,7 @@
   },
   "jupyterlab/triage-automation": {
     "head": "c1711f3fb09a66b2634bf12ce51fbdfbdb03bcde",
+    "last_commit": "2026-03-31",
     "n_files": 3,
     "file_types": {
       "other": 2,
@@ -18407,7 +19148,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -18418,6 +19160,7 @@
   },
   "jupyterlab/ui-profiler": {
     "head": "560fb518ff4193143a960707a936af9ad50c22b5",
+    "last_commit": "2026-07-03",
     "n_files": 121,
     "file_types": {
       "other": 8,
@@ -18465,6 +19208,7 @@
         ".github/workflows/binder-on-pr.yml": false,
         ".github/workflows/enforce-label.yml": false
       },
+      "tested_python": "3.9",
       "disabled": []
     },
     "uses": [
@@ -18490,6 +19234,7 @@
   },
   "jupyterlab/ux-research": {
     "head": "30ebc71b9e26a510171eb10f8a1f19d738eec9fb",
+    "last_commit": "2023-02-23",
     "n_files": 15,
     "file_types": {
       "other": 2,
@@ -18502,7 +19247,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -18513,6 +19259,7 @@
   },
   "jupyterlab/vscode-config-template": {
     "head": "e5acd0bde92988e8ab6a881d68169c013d6b12f4",
+    "last_commit": "2023-06-12",
     "n_files": 13,
     "file_types": {
       "config": 5,
@@ -18530,7 +19277,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v3",
@@ -18544,6 +19292,7 @@
   },
   "jupyterlite/.github": {
     "head": "3ba66949861c0c514d0809caefd04a0817cd62d8",
+    "last_commit": "2026-11-10",
     "n_files": 8,
     "file_types": {
       "docs": 7,
@@ -18555,7 +19304,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -18607,7 +19357,8 @@
         "jupyter_releaser",
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/cache@v6",
@@ -18631,6 +19382,7 @@
   },
   "jupyterlite/demo": {
     "head": "a21d402b04d3cc70e8781c8ffe099ec7a2a66d1a",
+    "last_commit": "2026-12-03",
     "n_files": 31,
     "file_types": {
       "config": 3,
@@ -18651,7 +19403,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v7",
@@ -18667,6 +19420,7 @@
   },
   "jupyterlite/echo-kernel": {
     "head": "16221829f0ba38374db8f2b8fda10f989d1a6cdd",
+    "last_commit": "2025-11-26",
     "n_files": 25,
     "file_types": {
       "config": 12,
@@ -18707,7 +19461,8 @@
         "jupyter_releaser",
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.11"
     },
     "uses": [
       "actions/checkout@v4",
@@ -18732,6 +19487,7 @@
   },
   "jupyterlite/javascript-kernel": {
     "head": "7240833fd7fd0253a84ba3fe8b3bf0dd624a7cc4",
+    "last_commit": "2026-10-10",
     "n_files": 75,
     "file_types": {
       "config": 21,
@@ -18781,7 +19537,8 @@
         "jupyter_releaser",
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.11"
     },
     "uses": [
       "actions/checkout@v4",
@@ -18806,6 +19563,7 @@
   },
   "jupyterlite/jupyterlab-webrtc-docprovider": {
     "head": "7c3429f78e8e0058f5ac9ecc39336c48e51d18e8",
+    "last_commit": "2022-04-22",
     "n_files": 55,
     "file_types": {
       "other": 8,
@@ -18845,6 +19603,7 @@
       "pull_request_target": {
         ".github/workflows/binder-on-pr.yml": false
       },
+      "tested_python": "3.10",
       "disabled": []
     },
     "uses": [
@@ -19036,6 +19795,7 @@
       "pull_request_target": {
         ".github/workflows/rtd-preview.yml": false
       },
+      "tested_python": "3.15",
       "disabled": []
     },
     "uses": [
@@ -19062,6 +19822,7 @@
   },
   "jupyterlite/jupyterlite-lsp": {
     "head": "b5787b150215a85bdf704aa58947d9fa946ac892",
+    "last_commit": "2022-12-09",
     "n_files": 63,
     "file_types": {
       "config": 20,
@@ -19101,7 +19862,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/cache@v3",
@@ -19120,6 +19882,7 @@
   },
   "jupyterlite/jupyterlite-sphinx": {
     "head": "b00b7dc8ec0b2391e047b71fd1bf49b6463b9bfc",
+    "last_commit": "2026-09-08",
     "n_files": 40,
     "file_types": {
       "config": 12,
@@ -19155,7 +19918,8 @@
         "npm",
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.10"
     },
     "uses": [
       "actions/checkout@v4",
@@ -19179,6 +19943,7 @@
   },
   "jupyterlite/litegitpuller": {
     "head": "9919687b0e8aa8030358ac209b2a40291662d55f",
+    "last_commit": "2026-11-12",
     "n_files": 44,
     "file_types": {
       "config": 20,
@@ -19224,6 +19989,7 @@
       "pull_request_target": {
         ".github/workflows/binder-on-pr.yml": false
       },
+      "tested_python": "3.9",
       "disabled": []
     },
     "uses": [
@@ -19248,6 +20014,7 @@
   },
   "jupyterlite/p5-kernel": {
     "head": "f74f267d8ea18693ae311a96bb6df50b027dc323",
+    "last_commit": "2026-03-09",
     "n_files": 56,
     "file_types": {
       "other": 5,
@@ -19301,6 +20068,7 @@
       "pull_request_target": {
         ".github/workflows/rtd-preview.yml": false
       },
+      "tested_python": "3.11",
       "disabled": []
     },
     "uses": [
@@ -19327,6 +20095,7 @@
   },
   "jupyterlite/pyodide-kernel": {
     "head": "83291c09e1cd822aa9d38af2cf1d88b6245a68f4",
+    "last_commit": "2026-12-02",
     "n_files": 123,
     "file_types": {
       "config": 34,
@@ -19414,6 +20183,7 @@
       "pull_request_target": {
         ".github/workflows/rtd-preview.yml": false
       },
+      "tested_python": "3.11",
       "disabled": []
     },
     "uses": [
@@ -19437,6 +20207,7 @@
   },
   "jupyterlite/repo2jupyterlite": {
     "head": "28fa21239656e31fd84aad787e2eec9b45e6f4f6",
+    "last_commit": "2026-07-06",
     "n_files": 21,
     "file_types": {
       "other": 3,
@@ -19467,7 +20238,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -19482,6 +20254,7 @@
   },
   "jupyterlite/sphinx-demo": {
     "head": "48584934aa0cd463569ad736dc18d25bdb37b133",
+    "last_commit": "2025-10-01",
     "n_files": 44,
     "file_types": {
       "other": 5,
@@ -19504,7 +20277,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8",
@@ -19522,6 +20296,7 @@
   },
   "jupyterlite/terminal": {
     "head": "214e4603521201999ed4420102d927d1e211f115",
+    "last_commit": "2026-11-26",
     "n_files": 85,
     "file_types": {
       "config": 28,
@@ -19569,6 +20344,7 @@
       "pull_request_target": {
         ".github/workflows/rtd-preview.yml": false
       },
+      "tested_python": "3.15",
       "disabled": []
     },
     "uses": [
@@ -19598,6 +20374,7 @@
   },
   "jupyterlite/wasm_lua": {
     "head": "a6aba057cce7c4ad915790db1fd6aa34dfed17f9",
+    "last_commit": "2023-11-29",
     "n_files": 79,
     "file_types": {
       "other": 7,
@@ -19612,7 +20389,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -19623,6 +20401,7 @@
   },
   "jupyterlite/xeus": {
     "head": "412a91d60cc1204ecabfe70576872334edd902fe",
+    "last_commit": "2026-12-02",
     "n_files": 105,
     "file_types": {
       "config": 49,
@@ -19686,7 +20465,8 @@
         "npm",
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.13"
     },
     "uses": [
       "actions/checkout@v4",
@@ -19711,6 +20491,7 @@
   },
   "jupyterlite/xeus-lite-demo": {
     "head": "d6cae8aba0731832781df37a4c11f84b95365be8",
+    "last_commit": "2025-11-27",
     "n_files": 8,
     "file_types": {
       "config": 3,
@@ -19730,7 +20511,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v3",
@@ -19747,6 +20529,7 @@
   },
   "voila-dashboards/.github": {
     "head": "1689539fd1e6ab946f9e16f09cd2e9bfa07db05a",
+    "last_commit": "2026-04-29",
     "n_files": 7,
     "file_types": {
       "docs": 6,
@@ -19758,7 +20541,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -19774,6 +20558,7 @@
   },
   "voila-dashboards/hotpot_km": {
     "head": "6d2f573cb1acbd8ea4682c27b29a3fa2d09ba4e4",
+    "last_commit": "2021-03-31",
     "n_files": 32,
     "file_types": {
       "other": 4,
@@ -19790,7 +20575,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.9"
     },
     "uses": [
       "actions/checkout@v2",
@@ -19806,6 +20592,7 @@
   },
   "voila-dashboards/tljh-voila-gallery": {
     "head": "431b9eceec9be2dc35090b2518eb86640057eb33",
+    "last_commit": "2020-11-10",
     "n_files": 28,
     "file_types": {
       "config": 3,
@@ -19832,7 +20619,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v2",
@@ -19846,6 +20634,7 @@
   },
   "voila-dashboards/voici": {
     "head": "5417f9acaa47d69354ee89a46d82c7c524b01ab8",
+    "last_commit": "2025-12-30",
     "n_files": 99,
     "file_types": {
       "docs": 15,
@@ -19901,6 +20690,7 @@
       "pull_request_target": {
         ".github/workflows/rtd-preview.yml": false
       },
+      "tested_python": "3.10",
       "disabled": []
     },
     "uses": [
@@ -19925,6 +20715,7 @@
   },
   "voila-dashboards/voici-demo": {
     "head": "53d190281d737d10553ec65bbe672b83c1d85ec6",
+    "last_commit": "2026-01-05",
     "n_files": 7,
     "file_types": {
       "config": 3,
@@ -19944,7 +20735,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
@@ -19961,6 +20753,7 @@
   },
   "voila-dashboards/voici-gallery": {
     "head": "17d027e8d304ead97e95a217d5e8765263da4da5",
+    "last_commit": "2024-12-11",
     "n_files": 26,
     "file_types": {
       "config": 7,
@@ -19981,7 +20774,8 @@
       "publishes": [
         "website"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v3",
@@ -19998,6 +20792,7 @@
   },
   "voila-dashboards/voila": {
     "head": "519c25a4ab0d058af4790d87af4e280513d8ff0d",
+    "last_commit": "2026-11-17",
     "n_files": 300,
     "file_types": {
       "config": 45,
@@ -20082,6 +20877,7 @@
       "pull_request_target": {
         ".github/workflows/binder-on-pr.yml": false
       },
+      "tested_python": "3.14",
       "disabled": []
     },
     "uses": [
@@ -20116,6 +20912,7 @@
   },
   "voila-dashboards/voila-dashboards.github.io": {
     "head": "6c6b452754faa7cc3a927edde7bebb56bdd4a7cb",
+    "last_commit": "2025-02-07",
     "n_files": 22,
     "file_types": {
       "other": 1,
@@ -20129,7 +20926,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -20140,6 +20938,7 @@
   },
   "voila-dashboards/voila-debug": {
     "head": "e1ea954d55ca72cb11e361045f893e06404e0bb2",
+    "last_commit": "2019-09-27",
     "n_files": 14,
     "file_types": {
       "other": 3,
@@ -20156,7 +20955,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -20167,6 +20967,7 @@
   },
   "voila-dashboards/voila-gridstack": {
     "head": "02f6233da825678438917ab843c16eae0641f0c0",
+    "last_commit": "2024-03-27",
     "n_files": 136,
     "file_types": {
       "other": 7,
@@ -20215,6 +21016,7 @@
       "pull_request_target": {
         ".github/workflows/binder-on-pr.yml": false
       },
+      "tested_python": "3.11",
       "disabled": []
     },
     "uses": [
@@ -20247,6 +21049,7 @@
   },
   "voila-dashboards/voila-heroku": {
     "head": "81b396621ac268b141da08eca4dacde4dc9a1fbc",
+    "last_commit": "2021-12-20",
     "n_files": 6,
     "file_types": {
       "other": 2,
@@ -20259,7 +21062,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -20270,6 +21074,7 @@
   },
   "voila-dashboards/voila-huggingface": {
     "head": "7ec5bcdcec06321585c2d65eac9c5a19df3016d2",
+    "last_commit": "2023-08-22",
     "n_files": 15,
     "file_types": {
       "other": 4,
@@ -20289,7 +21094,8 @@
         "HF_USER"
       ],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v3"
@@ -20302,6 +21108,7 @@
   },
   "voila-dashboards/voila-material": {
     "head": "897c12d793a5f42d61594eaf08b82454639c729a",
+    "last_commit": "2025-08-25",
     "n_files": 27,
     "file_types": {
       "other": 2,
@@ -20326,7 +21133,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -20337,6 +21145,7 @@
   },
   "voila-dashboards/voila-railway": {
     "head": "cd97640834e71e83d4e08cb6698300262ac053fa",
+    "last_commit": "2023-08-22",
     "n_files": 11,
     "file_types": {
       "other": 1,
@@ -20349,7 +21158,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -20360,6 +21170,7 @@
   },
   "voila-dashboards/voila-template-cookiecutter": {
     "head": "8c6382e42a561987139d9835c7e40fb39e91a22c",
+    "last_commit": "2019-10-12",
     "n_files": 15,
     "file_types": {
       "other": 6,
@@ -20374,7 +21185,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -20385,6 +21197,7 @@
   },
   "voila-dashboards/voila-topbar": {
     "head": "8bd6d01541ec83abef33baf1e207c0c075a9b8ff",
+    "last_commit": "2025-03-03",
     "n_files": 27,
     "file_types": {
       "config": 13,
@@ -20424,7 +21237,8 @@
         "npm",
         "jupyter_releaser"
       ],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": "3.9"
     },
     "uses": [
       "actions/checkout@v3",
@@ -20451,6 +21265,7 @@
   },
   "voila-dashboards/voila-vuetify": {
     "head": "d280dd6c11a3252df9354cbd641983bb558c56b6",
+    "last_commit": "2022-11-11",
     "n_files": 15,
     "file_types": {
       "other": 1,
@@ -20474,7 +21289,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -20485,6 +21301,7 @@
   },
   "voila-gallery/cpp-xleaflet": {
     "head": "918c3409e1571d530de63eb74895c507c63488ec",
+    "last_commit": "2021-09-10",
     "n_files": 6,
     "file_types": {
       "other": 1,
@@ -20499,7 +21316,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -20510,6 +21328,7 @@
   },
   "voila-gallery/electricitymap_dashboard": {
     "head": "11798615d53bdfe7cec97aab96491f36cc1851a4",
+    "last_commit": "2024-04-04",
     "n_files": 10,
     "file_types": {
       "other": 1,
@@ -20525,7 +21344,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -20536,6 +21356,7 @@
   },
   "voila-gallery/gaussian-density": {
     "head": "7fdbbb06298542a51150f8757b22f1d39d004c3a",
+    "last_commit": "2021-09-13",
     "n_files": 5,
     "file_types": {
       "other": 1,
@@ -20549,7 +21370,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -20560,6 +21382,7 @@
   },
   "voila-gallery/hello-world-example": {
     "head": "dafcec99ba35e752141612887f30a337e4c98afd",
+    "last_commit": "2019-07-08",
     "n_files": 4,
     "file_types": {
       "docs": 1,
@@ -20573,7 +21396,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -20584,6 +21408,7 @@
   },
   "voila-gallery/ipympl": {
     "head": "d3b722437ef36e519c92be249afbd55aec93ec00",
+    "last_commit": "2021-09-13",
     "n_files": 8,
     "file_types": {
       "other": 2,
@@ -20598,7 +21423,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -20609,6 +21435,7 @@
   },
   "voila-gallery/render-stl": {
     "head": "6f2bcc50484a3ba3ee2688a8f2b1464802d2369c",
+    "last_commit": "2021-09-13",
     "n_files": 13,
     "file_types": {
       "other": 8,
@@ -20623,7 +21450,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],
@@ -20634,6 +21462,7 @@
   },
   "voila-gallery/voila-gallery.github.io": {
     "head": "ae8f5f9c9bfb6c86cf3e5502220a3fcfbceb1ad5",
+    "last_commit": "2025-08-04",
     "n_files": 23,
     "file_types": {
       "config": 3,
@@ -20652,7 +21481,8 @@
       ],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v1",
@@ -20666,6 +21496,7 @@
   },
   "voila-gallery/voila-spotify": {
     "head": "625f0d3eb7472db4f355fdd8ab522c5bebf291c7",
+    "last_commit": "2020-03-02",
     "n_files": 9,
     "file_types": {
       "other": 1,
@@ -20680,7 +21511,8 @@
       "triggers": [],
       "secrets": [],
       "publishes": [],
-      "pull_request_target": {}
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [],
     "images": [],

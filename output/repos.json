@@ -29,7 +29,8 @@
       "name": ".github",
       "description": null,
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/appmode",
@@ -37,7 +38,8 @@
       "name": "appmode",
       "description": "Creating web applications with Jupyter and Binder",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/apt_install",
@@ -45,7 +47,8 @@
       "name": "apt_install",
       "description": "Installing packages from APT",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/binder-r-description",
@@ -53,7 +56,8 @@
       "name": "binder-r-description",
       "description": null,
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/bokeh",
@@ -61,7 +65,8 @@
       "name": "bokeh",
       "description": null,
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/conda",
@@ -69,7 +74,8 @@
       "name": "conda",
       "description": "Specifying a conda environment with `environment.yml`",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/conda-freeze",
@@ -77,7 +83,8 @@
       "name": "conda-freeze",
       "description": "A base repository to use for exporting conda environments",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/continuous-build",
@@ -85,7 +92,8 @@
       "name": "continuous-build",
       "description": "Show how to use continuous integration to test your dependency specifications",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/data-quilt",
@@ -93,7 +101,8 @@
       "name": "data-quilt",
       "description": "Install quilt data packages and use them in Binder notebooks",
       "is_fork": true,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/demo-julia",
@@ -101,7 +110,8 @@
       "name": "demo-julia",
       "description": null,
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/dockerfile-rstudio",
@@ -109,7 +119,8 @@
       "name": "dockerfile-rstudio",
       "description": "Using RStudio with Binder with a custom Dockerfile",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/getting-data",
@@ -117,7 +128,8 @@
       "name": "getting-data",
       "description": "How to get data into your Binder",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/getting-data-xroot",
@@ -125,7 +137,8 @@
       "name": "getting-data-xroot",
       "description": "Using the xroot protocol to access very large datasets",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/julia-python",
@@ -133,7 +146,8 @@
       "name": "julia-python",
       "description": "Installing Julia and Python environments",
       "is_fork": true,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/jupyter-extension",
@@ -141,7 +155,8 @@
       "name": "jupyter-extension",
       "description": "Enabling jupyter extensions for use in Binder",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/jupyter-rise",
@@ -149,7 +164,8 @@
       "name": "jupyter-rise",
       "description": "Auto-launching the RISE plugin for Binder presentations.",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/jupyter-sos",
@@ -157,7 +173,8 @@
       "name": "jupyter-sos",
       "description": null,
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/jupyter-stacks",
@@ -165,7 +182,8 @@
       "name": "jupyter-stacks",
       "description": "Binder example for using a Jupyter DockerStacks image",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/jupyter-stacks-datascience",
@@ -173,7 +191,8 @@
       "name": "jupyter-stacks-datascience",
       "description": null,
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/jupyterlab",
@@ -181,7 +200,8 @@
       "name": "jupyterlab",
       "description": "Demonstrating how to get JupyterLab working with Binder",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/latex",
@@ -189,7 +209,8 @@
       "name": "latex",
       "description": "Using `apt.txt` to install latex for use in notebooks.",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/matplotlib-versions",
@@ -197,7 +218,8 @@
       "name": "matplotlib-versions",
       "description": "Illustrating what can change when a dependency is upgraded",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/minimal-dockerfile",
@@ -205,7 +227,8 @@
       "name": "minimal-dockerfile",
       "description": "A starting point for your custom Dockerfile that works on binder. You probably don't want to use this.",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/multi-language-demo",
@@ -213,7 +236,8 @@
       "name": "multi-language-demo",
       "description": "Material to accompany https://blog.jupyter.org/i-python-you-r-we-julia-baf064ca1fb6",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/nix",
@@ -221,7 +245,8 @@
       "name": "nix",
       "description": "Simplest Nix Binderhub example",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/octave",
@@ -229,7 +254,8 @@
       "name": "octave",
       "description": "An example of using Octave on mybinder.org",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/pipfile",
@@ -237,7 +263,8 @@
       "name": "pipfile",
       "description": "Using a Pipfile with pipenv on Binder",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/python-conda_pip",
@@ -245,7 +272,8 @@
       "name": "python-conda_pip",
       "description": "Installing packages with pip and conda",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/python2_runtime",
@@ -253,7 +281,8 @@
       "name": "python2_runtime",
       "description": "Demonstrating how to activate a python 2 environment with `runtime.txt`",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/python2_with_3",
@@ -261,7 +290,8 @@
       "name": "python2_with_3",
       "description": "A repository to demonstrate simultaneous python 2 and 3 kernels",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/r",
@@ -269,7 +299,8 @@
       "name": "r",
       "description": "Using R with Jupyter / RStudio on Binder",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/r-conda",
@@ -277,7 +308,8 @@
       "name": "r-conda",
       "description": "R and RStudio via conda packages in repo2docker",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/r_with_python",
@@ -285,7 +317,8 @@
       "name": "r_with_python",
       "description": "Minimal working example for a binder with both R and Python Jupyter and RMarkdown notebooks",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/remote_storage",
@@ -293,7 +326,8 @@
       "name": "remote_storage",
       "description": "Connecting a Binder repository with data stored remotely.",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/requirements",
@@ -301,7 +335,8 @@
       "name": "requirements",
       "description": "Simple requirements.txt based example",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/rocker",
@@ -309,7 +344,8 @@
       "name": "rocker",
       "description": "Using a pre-existing rocker image on mybinder.org",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/setup.py",
@@ -317,7 +353,8 @@
       "name": "setup.py",
       "description": null,
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/stencila-multi",
@@ -325,7 +362,8 @@
       "name": "stencila-multi",
       "description": "Demo for Stencila & Dar on binder with multiple Stencila documents in one repository",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/stencila-py",
@@ -333,7 +371,8 @@
       "name": "stencila-py",
       "description": "Demo for Stencila & DAR on binder with Python code",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/stencila-r",
@@ -341,7 +380,8 @@
       "name": "stencila-r",
       "description": "Demo for Stencila & DAR on binder with R code",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/tensorboard",
@@ -349,7 +389,8 @@
       "name": "tensorboard",
       "description": null,
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/voila",
@@ -357,7 +398,8 @@
       "name": "voila",
       "description": "Using Voilà with matplotlib example",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/zero-to-binder",
@@ -365,7 +407,8 @@
       "name": "zero-to-binder",
       "description": null,
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binder-examples/zero-to-jupyterhub-k8s",
@@ -373,7 +416,8 @@
       "name": "zero-to-jupyterhub-k8s",
       "description": "Helm Chart & Documentation for deploying JupyterHub on Kubernetes",
       "is_fork": true,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binderhub-ci-repos/cached-minimal-dockerfile",
@@ -381,7 +425,8 @@
       "name": "cached-minimal-dockerfile",
       "description": null,
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binderhub-ci-repos/lfs",
@@ -389,7 +434,8 @@
       "name": "lfs",
       "description": "testing LFS with repo2docker/binderhub",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binderhub-ci-repos/minimal-dockerfile",
@@ -397,7 +443,8 @@
       "name": "minimal-dockerfile",
       "description": null,
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binderhub-ci-repos/repo2docker-ci-clone-depth",
@@ -405,7 +452,8 @@
       "name": "repo2docker-ci-clone-depth",
       "description": null,
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binderhub-ci-repos/repo2docker-subdir-support",
@@ -413,7 +461,8 @@
       "name": "repo2docker-subdir-support",
       "description": "A repository to test building from a subdirectory with repo2docker",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "binderhub-ci-repos/requirements",
@@ -421,7 +470,8 @@
       "name": "requirements",
       "description": "Simple requirements.txt based example",
       "is_fork": true,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "ipython/.github",
@@ -429,7 +479,8 @@
       "name": ".github",
       "description": null,
       "is_fork": false,
-      "owner": "Jupyter Security"
+      "owner": "Jupyter Security",
+      "ci": null
     },
     {
       "full_name": "ipython/comm",
@@ -437,7 +488,8 @@
       "name": "comm",
       "description": "Python Comm implementation for the Jupyter kernel protocol",
       "is_fork": false,
-      "owner": "Jupyter Foundations and Standards"
+      "owner": "Jupyter Foundations and Standards",
+      "ci": "failure"
     },
     {
       "full_name": "ipython/ipykernel",
@@ -445,7 +497,8 @@
       "name": "ipykernel",
       "description": "IPython Kernel for Jupyter",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": "success"
     },
     {
       "full_name": "ipython/ipynb",
@@ -453,7 +506,8 @@
       "name": "ipynb",
       "description": "Package / Module importer for importing code from Jupyter Notebook files (.ipynb)",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": null
     },
     {
       "full_name": "ipython/ipyparallel",
@@ -461,7 +515,8 @@
       "name": "ipyparallel",
       "description": "IPython Parallel: Interactive Parallel Computing in Python",
       "is_fork": false,
-      "owner": "Jupyter Foundations and Standards"
+      "owner": "Jupyter Foundations and Standards",
+      "ci": "failure"
     },
     {
       "full_name": "ipython/ipython",
@@ -469,7 +524,8 @@
       "name": "ipython",
       "description": "Official repository for IPython itself. Other repos in the IPython organization contain things like the website, documentation builds, etc.",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": "success"
     },
     {
       "full_name": "ipython/ipython-in-depth",
@@ -477,7 +533,8 @@
       "name": "ipython-in-depth",
       "description": "IPython and Jupyter in-depth Tutorial, first presented at PyCon 2012",
       "is_fork": false,
-      "owner": "Software Steering Council"
+      "owner": "Software Steering Council",
+      "ci": null
     },
     {
       "full_name": "ipython/ipython-pygments-lexers",
@@ -485,7 +542,8 @@
       "name": "ipython-pygments-lexers",
       "description": "Pygments lexers for syntax-highlighting IPython code & sessions",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": null
     },
     {
       "full_name": "ipython/ipython-website",
@@ -493,7 +551,8 @@
       "name": "ipython-website",
       "description": "IPython website sources. Any fixes to the website should be done on this repository.",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": null
     },
     {
       "full_name": "ipython/ipython.github.com",
@@ -501,7 +560,8 @@
       "name": "ipython.github.com",
       "description": "Auto-generated sphinx version of the IPython website. Since this is an auto-generated directory, do *not* submit pull requests against this repository.  The actual sources are in the ipython-website repository.",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": "failure"
     },
     {
       "full_name": "ipython/matplotlib-inline",
@@ -509,7 +569,8 @@
       "name": "matplotlib-inline",
       "description": "Inline Matplotlib backend for Jupyter",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "ipython/pickleshare",
@@ -517,7 +578,8 @@
       "name": "pickleshare",
       "description": "File system based database that uses python pickles",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": null
     },
     {
       "full_name": "ipython/traitlets",
@@ -525,7 +587,8 @@
       "name": "traitlets",
       "description": "A lightweight Traits like module",
       "is_fork": false,
-      "owner": "Jupyter Foundations and Standards"
+      "owner": "Jupyter Foundations and Standards",
+      "ci": "success"
     },
     {
       "full_name": "ipython/xkcd-font",
@@ -533,7 +596,8 @@
       "name": "xkcd-font",
       "description": "The xkcd font",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-book/.github",
@@ -541,7 +605,8 @@
       "name": ".github",
       "description": "GitHub-specified configuration / meta-data",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": null
     },
     {
       "full_name": "jupyter-book/blog",
@@ -549,7 +614,8 @@
       "name": "blog",
       "description": "Blog for the Jupyter Book subproject",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-book/blog-plugin",
@@ -557,7 +623,8 @@
       "name": "blog-plugin",
       "description": "A plugin to list blog posts in a MyST project",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": null
     },
     {
       "full_name": "jupyter-book/book-theme-tailwind-quickstart",
@@ -565,7 +632,8 @@
       "name": "book-theme-tailwind-quickstart",
       "description": "A quickstart repository for building custom CSS with Tailwind",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": null
     },
     {
       "full_name": "jupyter-book/demo-scipy-2025",
@@ -573,7 +641,8 @@
       "name": "demo-scipy-2025",
       "description": "The demo repository used in the SciPy 2025 talk on Jupyter Book 2",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": null
     },
     {
       "full_name": "jupyter-book/example-js-anywidget",
@@ -581,7 +650,8 @@
       "name": "example-js-anywidget",
       "description": "A demonstration JS anywidget for use with the MyST Document Engine",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-book/example-js-plugin",
@@ -589,7 +659,8 @@
       "name": "example-js-plugin",
       "description": "A demonstration JS plugin for use with the MyST Document Engine",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-book/example-landing-pages",
@@ -597,7 +668,8 @@
       "name": "example-landing-pages",
       "description": "An example of deploying a MyST book with a landing page",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": null
     },
     {
       "full_name": "jupyter-book/example-multi-language-book",
@@ -605,7 +677,8 @@
       "name": "example-multi-language-book",
       "description": "A simple book to demonstrate what's possible with multi-language books.",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": null
     },
     {
       "full_name": "jupyter-book/example-outputs",
@@ -613,7 +686,8 @@
       "name": "example-outputs",
       "description": "An example of deploying a MyST book containing executable notebooks that generate plots",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": null
     },
     {
       "full_name": "jupyter-book/example-python-plugin",
@@ -621,7 +695,8 @@
       "name": "example-python-plugin",
       "description": "A demonstration Python plugin for use with the MyST Document Engine",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": null
     },
     {
       "full_name": "jupyter-book/example-stylesheets",
@@ -629,7 +704,8 @@
       "name": "example-stylesheets",
       "description": "An example of deploying a MyST book with a custom CSS stylesheet",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": null
     },
     {
       "full_name": "jupyter-book/example-widgets",
@@ -637,7 +713,8 @@
       "name": "example-widgets",
       "description": "A MyST Markdown project for testing the widget interfaces",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": null
     },
     {
       "full_name": "jupyter-book/github-action-playground",
@@ -645,7 +722,8 @@
       "name": "github-action-playground",
       "description": "A fork of my playground for GHA",
       "is_fork": true,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": null
     },
     {
       "full_name": "jupyter-book/hatch-deps-selector",
@@ -653,7 +731,8 @@
       "name": "hatch-deps-selector",
       "description": "Select additional dependencies for pyproject.toml from the environment",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": null
     },
     {
       "full_name": "jupyter-book/jb1-redirect-generator",
@@ -661,7 +740,8 @@
       "name": "jb1-redirect-generator",
       "description": "Generate HTML redirect files when migrating from Jupyter Book v1 to MyST/Jupyter Book v2",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": null
     },
     {
       "full_name": "jupyter-book/jupyter-book",
@@ -669,7 +749,8 @@
       "name": "jupyter-book",
       "description": "Create beautiful, publication-quality books and documents from computational content.",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-book/jupyter_releaser",
@@ -677,7 +758,8 @@
       "name": "jupyter_releaser",
       "description": "A set of helper scripts and GitHub Actions to aid in automated releases of Python and npm packages.",
       "is_fork": true,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": null
     },
     {
       "full_name": "jupyter-book/jupyterbook.org",
@@ -685,7 +767,8 @@
       "name": "jupyterbook.org",
       "description": "The landing page and site for the Jupyter Book project",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": null
     },
     {
       "full_name": "jupyter-book/jupyterlab-myst",
@@ -693,7 +776,8 @@
       "name": "jupyterlab-myst",
       "description": "Use MyST Markdown directly in Jupyter Lab",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": "failure"
     },
     {
       "full_name": "jupyter-book/jupyterlab-myst-quickstart",
@@ -701,7 +785,8 @@
       "name": "jupyterlab-myst-quickstart",
       "description": "Quickstart examples for working with MyST in Jupyter",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": null
     },
     {
       "full_name": "jupyter-book/legacy-demo-book",
@@ -709,7 +794,8 @@
       "name": "legacy-demo-book",
       "description": "A simple Jupyter Book",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": null
     },
     {
       "full_name": "jupyter-book/myst-enhancement-proposals",
@@ -717,7 +803,8 @@
       "name": "myst-enhancement-proposals",
       "description": "MyST Enhancement Proposals (MEPs)",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-book/myst-theme",
@@ -725,7 +812,8 @@
       "name": "myst-theme",
       "description": "Packages for creating MyST websites themes using React and Remix",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-book/mystmd",
@@ -733,7 +821,8 @@
       "name": "mystmd",
       "description": "Command line tools for working with MyST Markdown.",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-book/mystmd-quickstart",
@@ -741,7 +830,8 @@
       "name": "mystmd-quickstart",
       "description": "Repository to be used in the mystjs quickstart guide",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": null
     },
     {
       "full_name": "jupyter-book/mystmd.org",
@@ -749,7 +839,8 @@
       "name": "mystmd.org",
       "description": "The website theme and landing content for mystmd.org",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-book/renaissance2026-myst",
@@ -757,7 +848,8 @@
       "name": "renaissance2026-myst",
       "description": null,
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": null
     },
     {
       "full_name": "jupyter-book/team-compass",
@@ -765,7 +857,8 @@
       "name": "team-compass",
       "description": "A team compass for the Jupyter Book sub-project",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": null
     },
     {
       "full_name": "jupyter-book/test-repo",
@@ -773,7 +866,8 @@
       "name": "test-repo",
       "description": "A test repository for internal use in docs, testing, etc.",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": null
     },
     {
       "full_name": "jupyter-book/thebe",
@@ -781,7 +875,8 @@
       "name": "thebe",
       "description": "Turn static HTML pages into live documents with Jupyter kernels.",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-book/thebe-binder-base",
@@ -789,7 +884,8 @@
       "name": "thebe-binder-base",
       "description": "A minimal binder setup for thebe demos",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": null
     },
     {
       "full_name": "jupyter-book/vscode-mystmd",
@@ -797,7 +893,8 @@
       "name": "vscode-mystmd",
       "description": "VSCode extension for MyST Markdown",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": null
     },
     {
       "full_name": "jupyter-book/workshop-template",
@@ -805,7 +902,8 @@
       "name": "workshop-template",
       "description": "Preparing for the JupyterCon 2025 Jupyter Book 2 workshop",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-governance/.github",
@@ -813,7 +911,8 @@
       "name": ".github",
       "description": null,
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupyter-governance/ec-team-compass",
@@ -821,7 +920,8 @@
       "name": "ec-team-compass",
       "description": "A repository for Executive Council discussion, syncing, and meeting notes. ",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupyter-governance/funding-proposals",
@@ -829,7 +929,8 @@
       "name": "funding-proposals",
       "description": "Funding proposals for the Jupyter Foundation",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": "failure"
     },
     {
       "full_name": "jupyter-governance/jupyter-foundation-governing-board",
@@ -837,7 +938,8 @@
       "name": "jupyter-foundation-governing-board",
       "description": "Materials and minutes maintained by the Jupyter Foundation Governing Board",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-incubator/sparkmagic",
@@ -845,7 +947,8 @@
       "name": "sparkmagic",
       "description": "Jupyter magics and kernels for working with remote Spark clusters",
       "is_fork": false,
-      "owner": "Software Steering Council"
+      "owner": "Software Steering Council",
+      "ci": "failure"
     },
     {
       "full_name": "jupyter-server/.github",
@@ -853,7 +956,8 @@
       "name": ".github",
       "description": "Community health files for the @jupyter-server organization.",
       "is_fork": false,
-      "owner": "Jupyter Server"
+      "owner": "Jupyter Server",
+      "ci": "failure"
     },
     {
       "full_name": "jupyter-server/contributing-hour",
@@ -861,7 +965,8 @@
       "name": "contributing-hour",
       "description": "Contributing Hour Whiteboard",
       "is_fork": false,
-      "owner": "Jupyter Server"
+      "owner": "Jupyter Server",
+      "ci": null
     },
     {
       "full_name": "jupyter-server/enterprise_gateway",
@@ -869,7 +974,8 @@
       "name": "enterprise_gateway",
       "description": "A lightweight, multi-tenant, scalable and secure gateway that enables Jupyter Notebooks to share resources across distributed clusters such as Apache Spark, Kubernetes and others.",
       "is_fork": false,
-      "owner": "Jupyter Server"
+      "owner": "Jupyter Server",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-server/extension-cookiecutter",
@@ -877,7 +983,8 @@
       "name": "extension-cookiecutter",
       "description": "A Cookiecutter recipe for Jupyter Server extensions",
       "is_fork": false,
-      "owner": "Jupyter Server"
+      "owner": "Jupyter Server",
+      "ci": null
     },
     {
       "full_name": "jupyter-server/fps",
@@ -885,7 +992,8 @@
       "name": "fps",
       "description": "Fast Pluggable System",
       "is_fork": false,
-      "owner": "Jupyter Server"
+      "owner": "Jupyter Server",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-server/gateway_provisioners",
@@ -893,7 +1001,8 @@
       "name": "gateway_provisioners",
       "description": "Provides remote kernel provisioners for various resource-managed clusters.",
       "is_fork": false,
-      "owner": "Jupyter Server"
+      "owner": "Jupyter Server",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-server/jupyter-resource-usage",
@@ -901,7 +1010,8 @@
       "name": "jupyter-resource-usage",
       "description": "Jupyter Notebook Extension for monitoring your own Resource Usage",
       "is_fork": false,
-      "owner": "Jupyter Server"
+      "owner": "Jupyter Server",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-server/jupyter-scheduler",
@@ -909,7 +1019,8 @@
       "name": "jupyter-scheduler",
       "description": "Run Jupyter notebooks as jobs",
       "is_fork": false,
-      "owner": "Jupyter Server"
+      "owner": "Jupyter Server",
+      "ci": "failure"
     },
     {
       "full_name": "jupyter-server/jupyter_releaser",
@@ -917,7 +1028,8 @@
       "name": "jupyter_releaser",
       "description": "A set of helper scripts and GitHub Actions to aid in automated releases of Python and npm packages.",
       "is_fork": false,
-      "owner": "Jupyter Server"
+      "owner": "Jupyter Server",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-server/jupyter_server",
@@ -925,7 +1037,8 @@
       "name": "jupyter_server",
       "description": "The backend—i.e. core services, APIs, and REST endpoints—to Jupyter web applications.",
       "is_fork": false,
-      "owner": "Jupyter Server"
+      "owner": "Jupyter Server",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-server/jupyter_server_fileid",
@@ -933,7 +1046,8 @@
       "name": "jupyter_server_fileid",
       "description": "An extension that maintains file IDs for documents in a running Jupyter Server",
       "is_fork": false,
-      "owner": "Jupyter Server"
+      "owner": "Jupyter Server",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-server/jupyter_server_mathjax",
@@ -941,7 +1055,8 @@
       "name": "jupyter_server_mathjax",
       "description": "Jupyter Server extension for serving Mathjax",
       "is_fork": false,
-      "owner": "Jupyter Server"
+      "owner": "Jupyter Server",
+      "ci": null
     },
     {
       "full_name": "jupyter-server/jupyter_server_terminals",
@@ -949,7 +1064,8 @@
       "name": "jupyter_server_terminals",
       "description": "A Jupyter Server Extension Providing Support for Terminals",
       "is_fork": false,
-      "owner": "Jupyter Server"
+      "owner": "Jupyter Server",
+      "ci": null
     },
     {
       "full_name": "jupyter-server/jupyter_ydoc",
@@ -957,7 +1073,8 @@
       "name": "jupyter_ydoc",
       "description": "Jupyter document structures for collaborative editing using Yjs/pycrdt",
       "is_fork": false,
-      "owner": "Jupyter Server"
+      "owner": "Jupyter Server",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-server/jupyverse",
@@ -965,7 +1082,8 @@
       "name": "jupyverse",
       "description": "Modern Jupyter server based on FastAPI",
       "is_fork": false,
-      "owner": "Jupyter Server"
+      "owner": "Jupyter Server",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-server/kernel_gateway",
@@ -973,7 +1091,8 @@
       "name": "kernel_gateway",
       "description": "Jupyter Kernel Gateway",
       "is_fork": false,
-      "owner": "Jupyter Server"
+      "owner": "Jupyter Server",
+      "ci": null
     },
     {
       "full_name": "jupyter-server/pytest-jupyter",
@@ -981,7 +1100,8 @@
       "name": "pytest-jupyter",
       "description": "A pytest plugin for testing Jupyter core libraries and extensions.",
       "is_fork": false,
-      "owner": "Jupyter Server"
+      "owner": "Jupyter Server",
+      "ci": null
     },
     {
       "full_name": "jupyter-server/server-side-documents",
@@ -989,7 +1109,8 @@
       "name": "server-side-documents",
       "description": null,
       "is_fork": false,
-      "owner": "Jupyter Server"
+      "owner": "Jupyter Server",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-server/synchronizer",
@@ -997,7 +1118,8 @@
       "name": "synchronizer",
       "description": "A Jupyter Server Session Manager that rehydrates and persists.",
       "is_fork": false,
-      "owner": "Jupyter Server"
+      "owner": "Jupyter Server",
+      "ci": null
     },
     {
       "full_name": "jupyter-server/team-compass",
@@ -1005,7 +1127,8 @@
       "name": "team-compass",
       "description": "A repository for team discussion, syncing, and meeting notes.",
       "is_fork": false,
-      "owner": "Jupyter Server"
+      "owner": "Jupyter Server",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-standards/.github",
@@ -1013,7 +1136,8 @@
       "name": ".github",
       "description": "Public organization profile for jupyter-standards",
       "is_fork": false,
-      "owner": "Jupyter Foundations and Standards"
+      "owner": "Jupyter Foundations and Standards",
+      "ci": null
     },
     {
       "full_name": "jupyter-widgets/ipydatagrid",
@@ -1021,7 +1145,8 @@
       "name": "ipydatagrid",
       "description": "Fast Datagrid widget for the Jupyter Notebook and JupyterLab",
       "is_fork": false,
-      "owner": "Jupyter Widgets"
+      "owner": "Jupyter Widgets",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-widgets/ipyleaflet",
@@ -1029,7 +1154,8 @@
       "name": "ipyleaflet",
       "description": "A Jupyter - Leaflet.js bridge",
       "is_fork": false,
-      "owner": "Jupyter Widgets"
+      "owner": "Jupyter Widgets",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-widgets/ipywidgets",
@@ -1037,7 +1163,8 @@
       "name": "ipywidgets",
       "description": "Interactive Widgets for the Jupyter Notebook",
       "is_fork": false,
-      "owner": "Jupyter Widgets"
+      "owner": "Jupyter Widgets",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-widgets/jupyterlab-sidecar",
@@ -1045,7 +1172,8 @@
       "name": "jupyterlab-sidecar",
       "description": "A sidecar output widget for JupyterLab",
       "is_fork": false,
-      "owner": "Jupyter Widgets"
+      "owner": "Jupyter Widgets",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-widgets/midicontrols",
@@ -1053,7 +1181,8 @@
       "name": "midicontrols",
       "description": "A Jupyter widget for midi controllers.",
       "is_fork": false,
-      "owner": "Jupyter Widgets"
+      "owner": "Jupyter Widgets",
+      "ci": null
     },
     {
       "full_name": "jupyter-widgets/pythreejs",
@@ -1061,7 +1190,8 @@
       "name": "pythreejs",
       "description": "A Jupyter - Three.js bridge",
       "is_fork": false,
-      "owner": "Jupyter Widgets"
+      "owner": "Jupyter Widgets",
+      "ci": null
     },
     {
       "full_name": "jupyter-widgets/team-compass",
@@ -1069,7 +1199,8 @@
       "name": "team-compass",
       "description": "A repository for team meetings and org-wide organization things",
       "is_fork": false,
-      "owner": "Jupyter Widgets"
+      "owner": "Jupyter Widgets",
+      "ci": null
     },
     {
       "full_name": "jupyter-widgets/traittypes",
@@ -1077,7 +1208,8 @@
       "name": "traittypes",
       "description": "Traitlets types for NumPy, SciPy and friends",
       "is_fork": false,
-      "owner": "Jupyter Widgets"
+      "owner": "Jupyter Widgets",
+      "ci": null
     },
     {
       "full_name": "jupyter-widgets/tutorial",
@@ -1085,7 +1217,8 @@
       "name": "tutorial",
       "description": "A tutorial for widgets",
       "is_fork": false,
-      "owner": "Jupyter Widgets"
+      "owner": "Jupyter Widgets",
+      "ci": null
     },
     {
       "full_name": "jupyter-widgets/tutorial-jupyterlite",
@@ -1093,7 +1226,8 @@
       "name": "tutorial-jupyterlite",
       "description": "A JupyterLite configured for the Jupyter Widgets Tutorial",
       "is_fork": false,
-      "owner": "Jupyter Widgets"
+      "owner": "Jupyter Widgets",
+      "ci": null
     },
     {
       "full_name": "jupyter-widgets/widget-cookiecutter",
@@ -1101,7 +1235,8 @@
       "name": "widget-cookiecutter",
       "description": "A cookiecutter template for creating a custom Jupyter widget project.",
       "is_fork": false,
-      "owner": "Jupyter Widgets"
+      "owner": "Jupyter Widgets",
+      "ci": null
     },
     {
       "full_name": "jupyter-widgets/widget-ts-cookiecutter",
@@ -1109,7 +1244,8 @@
       "name": "widget-ts-cookiecutter",
       "description": "A highly opinionated cookiecutter template for ipywidget extensions.",
       "is_fork": false,
-      "owner": "Jupyter Widgets"
+      "owner": "Jupyter Widgets",
+      "ci": null
     },
     {
       "full_name": "jupyter-xeus/.github",
@@ -1117,7 +1253,8 @@
       "name": ".github",
       "description": null,
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": null
     },
     {
       "full_name": "jupyter-xeus/cpp-terminal",
@@ -1125,7 +1262,8 @@
       "name": "cpp-terminal",
       "description": "C++ library for writing multiplatform terminal applications",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-xeus/jupyter-xeus.github.io",
@@ -1133,7 +1271,8 @@
       "name": "jupyter-xeus.github.io",
       "description": "Organization and project management for Xeus",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": null
     },
     {
       "full_name": "jupyter-xeus/xcanvas",
@@ -1141,7 +1280,8 @@
       "name": "xcanvas",
       "description": "C++ back-end for ipycanvas",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-xeus/xena",
@@ -1149,7 +1289,8 @@
       "name": "xena",
       "description": "The world needs Xena, stay tuned!",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": null
     },
     {
       "full_name": "jupyter-xeus/xeus",
@@ -1157,7 +1298,8 @@
       "name": "xeus",
       "description": "Implementation of the Jupyter kernel protocol in C++",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-xeus/xeus-brainfuck",
@@ -1165,7 +1307,8 @@
       "name": "xeus-brainfuck",
       "description": "Jupyter kernel for the Brainfuck programming language",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": null
     },
     {
       "full_name": "jupyter-xeus/xeus-client-test",
@@ -1173,7 +1316,8 @@
       "name": "xeus-client-test",
       "description": "Jupyter kernels for testing clients",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": null
     },
     {
       "full_name": "jupyter-xeus/xeus-cling",
@@ -1181,7 +1325,8 @@
       "name": "xeus-cling",
       "description": "Jupyter kernel for the C++ programming language",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": null
     },
     {
       "full_name": "jupyter-xeus/xeus-cookiecutter",
@@ -1189,7 +1334,8 @@
       "name": "xeus-cookiecutter",
       "description": "Cookiecutter for xeus-based Jupyter kernels",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": null
     },
     {
       "full_name": "jupyter-xeus/xeus-haskell",
@@ -1197,7 +1343,8 @@
       "name": "xeus-haskell",
       "description": "jupyter / jupyterlite kernel for Haskell powered by WebAssembly",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-xeus/xeus-lite",
@@ -1205,7 +1352,8 @@
       "name": "xeus-lite",
       "description": "Emscripten-based middleware for xeus",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-xeus/xeus-lua",
@@ -1213,7 +1361,8 @@
       "name": "xeus-lua",
       "description": "Jupyter kernel for the Lua programming language",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": "failure"
     },
     {
       "full_name": "jupyter-xeus/xeus-nelson",
@@ -1221,7 +1370,8 @@
       "name": "xeus-nelson",
       "description": "Jupyter kernel for Nelson",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": null
     },
     {
       "full_name": "jupyter-xeus/xeus-octave",
@@ -1229,7 +1379,8 @@
       "name": "xeus-octave",
       "description": "Jupyter kernel for GNU Octave",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-xeus/xeus-python",
@@ -1237,7 +1388,8 @@
       "name": "xeus-python",
       "description": "Jupyter kernel for the Python programming language",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-xeus/xeus-python-shell",
@@ -1245,7 +1397,8 @@
       "name": "xeus-python-shell",
       "description": "Core Python code for xeus-python",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-xeus/xeus-python-wheel",
@@ -1253,7 +1406,8 @@
       "name": "xeus-python-wheel",
       "description": "Building a PyPI wheel for xeus-python",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-xeus/xeus-r",
@@ -1261,7 +1415,8 @@
       "name": "xeus-r",
       "description": "Jupyter kernel for the R programming language",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": "failure"
     },
     {
       "full_name": "jupyter-xeus/xeus-sql",
@@ -1269,7 +1424,8 @@
       "name": "xeus-sql",
       "description": "Jupyter kernel for SQL databases",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-xeus/xeus-sqlite",
@@ -1277,7 +1433,8 @@
       "name": "xeus-sqlite",
       "description": "Jupyter kernel for SQLite",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-xeus/xeus-zmq",
@@ -1285,7 +1442,8 @@
       "name": "xeus-zmq",
       "description": "ZeroMQ-based middleware for xeus",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-xeus/xhale",
@@ -1293,7 +1451,8 @@
       "name": "xhale",
       "description": "Converter from sphinx and breathe inventory files to doxygen tag files",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": null
     },
     {
       "full_name": "jupyter-xeus/xleaflet",
@@ -1301,7 +1460,8 @@
       "name": "xleaflet",
       "description": "C++ backend for the jupyter leaflet widget",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-xeus/xproperty",
@@ -1309,7 +1469,8 @@
       "name": "xproperty",
       "description": "Traitlets-like C++ properties and implementation of the observer pattern",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-xeus/xvega",
@@ -1317,7 +1478,8 @@
       "name": "xvega",
       "description": "A C++ API to Vega-Lite.",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-xeus/xvega-bindings",
@@ -1325,7 +1487,8 @@
       "name": "xvega-bindings",
       "description": "xvega bindings for xeus",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": "success"
     },
     {
       "full_name": "jupyter-xeus/xwidgets",
@@ -1333,7 +1496,8 @@
       "name": "xwidgets",
       "description": "C++ backend for Jupyter interactive widgets",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": "success"
     },
     {
       "full_name": "jupyter/.github",
@@ -1341,7 +1505,8 @@
       "name": ".github",
       "description": null,
       "is_fork": false,
-      "owner": "Software Steering Council"
+      "owner": "Software Steering Council",
+      "ci": null
     },
     {
       "full_name": "jupyter/accessibility",
@@ -1349,7 +1514,8 @@
       "name": "accessibility",
       "description": "A repository for ongoing work around making Jupyter's software accessible and inclusive",
       "is_fork": false,
-      "owner": "Jupyter Accessibility"
+      "owner": "Jupyter Accessibility",
+      "ci": null
     },
     {
       "full_name": "jupyter/atom-notebook",
@@ -1357,7 +1523,8 @@
       "name": "atom-notebook",
       "description": "[Deprecated] Jupyter Notebook, but inside Atom.",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyter/cdn.jupyter.org",
@@ -1365,7 +1532,8 @@
       "name": "cdn.jupyter.org",
       "description": "Assets and layout for cdn.jupyter.org",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyter/community-committee",
@@ -1373,7 +1541,8 @@
       "name": "community-committee",
       "description": null,
       "is_fork": false,
-      "owner": "Jupyter Community Building"
+      "owner": "Jupyter Community Building",
+      "ci": "success"
     },
     {
       "full_name": "jupyter/cookiecutter-docker-stacks",
@@ -1381,7 +1550,8 @@
       "name": "cookiecutter-docker-stacks",
       "description": "Cookiecutter for community-maintained Jupyter Docker images",
       "is_fork": false,
-      "owner": "Software Steering Council"
+      "owner": "Software Steering Council",
+      "ci": "success"
     },
     {
       "full_name": "jupyter/council",
@@ -1389,7 +1559,8 @@
       "name": "council",
       "description": "This repository provides a standardized process for community members to submit formal requests to the Executive Committee (EC) or Software Security Council (SSC).",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupyter/design",
@@ -1397,7 +1568,8 @@
       "name": "design",
       "description": "Design related materials for Project Jupyter",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupyter/distinguished-contributors",
@@ -1405,7 +1577,8 @@
       "name": "distinguished-contributors",
       "description": "Jupyter Distinguished Contributors",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupyter/docker-stacks",
@@ -1413,7 +1586,8 @@
       "name": "docker-stacks",
       "description": "Ready-to-run Docker images containing Jupyter applications",
       "is_fork": false,
-      "owner": "Software Steering Council"
+      "owner": "Software Steering Council",
+      "ci": "success"
     },
     {
       "full_name": "jupyter/docs-team-compass",
@@ -1421,7 +1595,8 @@
       "name": "docs-team-compass",
       "description": "Documentation Work Group Discussions",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupyter/echo_kernel",
@@ -1429,7 +1604,8 @@
       "name": "echo_kernel",
       "description": "A simple example kernel for Jupyter",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": null
     },
     {
       "full_name": "jupyter/enhancement-proposals",
@@ -1437,7 +1613,8 @@
       "name": "enhancement-proposals",
       "description": "Enhancement proposals for the Jupyter Ecosystem",
       "is_fork": false,
-      "owner": "Software Steering Council"
+      "owner": "Software Steering Council",
+      "ci": "success"
     },
     {
       "full_name": "jupyter/foundations-and-standards-team-compass",
@@ -1445,7 +1622,8 @@
       "name": "foundations-and-standards-team-compass",
       "description": null,
       "is_fork": false,
-      "owner": "Jupyter Foundations and Standards"
+      "owner": "Jupyter Foundations and Standards",
+      "ci": null
     },
     {
       "full_name": "jupyter/github-data",
@@ -1453,7 +1631,8 @@
       "name": "github-data",
       "description": "Scrapes, publishes, and shows off github issue data from around the Jupyter ecosystem.",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": "success"
     },
     {
       "full_name": "jupyter/governance",
@@ -1461,7 +1640,8 @@
       "name": "governance",
       "description": "The governance process and model for Project Jupyter",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": "success"
     },
     {
       "full_name": "jupyter/ideas",
@@ -1469,7 +1649,8 @@
       "name": "ideas",
       "description": "A place for the Jupyter community to connect on ideas",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupyter/jupyter",
@@ -1477,7 +1658,8 @@
       "name": "jupyter",
       "description": "Jupyter metapackage for installation and documentation",
       "is_fork": false,
-      "owner": "Software Steering Council"
+      "owner": "Software Steering Council",
+      "ci": "success"
     },
     {
       "full_name": "jupyter/jupyter-communitycalls",
@@ -1485,7 +1667,8 @@
       "name": "jupyter-communitycalls",
       "description": "📣  Resources for planning and hosting the Jupyter Community Calls",
       "is_fork": false,
-      "owner": "Jupyter Community Building"
+      "owner": "Jupyter Community Building",
+      "ci": null
     },
     {
       "full_name": "jupyter/jupyter-packaging",
@@ -1493,7 +1676,8 @@
       "name": "jupyter-packaging",
       "description": "Tools to help build and install Jupyter Python packages",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyter/jupyter-sphinx",
@@ -1501,7 +1685,8 @@
       "name": "jupyter-sphinx",
       "description": "Sphinx extension for rendering of Jupyter interactive widgets.",
       "is_fork": false,
-      "owner": "Jupyter Book"
+      "owner": "Jupyter Book",
+      "ci": "success"
     },
     {
       "full_name": "jupyter/jupyter.github.io",
@@ -1509,7 +1694,8 @@
       "name": "jupyter.github.io",
       "description": "Project Jupyter's home on the World Wide Web",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": "success"
     },
     {
       "full_name": "jupyter/jupyter_client",
@@ -1517,7 +1703,8 @@
       "name": "jupyter_client",
       "description": "Jupyter protocol client APIs",
       "is_fork": false,
-      "owner": "Jupyter Foundations and Standards"
+      "owner": "Jupyter Foundations and Standards",
+      "ci": "failure"
     },
     {
       "full_name": "jupyter/jupyter_console",
@@ -1525,7 +1712,8 @@
       "name": "jupyter_console",
       "description": "Jupyter Terminal Console",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "failure"
     },
     {
       "full_name": "jupyter/jupyter_core",
@@ -1533,7 +1721,8 @@
       "name": "jupyter_core",
       "description": "Core Jupyter functionality",
       "is_fork": false,
-      "owner": "Jupyter Foundations and Standards"
+      "owner": "Jupyter Foundations and Standards",
+      "ci": "pending"
     },
     {
       "full_name": "jupyter/jupyter_events",
@@ -1541,7 +1730,8 @@
       "name": "jupyter_events",
       "description": "Configurable event system for Jupyter applications and extensions.",
       "is_fork": false,
-      "owner": "Jupyter Server"
+      "owner": "Jupyter Server",
+      "ci": "success"
     },
     {
       "full_name": "jupyter/jupyter_kernel_test",
@@ -1549,7 +1739,8 @@
       "name": "jupyter_kernel_test",
       "description": "A tool for testing Jupyter kernels",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": null
     },
     {
       "full_name": "jupyter/jvm-magics",
@@ -1557,7 +1748,8 @@
       "name": "jvm-magics",
       "description": "A plugin system for magic function implementations across JVM kernels.",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": null
     },
     {
       "full_name": "jupyter/jvm-repr",
@@ -1565,7 +1757,8 @@
       "name": "jvm-repr",
       "description": "API for converting JVM objects to representations by MIME type, for the Jupyter ecosystem.",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": null
     },
     {
       "full_name": "jupyter/kernel-protocol",
@@ -1573,7 +1766,8 @@
       "name": "kernel-protocol",
       "description": "Specification of the Jupyter Kernel Protocol",
       "is_fork": false,
-      "owner": "Jupyter Foundations and Standards"
+      "owner": "Jupyter Foundations and Standards",
+      "ci": null
     },
     {
       "full_name": "jupyter/kernel_gateway_demos",
@@ -1581,7 +1775,8 @@
       "name": "kernel_gateway_demos",
       "description": "Demos associated with the kernel gateway incubator project",
       "is_fork": false,
-      "owner": "Jupyter Server"
+      "owner": "Jupyter Server",
+      "ci": null
     },
     {
       "full_name": "jupyter/kernels-team-compass",
@@ -1589,7 +1784,8 @@
       "name": "kernels-team-compass",
       "description": "The team-compass for the Jupyter Kernels Subproject",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": null
     },
     {
       "full_name": "jupyter/markdown",
@@ -1597,7 +1793,8 @@
       "name": "markdown",
       "description": "Specify the Jupyter Markdown flavor.",
       "is_fork": false,
-      "owner": "Jupyter Foundations and Standards"
+      "owner": "Jupyter Foundations and Standards",
+      "ci": null
     },
     {
       "full_name": "jupyter/nbclassic",
@@ -1605,7 +1802,8 @@
       "name": "nbclassic",
       "description": "Jupyter Notebook as a Jupyter Server extension",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "failure"
     },
     {
       "full_name": "jupyter/nbclient",
@@ -1613,7 +1811,8 @@
       "name": "nbclient",
       "description": "A client library for executing notebooks. Formally nbconvert's ExecutePreprocessor",
       "is_fork": false,
-      "owner": "Software Steering Council"
+      "owner": "Software Steering Council",
+      "ci": "success"
     },
     {
       "full_name": "jupyter/nbconvert",
@@ -1621,7 +1820,8 @@
       "name": "nbconvert",
       "description": "Jupyter Notebook Conversion",
       "is_fork": false,
-      "owner": "Software Steering Council"
+      "owner": "Software Steering Council",
+      "ci": "success"
     },
     {
       "full_name": "jupyter/nbconvert-examples",
@@ -1629,7 +1829,8 @@
       "name": "nbconvert-examples",
       "description": "Examples that illustrate how nbconvert can be used",
       "is_fork": false,
-      "owner": "Software Steering Council"
+      "owner": "Software Steering Council",
+      "ci": null
     },
     {
       "full_name": "jupyter/nbdime",
@@ -1637,7 +1838,8 @@
       "name": "nbdime",
       "description": "Tools for diffing and merging of Jupyter notebooks.",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "failure"
     },
     {
       "full_name": "jupyter/nbformat",
@@ -1645,7 +1847,8 @@
       "name": "nbformat",
       "description": "Reference implementation of the Jupyter Notebook format",
       "is_fork": false,
-      "owner": "Jupyter Foundations and Standards"
+      "owner": "Jupyter Foundations and Standards",
+      "ci": "success"
     },
     {
       "full_name": "jupyter/nbgrader",
@@ -1653,7 +1856,8 @@
       "name": "nbgrader",
       "description": "A system for assigning and grading notebooks",
       "is_fork": false,
-      "owner": "Software Steering Council"
+      "owner": "Software Steering Council",
+      "ci": "success"
     },
     {
       "full_name": "jupyter/nbmanager",
@@ -1661,7 +1865,8 @@
       "name": "nbmanager",
       "description": "View and stop running IPython notebook servers",
       "is_fork": false,
-      "owner": "Jupyter Server"
+      "owner": "Jupyter Server",
+      "ci": null
     },
     {
       "full_name": "jupyter/nbviewer",
@@ -1669,7 +1874,8 @@
       "name": "nbviewer",
       "description": "nbconvert as a web service: Render Jupyter Notebooks as static web pages",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyter/nbviewer.org-deploy",
@@ -1677,7 +1883,8 @@
       "name": "nbviewer.org-deploy",
       "description": "Deployment files for nbviewer.jupyter.org",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyter/notebook",
@@ -1685,7 +1892,8 @@
       "name": "notebook",
       "description": "Jupyter Interactive Notebook",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "jupyter/notebook_shim",
@@ -1693,7 +1901,8 @@
       "name": "notebook_shim",
       "description": "A shim layer for notebook traits and config",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "failure"
     },
     {
       "full_name": "jupyter/papyri",
@@ -1701,7 +1910,8 @@
       "name": "papyri",
       "description": null,
       "is_fork": false,
-      "owner": "Software Steering Council"
+      "owner": "Software Steering Council",
+      "ci": "success"
     },
     {
       "full_name": "jupyter/pr-triage-board-bot",
@@ -1709,7 +1919,8 @@
       "name": "pr-triage-board-bot",
       "description": "Sync PRs to a GitHub Project Board to make triage easier",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyter/practice",
@@ -1717,7 +1928,8 @@
       "name": "practice",
       "description": "A practice repo for submitting pull requests",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupyter/roadmap",
@@ -1725,7 +1937,8 @@
       "name": "roadmap",
       "description": "Master roadmap for Project Jupyter",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupyter/schema",
@@ -1733,7 +1946,8 @@
       "name": "schema",
       "description": "The canonical place for Jupyter schema descriptions",
       "is_fork": false,
-      "owner": "Jupyter Foundations and Standards"
+      "owner": "Jupyter Foundations and Standards",
+      "ci": null
     },
     {
       "full_name": "jupyter/security",
@@ -1741,7 +1955,8 @@
       "name": "security",
       "description": null,
       "is_fork": false,
-      "owner": "Jupyter Security"
+      "owner": "Jupyter Security",
+      "ci": null
     },
     {
       "full_name": "jupyter/security-inventory",
@@ -1749,7 +1964,8 @@
       "name": "security-inventory",
       "description": "Jupyter GitHub inventory tools for public security purposes",
       "is_fork": false,
-      "owner": "Jupyter Security"
+      "owner": "Jupyter Security",
+      "ci": "success"
     },
     {
       "full_name": "jupyter/software-steering-council-team-compass",
@@ -1757,7 +1973,8 @@
       "name": "software-steering-council-team-compass",
       "description": "Team compass page for the Jupyter Software Steering Council",
       "is_fork": false,
-      "owner": "Software Steering Council"
+      "owner": "Software Steering Council",
+      "ci": null
     },
     {
       "full_name": "jupyter/sphinxcontrib_github_alt",
@@ -1765,7 +1982,8 @@
       "name": "sphinxcontrib_github_alt",
       "description": "Github roles for Sphinx docs",
       "is_fork": false,
-      "owner": "Software Steering Council"
+      "owner": "Software Steering Council",
+      "ci": null
     },
     {
       "full_name": "jupyter/surveys",
@@ -1773,7 +1991,8 @@
       "name": "surveys",
       "description": "Surveys and datasets collected by Project Jupyter",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": "success"
     },
     {
       "full_name": "jupyter/team-compass-template",
@@ -1781,7 +2000,8 @@
       "name": "team-compass-template",
       "description": "A template for team-compass repositories",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupyter/telemetry",
@@ -1789,7 +2009,8 @@
       "name": "telemetry",
       "description": "Configurable event-logging for Jupyter applications and extensions.",
       "is_fork": false,
-      "owner": "Jupyter Server"
+      "owner": "Jupyter Server",
+      "ci": null
     },
     {
       "full_name": "jupyter/terminado",
@@ -1797,7 +2018,8 @@
       "name": "terminado",
       "description": "Terminals served by tornado websockets",
       "is_fork": false,
-      "owner": "Jupyter Server"
+      "owner": "Jupyter Server",
+      "ci": "success"
     },
     {
       "full_name": "jupyter/testpath",
@@ -1805,7 +2027,8 @@
       "name": "testpath",
       "description": "Test utilities for Python code working with files and commands",
       "is_fork": false,
-      "owner": "Jupyter Kernels"
+      "owner": "Jupyter Kernels",
+      "ci": "success"
     },
     {
       "full_name": "jupyter/try-jupyter",
@@ -1813,7 +2036,8 @@
       "name": "try-jupyter",
       "description": "A JupyterLite deployment to try JupyterLab, Jupyter Notebook and IPython in the browser",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "failure"
     },
     {
       "full_name": "jupyter/try.jupyter.org",
@@ -1821,7 +2045,8 @@
       "name": "try.jupyter.org",
       "description": "Try Jupyter!",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupytercon/2020-Cheukting",
@@ -1829,7 +2054,8 @@
       "name": "2020-Cheukting",
       "description": "2020-Cheukting created by GitHub Classroom",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupytercon/2020-ClusteringAlgorithms",
@@ -1837,7 +2063,8 @@
       "name": "2020-ClusteringAlgorithms",
       "description": "2020-fawazsiddiqi created by GitHub Classroom",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupytercon/2020-ericmjl",
@@ -1845,7 +2072,8 @@
       "name": "2020-ericmjl",
       "description": "2020-ericmjl created by GitHub Classroom",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupytercon/2020-eteq",
@@ -1853,7 +2081,8 @@
       "name": "2020-eteq",
       "description": "2020-eteq created by GitHub Classroom",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupytercon/2020-ethics-culture-opensource-tutorial",
@@ -1861,7 +2090,8 @@
       "name": "2020-ethics-culture-opensource-tutorial",
       "description": "2020-acabunoc created by GitHub Classroom",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupytercon/2020-jedbrown",
@@ -1869,7 +2099,8 @@
       "name": "2020-jedbrown",
       "description": "2020-jedbrown created by GitHub Classroom",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupytercon/2020-juanklopper",
@@ -1877,7 +2108,8 @@
       "name": "2020-juanklopper",
       "description": "Keynote speaker Juan Klopper's accompanying notebook and data",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupytercon/2020-jupyterbook-with-turing-way",
@@ -1885,7 +2117,8 @@
       "name": "2020-jupyterbook-with-turing-way",
       "description": "2020-tutorial created by GitHub Classroom",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupytercon/2020-mattharrison",
@@ -1893,7 +2126,8 @@
       "name": "2020-mattharrison",
       "description": "2020-mattharrison created by GitHub Classroom",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupytercon/2020-OpenSourceCommunities",
@@ -1901,7 +2135,8 @@
       "name": "2020-OpenSourceCommunities",
       "description": "2020-gdequeiroz created by GitHub Classroom",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupytercon/2020-OpenSourceFunding",
@@ -1909,7 +2144,8 @@
       "name": "2020-OpenSourceFunding",
       "description": "2020-npch created by GitHub Classroom",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupytercon/2020-posters-033-stix",
@@ -1917,7 +2153,8 @@
       "name": "2020-posters-033-stix",
       "description": null,
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupytercon/2020-posters-047-lee",
@@ -1925,7 +2162,8 @@
       "name": "2020-posters-047-lee",
       "description": null,
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupytercon/2020-posters-048-Grosch",
@@ -1933,7 +2171,8 @@
       "name": "2020-posters-048-Grosch",
       "description": null,
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupytercon/2020-posters-057-lippert",
@@ -1941,7 +2180,8 @@
       "name": "2020-posters-057-lippert",
       "description": null,
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupytercon/2020-posters-103-brochart",
@@ -1949,7 +2189,8 @@
       "name": "2020-posters-103-brochart",
       "description": null,
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupytercon/2020-sdruskat",
@@ -1957,7 +2198,8 @@
       "name": "2020-sdruskat",
       "description": "2020-sdruskat created by GitHub Classroom",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupytercon/2020-shlomihod",
@@ -1965,7 +2207,8 @@
       "name": "2020-shlomihod",
       "description": "2020-shlomihod created by GitHub Classroom",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupytercon/2020-tracks",
@@ -1973,7 +2216,8 @@
       "name": "2020-tracks",
       "description": null,
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupytercon/2020-widgets-tutorial",
@@ -1981,7 +2225,8 @@
       "name": "2020-widgets-tutorial",
       "description": "2020-mwcraig created by GitHub Classroom",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": "failure"
     },
     {
       "full_name": "jupytercon/2020-willingc",
@@ -1989,7 +2234,8 @@
       "name": "2020-willingc",
       "description": "2020-willingc created by GitHub Classroom",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupytercon/2020-zronaghi",
@@ -1997,7 +2243,8 @@
       "name": "2020-zronaghi",
       "description": "2020-zronaghi created by GitHub Classroom",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupytercon/conf-session2020",
@@ -2005,7 +2252,8 @@
       "name": "conf-session2020",
       "description": "A template repository for conference sessions, which are clusters of talks in a given track",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupytercon/jupytercon2020-developingextensions",
@@ -2013,7 +2261,8 @@
       "name": "jupytercon2020-developingextensions",
       "description": null,
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupytercon/jupytercon2020-website",
@@ -2021,7 +2270,8 @@
       "name": "jupytercon2020-website",
       "description": "JupyterCon Website",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupytercon/tutorial2020",
@@ -2029,7 +2279,8 @@
       "name": "tutorial2020",
       "description": "Template for JupyterCon2020 tutorials",
       "is_fork": false,
-      "owner": "Executive Council"
+      "owner": "Executive Council",
+      "ci": null
     },
     {
       "full_name": "jupyterhealth/.github",
@@ -2037,7 +2288,8 @@
       "name": ".github",
       "description": null,
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhealth/demos",
@@ -2045,7 +2297,8 @@
       "name": "demos",
       "description": "demo notebooks to be run on the JupyterHealth deployment",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhealth/edgemed-demo-app",
@@ -2053,7 +2306,8 @@
       "name": "edgemed-demo-app",
       "description": "EdgeMed patient app (Flutter) for JupyterHealth Exchange",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhealth/fhir-cross-version",
@@ -2061,7 +2315,8 @@
       "name": "fhir-cross-version",
       "description": "FHIR IG that contains a collection of cross-version artefacts",
       "is_fork": true,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhealth/helm-charts",
@@ -2069,7 +2324,8 @@
       "name": "helm-charts",
       "description": "Helm Charts for JupyterHealth",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhealth/hub",
@@ -2077,7 +2333,8 @@
       "name": "hub",
       "description": "Documentation for the JupyterHealth hub",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhealth/initiatives",
@@ -2085,7 +2342,8 @@
       "name": "initiatives",
       "description": "Planning repo for JupyterHealth",
       "is_fork": true,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhealth/jhe-smart-demo",
@@ -2093,7 +2351,8 @@
       "name": "jhe-smart-demo",
       "description": "demo SMART app launch with JupyterHealth",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhealth/jhe-stress",
@@ -2101,7 +2360,8 @@
       "name": "jhe-stress",
       "description": null,
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhealth/jupyter-smart-on-fhir",
@@ -2109,7 +2369,8 @@
       "name": "jupyter-smart-on-fhir",
       "description": "Demo repository to demonstrate SMART on FIHR integration with Jupyter",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhealth/jupyterhealth-client",
@@ -2117,7 +2378,8 @@
       "name": "jupyterhealth-client",
       "description": "client library for jupyterhealth data exchange",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhealth/jupyterhealth-demo-deploy",
@@ -2125,7 +2387,8 @@
       "name": "jupyterhealth-demo-deploy",
       "description": "Deployment configuration for JupyterHealth demo at Berkeley",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhealth/jupyterhealth-exchange",
@@ -2133,7 +2396,8 @@
       "name": "jupyterhealth-exchange",
       "description": "Collect and Share Health Data over FHIR",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhealth/jupyterhealth-sof-provider-template",
@@ -2141,7 +2405,8 @@
       "name": "jupyterhealth-sof-provider-template",
       "description": null,
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhealth/jupyterhealth-software",
@@ -2149,7 +2414,8 @@
       "name": "jupyterhealth-software",
       "description": "A repository to track issues for the JupyterHealth Software Team",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhealth/jupyterhealth.github.io",
@@ -2157,7 +2423,8 @@
       "name": "jupyterhealth.github.io",
       "description": "Documentation landing page for the JupyterHealth ecosystem",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhealth/jupyterhealth.org",
@@ -2165,7 +2432,8 @@
       "name": "jupyterhealth.org",
       "description": "The brochure landing site for JupyterHealth",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhealth/myst-site-article",
@@ -2173,7 +2441,8 @@
       "name": "myst-site-article",
       "description": null,
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhealth/myst-site-book",
@@ -2181,7 +2450,8 @@
       "name": "myst-site-book",
       "description": null,
       "is_fork": true,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhealth/omh-shim",
@@ -2189,7 +2459,8 @@
       "name": "omh-shim",
       "description": "Convert wearable health data from vendor schemas to Open mHealth schemas.",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhealth/partner-client-docker",
@@ -2197,7 +2468,8 @@
       "name": "partner-client-docker",
       "description": "Docker environment for testing the partner client functionality with CommonHealth Cloud Storage Service",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhealth/singleuser-image",
@@ -2205,7 +2477,8 @@
       "name": "singleuser-image",
       "description": "Build singleuser image for Jupyter Health Hub",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhealth/sof-cgm-demo",
@@ -2213,7 +2486,8 @@
       "name": "sof-cgm-demo",
       "description": "SMART on FHIR demo with cgm data",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhealth/software-documentation",
@@ -2221,7 +2495,8 @@
       "name": "software-documentation",
       "description": "Documentation for JupyterHealth",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhealth/team-compass",
@@ -2229,7 +2504,8 @@
       "name": "team-compass",
       "description": "A repository for team interaction, syncing, and handling meeting notes in JupyterHealth",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhub/.github",
@@ -2237,7 +2513,8 @@
       "name": ".github",
       "description": null,
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhub/action-get-quayio-tags",
@@ -2245,7 +2522,8 @@
       "name": "action-get-quayio-tags",
       "description": null,
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/action-k3s-helm",
@@ -2253,7 +2531,8 @@
       "name": "action-k3s-helm",
       "description": "A GitHub action to install K3S, Calico, and Helm.",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/action-k8s-await-workloads",
@@ -2261,7 +2540,8 @@
       "name": "action-k8s-await-workloads",
       "description": "A Github Action to await k8s workloads to become Ready",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhub/action-k8s-namespace-report",
@@ -2269,7 +2549,8 @@
       "name": "action-k8s-namespace-report",
       "description": "GitHub Action to report info and logs from the current namespace.",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/action-major-minor-tag-calculator",
@@ -2277,7 +2558,8 @@
       "name": "action-major-minor-tag-calculator",
       "description": "GitHub action to calculate major and minor semver tags, e.g. for tagging containers",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/autodoc-traits",
@@ -2285,7 +2567,8 @@
       "name": "autodoc-traits",
       "description": "Sphinx extension to autodocument traitlets",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/batchspawner",
@@ -2293,7 +2576,8 @@
       "name": "batchspawner",
       "description": "Custom Spawner for Jupyterhub to start servers in batch scheduled systems",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhub/binder-billing",
@@ -2301,7 +2585,8 @@
       "name": "binder-billing",
       "description": "A repository to explore billing data for mybinder.org",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhub/binder-data",
@@ -2309,7 +2594,8 @@
       "name": "binder-data",
       "description": "A place to store data for Binder",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/binderhub",
@@ -2317,7 +2603,8 @@
       "name": "binderhub",
       "description": "Run your code in the cloud, with technology so advanced, it feels like magic!",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/chartpress",
@@ -2325,7 +2612,8 @@
       "name": "chartpress",
       "description": "automate building and publishing images for helm charts",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/configurable-http-proxy",
@@ -2333,7 +2621,8 @@
       "name": "configurable-http-proxy",
       "description": "node-http-proxy plus a REST API",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/design",
@@ -2341,7 +2630,8 @@
       "name": "design",
       "description": "A collection of design material for JupyterHub and related projects",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhub/docker-image-cleaner",
@@ -2349,7 +2639,8 @@
       "name": "docker-image-cleaner",
       "description": "Python script to cleanup unused docker images",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/dockerspawner",
@@ -2357,7 +2648,8 @@
       "name": "dockerspawner",
       "description": "Spawns JupyterHub single user servers in Docker containers ",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/escapism",
@@ -2365,7 +2657,8 @@
       "name": "escapism",
       "description": null,
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/firstuseauthenticator",
@@ -2373,7 +2666,8 @@
       "name": "firstuseauthenticator",
       "description": "JupyterHub Authenticator that lets users set passwords when they first log in",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/gh-scoped-creds",
@@ -2381,7 +2675,8 @@
       "name": "gh-scoped-creds",
       "description": "Provide fine-grained push access to GitHub from a JupyterHub",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/grafana-dashboards",
@@ -2389,7 +2684,8 @@
       "name": "grafana-dashboards",
       "description": "Grafana Dashboards useful for k8s + JupyterHub",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/helm-chart",
@@ -2397,7 +2693,8 @@
       "name": "helm-chart",
       "description": "A store of Helm chart tarballs for deploying JupyterHub and BinderHub on a Kubernetes cluster",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhub/jupyter-remote-desktop-proxy",
@@ -2405,7 +2702,8 @@
       "name": "jupyter-remote-desktop-proxy",
       "description": " Run a Linux Desktop on a JupyterHub ",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/jupyter-rsession-proxy",
@@ -2413,7 +2711,8 @@
       "name": "jupyter-rsession-proxy",
       "description": "Jupyter extensions for running an RStudio rsession proxy",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/jupyter-server-proxy",
@@ -2421,7 +2720,8 @@
       "name": "jupyter-server-proxy",
       "description": "Jupyter notebook server extension to proxy web services.",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/jupyterhub",
@@ -2429,7 +2729,8 @@
       "name": "jupyterhub",
       "description": "Multi-user server for Jupyter notebooks",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/jupyterhub-container-images",
@@ -2437,7 +2738,8 @@
       "name": "jupyterhub-container-images",
       "description": "Container images for JupyterHub",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/jupyterhub-deploy-docker",
@@ -2445,7 +2747,8 @@
       "name": "jupyterhub-deploy-docker",
       "description": "Reference deployment of JupyterHub with docker",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/jupyterhub-deploy-hpc",
@@ -2453,7 +2756,8 @@
       "name": "jupyterhub-deploy-hpc",
       "description": "Documented examples of Jupyterhub deployment in HPC settings",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhub/jupyterhub-deploy-teaching",
@@ -2461,7 +2765,8 @@
       "name": "jupyterhub-deploy-teaching",
       "description": "Reference deployment of JupyterHub and nbgrader on a single server",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhub/jupyterhub-idle-culler",
@@ -2469,7 +2774,8 @@
       "name": "jupyterhub-idle-culler",
       "description": "JupyterHub service to cull idle servers and users",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/jupyterhub-on-hadoop",
@@ -2477,7 +2783,8 @@
       "name": "jupyterhub-on-hadoop",
       "description": "Documentation and resources for deploying JupyterHub on Hadoop",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhub/jupyterhub-python-repo-template",
@@ -2485,7 +2792,8 @@
       "name": "jupyterhub-python-repo-template",
       "description": "A template for generating Python repositories in the `jupyterhub` organization",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "failure"
     },
     {
       "full_name": "jupyterhub/jupyterhub-sphinx-theme",
@@ -2493,7 +2801,8 @@
       "name": "jupyterhub-sphinx-theme",
       "description": "A lightweight wrapper theme for Sphinx based on the PyData Sphinx Theme",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhub/jupyterhub-the-hard-way",
@@ -2501,7 +2810,8 @@
       "name": "jupyterhub-the-hard-way",
       "description": "Understanding JupyterHub by deploying it step by step",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhub/jupyterhub.github.io",
@@ -2509,7 +2819,8 @@
       "name": "jupyterhub.github.io",
       "description": "A landing page and overview for the JupyterHub project and team",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhub/kerberosauthenticator",
@@ -2517,7 +2828,8 @@
       "name": "kerberosauthenticator",
       "description": "A JupyterHub authenticator using Kerberos",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/kubespawner",
@@ -2525,7 +2837,8 @@
       "name": "kubespawner",
       "description": "Kubernetes spawner for JupyterHub",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/ldapauthenticator",
@@ -2533,7 +2846,8 @@
       "name": "ldapauthenticator",
       "description": "LDAP Authenticator Plugin for Jupyter",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/ltiauthenticator",
@@ -2541,7 +2855,8 @@
       "name": "ltiauthenticator",
       "description": "A JupyterHub authenticator for LTI",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/mybinder-tools",
@@ -2549,7 +2864,8 @@
       "name": "mybinder-tools",
       "description": "Some tools for munging and utilizing kubectl",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhub/mybinder.org-deploy",
@@ -2557,7 +2873,8 @@
       "name": "mybinder.org-deploy",
       "description": "Deployment config files for mybinder.org",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/mybinder.org-user-guide",
@@ -2565,7 +2882,8 @@
       "name": "mybinder.org-user-guide",
       "description": "Turn a Git repo into a collection of interactive notebooks. This is Binder's user documentation repository.",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhub/nativeauthenticator",
@@ -2573,7 +2891,8 @@
       "name": "nativeauthenticator",
       "description": "JupyterHub-native User Authenticator",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/nbgitpuller",
@@ -2581,7 +2900,8 @@
       "name": "nbgitpuller",
       "description": "Jupyter server extension to sync a git repository one-way to a local path",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/nbgitpuller-downloader-dropbox",
@@ -2589,7 +2909,8 @@
       "name": "nbgitpuller-downloader-dropbox",
       "description": null,
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhub/nbgitpuller-downloader-generic-web",
@@ -2597,7 +2918,8 @@
       "name": "nbgitpuller-downloader-generic-web",
       "description": null,
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhub/nbgitpuller-downloader-googledrive",
@@ -2605,7 +2927,8 @@
       "name": "nbgitpuller-downloader-googledrive",
       "description": null,
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhub/nbgitpuller-downloader-plugins",
@@ -2613,7 +2936,8 @@
       "name": "nbgitpuller-downloader-plugins",
       "description": "jupyterhub/nbgitpuller allows for content provider plugins, this python package provides downloader plugins",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhub/oauthenticator",
@@ -2621,7 +2945,8 @@
       "name": "oauthenticator",
       "description": "OAuth + JupyterHub Authenticator = OAuthenticator",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/pamela",
@@ -2629,7 +2954,8 @@
       "name": "pamela",
       "description": "Python PAM interface",
       "is_fork": true,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhub/pebble-helm-chart",
@@ -2637,7 +2963,8 @@
       "name": "pebble-helm-chart",
       "description": "To deploy a server to replace Let's Encrypt in externally unreachable CI environment for testing purposes.",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/pytest-jupyterhub",
@@ -2645,7 +2972,8 @@
       "name": "pytest-jupyterhub",
       "description": "Reusable pytest plugin for testing JupyterHub's components",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "failure"
     },
     {
       "full_name": "jupyterhub/repo2docker",
@@ -2653,7 +2981,8 @@
       "name": "repo2docker",
       "description": "Turn repositories into Jupyter-enabled Docker images",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/repo2docker-action",
@@ -2661,7 +2990,8 @@
       "name": "repo2docker-action",
       "description": "A GitHub action to build data science environment images with repo2docker and push them to registries.",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhub/roadmap",
@@ -2669,7 +2999,8 @@
       "name": "roadmap",
       "description": "Repository to track JupyterHub roadmap initiatives",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhub/simpervisor",
@@ -2677,7 +3008,8 @@
       "name": "simpervisor",
       "description": "Simple Python3 Supervisor library",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/sudospawner",
@@ -2685,7 +3017,8 @@
       "name": "sudospawner",
       "description": "Spawn JupyterHub single-user servers with sudo",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/systemdspawner",
@@ -2693,7 +3026,8 @@
       "name": "systemdspawner",
       "description": "Spawn JupyterHub single-user notebook servers with systemd",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/team-compass",
@@ -2701,7 +3035,8 @@
       "name": "team-compass",
       "description": "A repository for team interaction, syncing, and handling meeting notes across the JupyterHub ecosystem.",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/the-littlest-jupyterhub",
@@ -2709,7 +3044,8 @@
       "name": "the-littlest-jupyterhub",
       "description": "Simple JupyterHub distribution for 1-100 users on a single server",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/tmpauthenticator",
@@ -2717,7 +3053,8 @@
       "name": "tmpauthenticator",
       "description": "JupyterHub authenticator that hands out temporary accounts for everyone.",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/traefik-proxy",
@@ -2725,7 +3062,8 @@
       "name": "traefik-proxy",
       "description": "JupyterHub proxy implementation with traefik",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/wrapspawner",
@@ -2733,7 +3071,8 @@
       "name": "wrapspawner",
       "description": "Mechanism for runtime configuration of spawners for JupyterHub",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": null
     },
     {
       "full_name": "jupyterhub/zero-to-jupyterhub-k8s",
@@ -2741,7 +3080,8 @@
       "name": "zero-to-jupyterhub-k8s",
       "description": "Helm Chart & Documentation for deploying JupyterHub on Kubernetes",
       "is_fork": false,
-      "owner": "JupyterHub and Binder"
+      "owner": "JupyterHub and Binder",
+      "ci": "failure"
     },
     {
       "full_name": "jupyterlab/.github",
@@ -2749,7 +3089,8 @@
       "name": ".github",
       "description": "Community health files for the @JupyterLab organization",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlab/assets",
@@ -2757,7 +3098,8 @@
       "name": "assets",
       "description": "Static assets for JupyterLab extensions",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlab/benchmarks",
@@ -2765,7 +3107,8 @@
       "name": "benchmarks",
       "description": "Benchmarking tools for JupyterLab",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlab/eslint-plugin",
@@ -2773,7 +3116,8 @@
       "name": "eslint-plugin",
       "description": "ESLint plugin for Jupyter core and extensions with early error catching and best practices enforcement",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "jupyterlab/extension-cookiecutter-js",
@@ -2781,7 +3125,8 @@
       "name": "extension-cookiecutter-js",
       "description": "A cookiecutter recipe for building JupyterLab extensions.",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlab/extension-cookiecutter-ts",
@@ -2789,7 +3134,8 @@
       "name": "extension-cookiecutter-ts",
       "description": "A cookiecutter recipe for JupyterLab extensions in Typescript",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlab/extension-examples",
@@ -2797,7 +3143,8 @@
       "name": "extension-examples",
       "description": "JupyterLab Extensions by Examples",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "jupyterlab/extension-template",
@@ -2805,7 +3152,8 @@
       "name": "extension-template",
       "description": "A `copier` template for JupyterLab extensions",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "jupyterlab/frontends-team-compass",
@@ -2813,7 +3161,8 @@
       "name": "frontends-team-compass",
       "description": "A repository for team interaction, syncing, and handling meeting notes across the JupyterLab ecosystem.",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlab/hatch-jupyter-builder",
@@ -2821,7 +3170,8 @@
       "name": "hatch-jupyter-builder",
       "description": "A hatch plugin to help build Jupyter packages",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "jupyterlab/hatch-nodejs-version",
@@ -2829,7 +3179,8 @@
       "name": "hatch-nodejs-version",
       "description": "Hatch plugin to read pyproject.toml metadata from package.json",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlab/jupyter-ai",
@@ -2837,7 +3188,8 @@
       "name": "jupyter-ai",
       "description": "An open source extension that connects AI agents to computational notebooks in JupyterLab.",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "jupyterlab/jupyter-ai-lite",
@@ -2845,7 +3197,8 @@
       "name": "jupyter-ai-lite",
       "description": "Browser-based AI code completions and chat for JupyterLab, Notebook 7 and JupyterLite ✨",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "jupyterlab/jupyter-builder",
@@ -2853,7 +3206,8 @@
       "name": "jupyter-builder",
       "description": "Build tools for JupyterLab (and remixes)",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "jupyterlab/jupyter-chat",
@@ -2861,7 +3215,8 @@
       "name": "jupyter-chat",
       "description": "An extension to add a chat panel to JupyterLab",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "jupyterlab/jupyter-collaboration",
@@ -2869,7 +3224,8 @@
       "name": "jupyter-collaboration",
       "description": "A Jupyter Server Extension Providing Support for Y Documents",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "failure"
     },
     {
       "full_name": "jupyterlab/jupyter-renderers",
@@ -2877,7 +3233,8 @@
       "name": "jupyter-renderers",
       "description": "Renderers and renderer extensions for JupyterLab",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlab/jupytercon-jupyterlab-training",
@@ -2885,7 +3242,8 @@
       "name": "jupytercon-jupyterlab-training",
       "description": "JupyterCon 2018 JupyterLab Training",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlab/jupytercon-jupyterlab-tutorial",
@@ -2893,7 +3251,8 @@
       "name": "jupytercon-jupyterlab-tutorial",
       "description": "JupyterCon 2018 JupyterLab tutorial ",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlab/jupyterlab",
@@ -2901,7 +3260,8 @@
       "name": "jupyterlab",
       "description": "JupyterLab computational environment.",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "jupyterlab/jupyterlab-commenting",
@@ -2909,7 +3269,8 @@
       "name": "jupyterlab-commenting",
       "description": "Commenting and annotation for JupyterLab",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlab/jupyterlab-demo",
@@ -2917,7 +3278,8 @@
       "name": "jupyterlab-demo",
       "description": "Demonstrations of JupyterLab",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlab/jupyterlab-desktop",
@@ -2925,7 +3287,8 @@
       "name": "jupyterlab-desktop",
       "description": "JupyterLab desktop application, based on Electron.",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "failure"
     },
     {
       "full_name": "jupyterlab/jupyterlab-git",
@@ -2933,7 +3296,8 @@
       "name": "jupyterlab-git",
       "description": "A Git extension for JupyterLab",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "jupyterlab/jupyterlab-github",
@@ -2941,7 +3305,8 @@
       "name": "jupyterlab-github",
       "description": "GitHub integration for JupyterLab",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlab/jupyterlab-hdf5",
@@ -2949,7 +3314,8 @@
       "name": "jupyterlab-hdf5",
       "description": "Open and explore HDF5 files in JupyterLab. Can handle very large (TB) sized files, and datasets of any dimensionality",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlab/jupyterlab-latex",
@@ -2957,7 +3323,8 @@
       "name": "jupyterlab-latex",
       "description": "JupyterLab extension for live editing of LaTeX documents",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlab/jupyterlab-probot",
@@ -2965,7 +3332,8 @@
       "name": "jupyterlab-probot",
       "description": "A probot for JupyterLab development",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlab/jupyterlab-translate",
@@ -2973,7 +3341,8 @@
       "name": "jupyterlab-translate",
       "description": "JupyterLab Language pack helper",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "jupyterlab/jupyterlab_apod",
@@ -2981,7 +3350,8 @@
       "name": "jupyterlab_apod",
       "description": "JupyterLab extension tutorial answer key. Please see the tutorial at https://jupyterlab.readthedocs.io/en/stable/extension/extension_tutorial.html",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlab/jupyterlab_pygments",
@@ -2989,7 +3359,8 @@
       "name": "jupyterlab_pygments",
       "description": "Pygments theme making use of JupyterLab CSS variables",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlab/jupyterlab_server",
@@ -2997,7 +3368,8 @@
       "name": "jupyterlab_server",
       "description": "A set of server components for JupyterLab and JupyterLab like applications",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "jupyterlab/language-pack-cookiecutter",
@@ -3005,7 +3377,8 @@
       "name": "language-pack-cookiecutter",
       "description": "Template for Jupyterlab Language packs",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlab/language-packs",
@@ -3013,7 +3386,8 @@
       "name": "language-packs",
       "description": "Language packs for JupyterLab ecosystem",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "jupyterlab/lumino",
@@ -3021,7 +3395,8 @@
       "name": "lumino",
       "description": "Lumino is a library for building interactive web applications ",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "jupyterlab/maintainer-tools",
@@ -3029,7 +3404,8 @@
       "name": "maintainer-tools",
       "description": "Workflows and Actions meant to be used by other repositories to make repo maintenance easier",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "jupyterlab/plugin-playground",
@@ -3037,7 +3413,8 @@
       "name": "plugin-playground",
       "description": "A dynamic extension loader for JupyterLab",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "jupyterlab/pull-requests",
@@ -3045,7 +3422,8 @@
       "name": "pull-requests",
       "description": "A JupyterLab extension for reviewing GitHub pull requests",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlab/pytest-check-links",
@@ -3053,7 +3431,8 @@
       "name": "pytest-check-links",
       "description": "pytest plugin that checks URLs",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "failure"
     },
     {
       "full_name": "jupyterlab/richoutput-js",
@@ -3061,7 +3440,8 @@
       "name": "richoutput-js",
       "description": "Experimental investigation into a rendermime for es6 modules rendering rich output",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlab/scipy2018-jupyterlab-tutorial",
@@ -3069,7 +3449,8 @@
       "name": "scipy2018-jupyterlab-tutorial",
       "description": "Tutorial material and instruction for scipy 2018 jupyterlab tutorial",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlab/scipy2019-jupyterlab-tutorial",
@@ -3077,7 +3458,8 @@
       "name": "scipy2019-jupyterlab-tutorial",
       "description": "Scipy 2019 JupyterLab tutorial",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlab/triage-automation",
@@ -3085,7 +3467,8 @@
       "name": "triage-automation",
       "description": null,
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlab/ui-profiler",
@@ -3093,7 +3476,8 @@
       "name": "ui-profiler",
       "description": "Extension for profiling performance of JupyterLab UI for JupyterLab core developers, extension developers, and advanced users.",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "jupyterlab/ux-research",
@@ -3101,7 +3485,8 @@
       "name": "ux-research",
       "description": null,
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlab/vscode-config-template",
@@ -3109,7 +3494,8 @@
       "name": "vscode-config-template",
       "description": "A copier template for creating the IDE config needed to debug the Python and Typescript code in any Jupyter project",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlite/.github",
@@ -3117,7 +3503,8 @@
       "name": ".github",
       "description": "Community health files for the @jupyterlite organization ",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlite/cockle",
@@ -3125,7 +3512,8 @@
       "name": "cockle",
       "description": "In-browser bash-like shell implemented in TypeScript.",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "jupyterlite/demo",
@@ -3133,7 +3521,8 @@
       "name": "demo",
       "description": "JupyterLite demo deployed to GitHub Pages 🚀",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "jupyterlite/echo-kernel",
@@ -3141,7 +3530,8 @@
       "name": "echo-kernel",
       "description": "An echo kernel for JupyterLite",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlite/javascript-kernel",
@@ -3149,7 +3539,8 @@
       "name": "javascript-kernel",
       "description": "A simple JavaScript kernel for JupyterLite, running in a Web Worker",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "jupyterlite/jupyterlab-webrtc-docprovider",
@@ -3157,7 +3548,8 @@
       "name": "jupyterlab-webrtc-docprovider",
       "description": "Document collaboration for JupyterLab and JupyterLite, powered by y-webrtc",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlite/jupyterlite",
@@ -3165,7 +3557,8 @@
       "name": "jupyterlite",
       "description": "Wasm powered Jupyter running in the browser 💡",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "pending"
     },
     {
       "full_name": "jupyterlite/jupyterlite-lsp",
@@ -3173,7 +3566,8 @@
       "name": "jupyterlite-lsp",
       "description": "A jupyter_lsp shim for JupyterLite",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlite/jupyterlite-sphinx",
@@ -3181,7 +3575,8 @@
       "name": "jupyterlite-sphinx",
       "description": "A Sphinx extension that integrates JupyterLite within your Sphinx documentation",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "jupyterlite/litegitpuller",
@@ -3189,7 +3584,8 @@
       "name": "litegitpuller",
       "description": "nbgitpuller in JupyterLite",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "failure"
     },
     {
       "full_name": "jupyterlite/p5-kernel",
@@ -3197,7 +3593,8 @@
       "name": "p5-kernel",
       "description": "A p5.js kernel running in the browser",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "jupyterlite/pyodide-kernel",
@@ -3205,7 +3602,8 @@
       "name": "pyodide-kernel",
       "description": "Python kernel for JupyterLite powered by Pyodide",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "jupyterlite/repo2jupyterlite",
@@ -3213,7 +3611,8 @@
       "name": "repo2jupyterlite",
       "description": "Build jupyterlite apps out of repositories",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlite/sphinx-demo",
@@ -3221,7 +3620,8 @@
       "name": "sphinx-demo",
       "description": "A Sphinx demo website using jupyterlite-sphinx deployed to GitHub Pages 🚀",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlite/terminal",
@@ -3229,7 +3629,8 @@
       "name": "terminal",
       "description": "A terminal for JupyterLite.",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "jupyterlite/wasm_lua",
@@ -3237,7 +3638,8 @@
       "name": "wasm_lua",
       "description": "Lua VM running in a WASM environment",
       "is_fork": true,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "jupyterlite/xeus",
@@ -3245,7 +3647,8 @@
       "name": "xeus",
       "description": "JupyterLite loader for Xeus kernels",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": "success"
     },
     {
       "full_name": "jupyterlite/xeus-lite-demo",
@@ -3253,7 +3656,8 @@
       "name": "xeus-lite-demo",
       "description": "JupyterLite template repository with xeus kernels and pre-installed packages",
       "is_fork": false,
-      "owner": "Jupyter Frontends"
+      "owner": "Jupyter Frontends",
+      "ci": null
     },
     {
       "full_name": "voila-dashboards/.github",
@@ -3261,7 +3665,8 @@
       "name": ".github",
       "description": "Community health files for the @voila-dashboards organization ",
       "is_fork": false,
-      "owner": "Voila"
+      "owner": "Voila",
+      "ci": null
     },
     {
       "full_name": "voila-dashboards/hotpot_km",
@@ -3269,7 +3674,8 @@
       "name": "hotpot_km",
       "description": "A library for a pooling hotloaded Jupyter kernels",
       "is_fork": false,
-      "owner": "Voila"
+      "owner": "Voila",
+      "ci": null
     },
     {
       "full_name": "voila-dashboards/tljh-voila-gallery",
@@ -3277,7 +3683,8 @@
       "name": "tljh-voila-gallery",
       "description": "Configuration for deploying the Voilà Gallery with The Littlest JupyterHub",
       "is_fork": false,
-      "owner": "Voila"
+      "owner": "Voila",
+      "ci": null
     },
     {
       "full_name": "voila-dashboards/voici",
@@ -3285,7 +3692,8 @@
       "name": "voici",
       "description": "Voici turns any Jupyter Notebook into a static web application",
       "is_fork": false,
-      "owner": "Voila"
+      "owner": "Voila",
+      "ci": null
     },
     {
       "full_name": "voila-dashboards/voici-demo",
@@ -3293,7 +3701,8 @@
       "name": "voici-demo",
       "description": "Voici deployment template ",
       "is_fork": false,
-      "owner": "Voila"
+      "owner": "Voila",
+      "ci": null
     },
     {
       "full_name": "voila-dashboards/voici-gallery",
@@ -3301,7 +3710,8 @@
       "name": "voici-gallery",
       "description": "A gallery of Voici examples",
       "is_fork": false,
-      "owner": "Voila"
+      "owner": "Voila",
+      "ci": null
     },
     {
       "full_name": "voila-dashboards/voila",
@@ -3309,7 +3719,8 @@
       "name": "voila",
       "description": "Voilà turns Jupyter notebooks into standalone web applications",
       "is_fork": false,
-      "owner": "Voila"
+      "owner": "Voila",
+      "ci": "failure"
     },
     {
       "full_name": "voila-dashboards/voila-dashboards.github.io",
@@ -3317,7 +3728,8 @@
       "name": "voila-dashboards.github.io",
       "description": "Organization and project management for Voilà",
       "is_fork": false,
-      "owner": "Voila"
+      "owner": "Voila",
+      "ci": null
     },
     {
       "full_name": "voila-dashboards/voila-debug",
@@ -3325,7 +3737,8 @@
       "name": "voila-debug",
       "description": "Voilà template to show debug information",
       "is_fork": false,
-      "owner": "Voila"
+      "owner": "Voila",
+      "ci": null
     },
     {
       "full_name": "voila-dashboards/voila-gridstack",
@@ -3333,7 +3746,8 @@
       "name": "voila-gridstack",
       "description": "Dashboard template for Voilà based on GridStackJS",
       "is_fork": false,
-      "owner": "Voila"
+      "owner": "Voila",
+      "ci": null
     },
     {
       "full_name": "voila-dashboards/voila-heroku",
@@ -3341,7 +3755,8 @@
       "name": "voila-heroku",
       "description": "Voilà application deployed on Heroku",
       "is_fork": false,
-      "owner": "Voila"
+      "owner": "Voila",
+      "ci": null
     },
     {
       "full_name": "voila-dashboards/voila-huggingface",
@@ -3349,7 +3764,8 @@
       "name": "voila-huggingface",
       "description": "Voila deployed on Hugging Face Spaces 🤗",
       "is_fork": false,
-      "owner": "Voila"
+      "owner": "Voila",
+      "ci": null
     },
     {
       "full_name": "voila-dashboards/voila-material",
@@ -3357,7 +3773,8 @@
       "name": "voila-material",
       "description": "Material design template for Voilà",
       "is_fork": false,
-      "owner": "Voila"
+      "owner": "Voila",
+      "ci": null
     },
     {
       "full_name": "voila-dashboards/voila-railway",
@@ -3365,7 +3782,8 @@
       "name": "voila-railway",
       "description": "Voila deployed on Railway",
       "is_fork": false,
-      "owner": "Voila"
+      "owner": "Voila",
+      "ci": null
     },
     {
       "full_name": "voila-dashboards/voila-template-cookiecutter",
@@ -3373,7 +3791,8 @@
       "name": "voila-template-cookiecutter",
       "description": "Cookiecutter for creating new Voilà templates",
       "is_fork": false,
-      "owner": "Voila"
+      "owner": "Voila",
+      "ci": null
     },
     {
       "full_name": "voila-dashboards/voila-topbar",
@@ -3381,7 +3800,8 @@
       "name": "voila-topbar",
       "description": "A Voila top bar extension.",
       "is_fork": false,
-      "owner": "Voila"
+      "owner": "Voila",
+      "ci": null
     },
     {
       "full_name": "voila-dashboards/voila-vuetify",
@@ -3389,7 +3809,8 @@
       "name": "voila-vuetify",
       "description": "Dashboard template for Voilà based on VuetifyJS",
       "is_fork": false,
-      "owner": "Voila"
+      "owner": "Voila",
+      "ci": null
     },
     {
       "full_name": "voila-gallery/cpp-xleaflet",
@@ -3397,7 +3818,8 @@
       "name": "cpp-xleaflet",
       "description": "Interactive C++ Jupyter dashboards with Voilà",
       "is_fork": false,
-      "owner": "Voila"
+      "owner": "Voila",
+      "ci": null
     },
     {
       "full_name": "voila-gallery/electricitymap_dashboard",
@@ -3405,7 +3827,8 @@
       "name": "electricitymap_dashboard",
       "description": null,
       "is_fork": false,
-      "owner": "Voila"
+      "owner": "Voila",
+      "ci": null
     },
     {
       "full_name": "voila-gallery/gaussian-density",
@@ -3413,7 +3836,8 @@
       "name": "gaussian-density",
       "description": "Using Voilà with bqplot to visualize the Gaussian density",
       "is_fork": false,
-      "owner": "Voila"
+      "owner": "Voila",
+      "ci": null
     },
     {
       "full_name": "voila-gallery/hello-world-example",
@@ -3421,7 +3845,8 @@
       "name": "hello-world-example",
       "description": "A Hello World template application to get started with Voilà",
       "is_fork": false,
-      "owner": "Voila"
+      "owner": "Voila",
+      "ci": null
     },
     {
       "full_name": "voila-gallery/ipympl",
@@ -3429,7 +3854,8 @@
       "name": "ipympl",
       "description": "Interactive matplotlib in a Voila dashboard",
       "is_fork": false,
-      "owner": "Voila"
+      "owner": "Voila",
+      "ci": null
     },
     {
       "full_name": "voila-gallery/render-stl",
@@ -3437,7 +3863,8 @@
       "name": "render-stl",
       "description": "Using Voilà with ipyvolume to render STL files",
       "is_fork": false,
-      "owner": "Voila"
+      "owner": "Voila",
+      "ci": null
     },
     {
       "full_name": "voila-gallery/voila-gallery.github.io",
@@ -3445,7 +3872,8 @@
       "name": "voila-gallery.github.io",
       "description": "Public facing deployment for voila-gallery.org",
       "is_fork": false,
-      "owner": "Voila"
+      "owner": "Voila",
+      "ci": null
     },
     {
       "full_name": "voila-gallery/voila-spotify",
@@ -3453,7 +3881,8 @@
       "name": "voila-spotify",
       "description": "Visualize your Spotify data in a Voila application",
       "is_fork": false,
-      "owner": "Voila"
+      "owner": "Voila",
+      "ci": null
     }
   ]
 }

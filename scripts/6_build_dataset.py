@@ -78,6 +78,7 @@ def main():
                 "top_package_dependents": (mine[0]["dependents"] or 0) if mine else 0,
                 "content": {
                     "commit": scan[name]["head"],
+                    "last_commit": scan[name]["last_commit"],
                     "n_files": scan[name]["n_files"],
                     "file_types": scan[name]["file_types"],
                     "prose_ratio": prose_ratio(scan[name]["file_types"]),

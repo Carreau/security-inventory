@@ -19,7 +19,7 @@ Eight scripts run in order (they depend on each other):
 
 | Step | What it does | Data from |
 |---|---|---|
-| 1. Inventory | Lists the public, non-archived repositories of each organization | GitHub |
+| 1. Inventory | Lists the public, non-archived repositories of each organization, with the CI status of their default branch | GitHub |
 | 2. Scan | Clones each repository and reads its workflows, actions, package manifests, chartpress files, pre-commit config, README and SECURITY.md | GitHub |
 | 3. Packages | Matches PyPI and npm packages to repositories, with downloads, dependents, the date of the last release, how the latest release was published and the Python versions it allows | PyPI, npm, pypistats.org, deps.dev |
 | 4. Images | Lists the images published on Docker Hub and Quay and matches them to repositories. Also writes `output/images.txt`, one image per line | Docker Hub, Quay |

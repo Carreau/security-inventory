@@ -721,6 +721,9 @@ def topic_json(data: Data, topic: dict) -> dict:
                 "done": answer["status"] == "done",
                 "partial": answer["status"] == "partial",
                 **{key: answer[key] for key in ["via", "reason", "evidence"]},
+                "tested_python": repo["content"]["workflows"].get("tested_python"),
+                "last_commit": repo["content"].get("last_commit"),
+                "ci": repo.get("ci"),
                 "packages": [
                     {
                         "name": p["name"],

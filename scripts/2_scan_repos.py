@@ -35,6 +35,10 @@ FILE_TYPES = {
 TYPE_OF = {extension: kind for kind, extensions in FILE_TYPES.items() for extension in extensions.split()}
 
 MANIFESTS = {"package.json", "pyproject.toml", "setup.py", "setup.cfg"}
+# The value of python-version, or of python in a matrix: on its line, in brackets or as a list below.
+PYTHON_VERSION = (
+    r"""^[ \t-]*["']?python(?:[-_]version)?["']?:[ \t]*(\[[^\]]*\]|[^\n#]*(?:\n[ \t]*-[ \t]*["']?3\.[^\n]*)*)"""
+)
 PRE_COMMIT_CONFIG = ".pre-commit-config.yaml"
 CHARTPRESS = {"chartpress.yaml", "chartpress.yml"}  # chartpress builds a Helm chart's container images
 # A manifest inside one of these folders is a test, an example or a vendored copy, not a published package.
@@ -258,6 +262,18 @@ def summarize_workflows(workflows: dict[str, str]) -> dict:
     }
 
 
+def newest_tested_python(workflows: list[str]) -> str | None:
+    """The newest Python set in a workflow that mentions tests: "3.14". It may not be the one that runs them."""
+    minors = [
+        int(minor)
+        for workflow in workflows
+        if re.search(r"(?<!la)test", workflow, re.I)  # not "ubuntu-latest"
+        for value in re.findall(PYTHON_VERSION, workflow, re.M | re.I)
+        for minor in re.findall(r"(?<![\w.-])3\.(\d+)", value)  # not "pypy-3.11"
+    ]
+    return f"3.{max(minors)}" if minors else None
+
+
 def disabled_workflows(full_name: str) -> list[str]:
     """The paths of the repo's disabled workflows. Only GitHub knows this: the files don't say."""
     query = '.workflows[] | select(.state | startswith("disabled")) | .path'
@@ -298,11 +314,13 @@ def scan(full_name: str, clone_dir: Path) -> dict:
     ci_text = "\n".join(ci_files.values())
     pre_commit = {path: read(path) for path in to_read if path == PRE_COMMIT_CONFIG}
     summary = summarize_workflows({path: read(path) for path in workflows})
+    summary["tested_python"] = newest_tested_python([read(path) for path in workflows])
     # Asked only where it matters, to spend one API call on a few dozen repos instead of all of them.
     if summary["pull_request_target"]:
         summary["disabled"] = [path for path in disabled_workflows(full_name) if path in summary["pull_request_target"]]
     return {
         "head": git(folder, "rev-parse", "HEAD").strip(),
+        "last_commit": git(folder, "log", "-1", "--format=%cs").strip(),
         "n_files": len(paths),
         "file_types": dict(Counter(file_type(path) for path in paths)),
         "packages": packages,
