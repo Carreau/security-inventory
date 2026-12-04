@@ -19,6 +19,7 @@ html_theme_options = {
 templates_path = ["_templates"]
 html_sidebars = {"**": ["site-nav"]}
 html_static_path = ["_static"]
+html_extra_path = ["_generated/extra"]  # topics/<topic>.json, next to the pages
 html_css_files = ["custom.css"]
 html_js_files = [("tables.js", {"priority": 800})]  # after DataTables, which is at 500
 exclude_patterns = ["_build", "_generated"]

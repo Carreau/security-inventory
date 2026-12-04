@@ -110,6 +110,8 @@ pixi run docs-watch      # serve the site at http://127.0.0.1:8000 and rebuild o
 
 Read the Docs builds the site the same way, with `.readthedocs.yaml`.
 
+The site also serves each topic's data as `topics/<topic>.json`, which <https://jupyter.org/security/status> reads.
+
 ## Daily updates
 
 A GitHub Actions workflow (`update.yml`) reruns the whole pipeline every morning, commits what changed in

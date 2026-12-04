@@ -5,6 +5,7 @@ conf.py calls build(), which:
 - writes the body of the home page (docs/_generated/home.md), which has the sections of an organization page,
 - writes a page per organization (docs/orgs/<org>.md) and per repository (docs/orgs/<org>/<repo>.md),
   a page per owner (docs/owners/<owner>.md) and a page per security topic (docs/topics/<topic>.md),
+- writes the data of each topic page as JSON, served as topics/<topic>.json, which jupyter.org reads,
 - returns the notes that the hand-written pages quote, as MyST substitutions: {{ downloads_note }}, ...
 
 Text that comes from the repositories themselves (descriptions, labels, workflow contents) goes through
@@ -698,11 +699,42 @@ def topic_page(data: Data, topic: dict) -> str:
     )
 
 
+def topic_json(data: Data, topic: dict) -> dict:
+    """The repos a topic applies to, for jupyter.org, which has its own wording for done, partial and neither.
+
+    Pages there depend on these names, so only add to them.
+    """
+    results = data.results[topic["id"]]
+    history = topic_history_table(data, topic)
+    repos = []
+    for name in data.by_reach(name for name, answer in results.items() if answer["status"] != NOT_APPLICABLE):
+        repo, answer = data.repos[name], results[name]
+        repos.append(
+            {
+                "repo": name,
+                "owner": repo["owner"],
+                "downloads": repo["max_downloads_last_month"] if repo["top_package"] else None,
+                "commit": repo["content"]["commit"],
+                "done": answer["status"] == "done",
+                "partial": answer["status"] == "partial",
+                **{key: answer[key] for key in ["via", "reason", "evidence"]},
+            }
+        )
+    return {
+        "updated": max(data.history),
+        "repos": repos,
+        "history": [dict(zip(history.header, row)) for row in history.rows],
+    }
+
+
 def topic_pages(data: Data):
     shutil.rmtree(DOCS / "topics", ignore_errors=True)
     (DOCS / "topics").mkdir()
+    (GENERATED / "extra" / "topics").mkdir(parents=True)
     for topic in data.topics:
         (DOCS / "topics" / f"{topic['id']}.md").write_text(topic_page(data, topic), encoding="utf-8")
+        text = json.dumps(topic_json(data, topic), ensure_ascii=False)
+        (GENERATED / "extra" / "topics" / f"{topic['id']}.json").write_text(text, encoding="utf-8")
     pages = "\n".join(f"topics/{topic['id']}" for topic in data.topics)
     (GENERATED / "topics-toctree.md").write_text(f"```{{toctree}}\n:hidden:\n\n{pages}\n```\n", encoding="utf-8")
 
