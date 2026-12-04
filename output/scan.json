@@ -6410,7 +6410,7 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-r": {
-    "head": "93161db36c3e1bcc607f6271fd83c75193dc5524",
+    "head": "b93e11664f3d228608054ec4508c7cacaf21ed9e",
     "n_files": 83,
     "file_types": {
       "docs": 11,
@@ -9013,7 +9013,7 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "0f68fa740b6fa03faae86a02738d0300971d55f5",
+    "head": "48e1e8dc38d869ef783b1028b12bfe70168ef71a",
     "n_files": 70,
     "file_types": {
       "config": 14,
@@ -10170,119 +10170,6 @@
     "build_requires": [],
     "mentions": {},
     "readme": "# JupyterCon 2020 Website\n\n## Build Setup\n\n``` bash\n# install dependencies\n$ npm install\n\n# serve with hot reload at localhost:3000\n$ npm run dev\n\n# build for production and launch server\n$ npm run build\n$ npm run start\n\n# generate static project\n$ npm run generate\n```\n\nFor detailed explanation on how things work, check out [Nuxt.js docs](https://nuxtjs.org).\n\n# Previews\n\n- https://jupytercon.com\n- https://jupytercon.github.io/jupytercon2020-website/\n",
-    "security_policy": null
-  },
-  "jupytercon/jupytercon2025-developingextensions": {
-    "head": "cd76a2db4952f5179b14096bff7366f067cdb3ab",
-    "n_files": 30,
-    "file_types": {
-      "other": 4,
-      "config": 7,
-      "docs": 13,
-      "media": 5,
-      "web": 1
-    },
-    "packages": [],
-    "workflows": {
-      "count": 2,
-      "triggers": [
-        "pull_request_target",
-        "push",
-        "workflow_dispatch"
-      ],
-      "secrets": [],
-      "publishes": [
-        "website"
-      ],
-      "pull_request_target": {
-        ".github/workflows/pr-rtd-link.yml": false
-      },
-      "disabled": []
-    },
-    "uses": [
-      "actions/checkout@v4",
-      "actions/deploy-pages@v4",
-      "actions/upload-pages-artifact@v3",
-      "prefix-dev/setup-pixi@v0.8.8",
-      "readthedocs/actions@v1"
-    ],
-    "images": [],
-    "build_requires": [],
-    "mentions": {
-      "pre-commit": [
-        ".pre-commit-config.yaml"
-      ]
-    },
-    "readme": "# JupyterCon 2025 Workshop: Extension Development for Everyone!\n\n\n## Contributing\n\nThis repository uses [`pixi`](https://pixi.sh) (at least for now) for managing\ndependencies and tasks.\nTo start up a website preview server, run `pixi run preview`.\n\n\n### Checks\n\nThis repository uses [`pre-commit`](https://pre-commit.com/) for quality checks.\nTo initialize `pre-commit` on this repo:\n\n```\npre-commit install\n```\n\nYou only need to do this once!\n\n\n### Writing: quality, voice, style, formatting, andragogy, ?\n\nReference [diataxis](https://diataxis.fr/) for quality guidance.\n\nUnderstand your audience. Which of the\n[four kinds of documentation](https://diataxis.fr/start-here/#the-four-kinds-of-documentation)\nare you writing?\n\n* [Learning-oriented tutorial](https://diataxis.fr/tutorials/)\n* [Understanding-oriented explanation](https://diataxis.fr/explanation/)\n",
-    "security_policy": null
-  },
-  "jupytercon/jupytercon2025-developingextensions-demo": {
-    "head": "6df5e9939ee090b3760e511a33371a26c66b721d",
-    "n_files": 53,
-    "file_types": {
-      "config": 19,
-      "other": 4,
-      "docs": 7,
-      "code": 17,
-      "media": 4,
-      "web": 2
-    },
-    "packages": [
-      {
-        "system": "NPM",
-        "name": "jupytercon2025-extension-workshop",
-        "path": "package.json",
-        "in_test_or_example_folder": false,
-        "requires_python": null
-      },
-      {
-        "system": "PYPI",
-        "name": "jupytercon2025_extension_workshop",
-        "path": "pyproject.toml",
-        "in_test_or_example_folder": false,
-        "requires_python": ">=3.9"
-      }
-    ],
-    "workflows": {
-      "count": 7,
-      "triggers": [
-        "issue_comment",
-        "pull_request",
-        "pull_request_target",
-        "push",
-        "workflow_dispatch"
-      ],
-      "secrets": [
-        "APP_PRIVATE_KEY",
-        "NPM_TOKEN"
-      ],
-      "publishes": [
-        "npm",
-        "jupyter_releaser"
-      ],
-      "pull_request_target": {
-        ".github/workflows/binder-on-pr.yml": false
-      },
-      "disabled": []
-    },
-    "uses": [
-      "actions/cache@v4",
-      "actions/checkout@v4",
-      "actions/create-github-app-token@v1",
-      "actions/download-artifact@v4",
-      "actions/setup-python@v5",
-      "actions/upload-artifact@v4",
-      "jupyter-server/jupyter_releaser@v2",
-      "jupyterlab/maintainer-tools@v1"
-    ],
-    "images": [],
-    "build_requires": [
-      "hatch-nodejs-version",
-      "hatchling",
-      "jupyterlab"
-    ],
-    "mentions": {},
-    "readme": "# jupytercon2025_extension_workshop\n\n[![Github Actions Status](https://github.com/jupytercon/jupytercon2025-developingextensions-demo/workflows/Build/badge.svg)](https://github.com/jupytercon/jupytercon2025-developingextensions-demo/actions/workflows/build.yml)\n[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/jupytercon/jupytercon2025-developingextensions-demo/main?urlpath=lab)\n\n\nA JupyterLab extension that displays a random image and caption.\n\nThis extension is composed of a Python package named `jupytercon2025_extension_workshop`\nfor the server extension and a NPM package named `jupytercon2025-extension-workshop`\nfor the frontend extension.\n\n## Requirements\n\n- JupyterLab >= 4.0.0\n\n## Install\n\nTo install the extension, execute:\n\n```bash\npip install jupytercon2025_extension_workshop\n```\n\n## Uninstall\n\nTo remove the extension, execute:\n\n```bash\npip uninstall jupytercon2025_extension_workshop\n```\n\n## Troubleshoot\n\nIf you are seeing the frontend extension, but it is not working, check\nthat the server extension is enabled:\n\n```bash\njupyter server extension list\n```\n\nIf the server extension is installed and enabled, but you are not seeing\nthe frontend extension, check the frontend extension is installed:\n\n```bash\njupyter labextension list\n```\n\n## Contributing\n\n### Development install\n\nNote: You will need NodeJS to build the extension package.\n\nThe `jlpm` command is JupyterLab's pinned version of\n[yarn](https://yarnpkg.com/) that is installed with JupyterLab. You may use\n`yarn` or `npm` in lieu of `jlpm` below.\n\n```bash\n# Clone the repo to your local environment\n# Change directory to the jupytercon2025_extension_workshop directory\n\n# Set up a virtual environment and install package in development mode\npython -m venv .venv\nsource .venv/bin/activate\npip install --editable \".[dev,test]\"\n\n# Link your development version of the extension with JupyterLab\njupyter labextension develop . --overwrite\n# Server extension must be manually installed in develop mode\njupyter server extension enable jupytercon2025_extension_workshop\n\n# Rebuild extension Typescript source after making changes\n# IMPORTANT: Unlike the steps above which are performed only once, do this step\n# every time you make a change.\njlpm build\n```\n\nYou can watch the source directory and run JupyterLab at the same time in different terminals to watch for changes in the extension's source and automatically rebuild the extension.\n\n```bash\n# Watch the source directory in one terminal, au",
     "security_policy": null
   },
   "jupytercon/tutorial2020": {
@@ -18974,14 +18861,14 @@
     "security_policy": null
   },
   "jupyterlite/jupyterlite": {
-    "head": "4cd9718bd5ca90f876e7b7d7458b4f96ec4689d7",
-    "n_files": 506,
+    "head": "8cd071f0762ed0638fc114b0fcd49fd4cd8df6bc",
+    "n_files": 511,
     "file_types": {
       "config": 94,
       "docs": 71,
       "other": 14,
       "code": 168,
-      "media": 77,
+      "media": 82,
       "notebook": 43,
       "web": 37,
       "data": 2

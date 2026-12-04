@@ -1,5 +1,5 @@
 {
-  "fetched_on": "2026-12-02",
+  "fetched_on": "2026-12-04",
   "orgs": [
     "binder-examples",
     "binderhub-ci-repos",
@@ -2020,22 +2020,6 @@
       "org": "jupytercon",
       "name": "jupytercon2020-website",
       "description": "JupyterCon Website",
-      "is_fork": false,
-      "owner": "Executive Council"
-    },
-    {
-      "full_name": "jupytercon/jupytercon2025-developingextensions",
-      "org": "jupytercon",
-      "name": "jupytercon2025-developingextensions",
-      "description": "JupyterCon 2025 Workshop: Extension Development for Everyone! Materials and website.",
-      "is_fork": false,
-      "owner": "Executive Council"
-    },
-    {
-      "full_name": "jupytercon/jupytercon2025-developingextensions-demo",
-      "org": "jupytercon",
-      "name": "jupytercon2025-developingextensions-demo",
-      "description": "A demo of a JupyterLab extension for JupyterCon 2025's \"Extension Development for Everyone!\" workshop",
       "is_fork": false,
       "owner": "Executive Council"
     },

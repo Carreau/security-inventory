@@ -1735,20 +1735,6 @@
     "security_boundary": null,
     "model": "deepseek-v4-pro"
   },
-  "jupytercon/jupytercon2025-developingextensions": {
-    "rationale": "The repository contains workshop materials, a website with .md files, and a CI workflow deploying to GitHub Pages, indicating its primary purpose is documentation/tutorial.",
-    "kind": "documentation",
-    "deploys_live_service": "JupyterCon 2025 workshop website",
-    "security_boundary": null,
-    "model": "deepseek-v4-pro"
-  },
-  "jupytercon/jupytercon2025-developingextensions-demo": {
-    "rationale": "The repository is a JupyterLab extension with installable Python and NPM packages named 'jupytercon2025_extension_workshop', as shown in README and setup files.",
-    "kind": "package",
-    "deploys_live_service": null,
-    "security_boundary": null,
-    "model": "deepseek-v4-pro"
-  },
   "jupytercon/tutorial2020": {
     "rationale": "Template repository for JupyterCon2020 tutorials with speaker guide and tutorial materials, no deployed service or security boundary.",
     "kind": "example",
