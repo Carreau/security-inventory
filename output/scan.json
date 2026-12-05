@@ -2796,10 +2796,10 @@
     "security_policy": null
   },
   "jupyter-book/myst-theme": {
-    "head": "4b0c7896992aba9d662a2b5564fe0767b9643e2a",
-    "n_files": 474,
+    "head": "1ed7a7d6d837d5bad5d84d158fb5fd803db9e6a2",
+    "n_files": 475,
     "file_types": {
-      "docs": 78,
+      "docs": 79,
       "config": 70,
       "code": 270,
       "other": 18,
@@ -3580,10 +3580,10 @@
     "security_policy": null
   },
   "jupyter-governance/funding-proposals": {
-    "head": "d04977e0721e5863d090501a88b56afad188dc56",
-    "n_files": 65,
+    "head": "715db3aa12593c85250c319c6eda791e0b3c2365",
+    "n_files": 68,
     "file_types": {
-      "docs": 41,
+      "docs": 44,
       "config": 19,
       "other": 1,
       "media": 3,
@@ -6103,15 +6103,16 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-python": {
-    "head": "40f92161aa1135d95ca54a0a58cdc20910b879b3",
-    "n_files": 101,
+    "head": "4e6428ad75d0ab16545de20f93f84c1e4843bc84",
+    "n_files": 103,
     "file_types": {
       "config": 14,
       "other": 2,
       "docs": 12,
       "media": 24,
-      "code": 46,
-      "notebook": 3
+      "code": 47,
+      "notebook": 3,
+      "web": 1
     },
     "packages": [],
     "workflows": {
@@ -6239,7 +6240,7 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-r": {
-    "head": "93161db36c3e1bcc607f6271fd83c75193dc5524",
+    "head": "b93e11664f3d228608054ec4508c7cacaf21ed9e",
     "n_files": 83,
     "file_types": {
       "docs": 11,
@@ -6727,7 +6728,7 @@
     "security_policy": null
   },
   "jupyter/community-committee": {
-    "head": "56359bc1f85abe597b17540eb8ffd9ced69af58f",
+    "head": "64ecf91595785c5a5b13fbbee27e02eb5773d46c",
     "n_files": 54,
     "file_types": {
       "other": 3,
@@ -7498,11 +7499,11 @@
     "security_policy": null
   },
   "jupyter/jupyter_core": {
-    "head": "21b34b5a662165a4ea3dd5f86bc6e06374393468",
-    "n_files": 63,
+    "head": "fb3b5c270e4d1d3c90d19ce7474d9a0410113a09",
+    "n_files": 65,
     "file_types": {
       "other": 8,
-      "config": 11,
+      "config": 13,
       "docs": 8,
       "code": 34,
       "web": 2
@@ -7516,7 +7517,7 @@
       }
     ],
     "workflows": {
-      "count": 7,
+      "count": 8,
       "triggers": [
         "pull_request",
         "push",
@@ -7533,19 +7534,26 @@
       "pull_request_target": {}
     },
     "uses": [
-      "actions/checkout@v5",
-      "actions/create-github-app-token@v2",
-      "actions/setup-python@v6",
-      "github/codeql-action@v4",
-      "jupyter-server/jupyter_releaser@v2",
-      "jupyterlab/maintainer-tools@v1",
-      "re-actors/alls-green@release/v1"
+      "actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+      "actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349",
+      "actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1",
+      "github/codeql-action@33d7b85da1a04171e211befe2c739303b9a4c066",
+      "jupyter-server/jupyter_releaser@5c607487b0b2e92907dc1a7eed0ac97aa0a9c482",
+      "jupyterlab/maintainer-tools@b9d5c28489f8b460cef48868f303b97c20f8fe1b",
+      "re-actors/alls-green@b5b5b37504aa4183270bd3d855c52a67f212be35",
+      "zizmorcore/zizmor-action@45d7276c9ca790aabd705e31ca99c6185c3e76dd"
     ],
     "images": [],
     "build_requires": [
       "hatchling"
     ],
     "mentions": {
+      "zizmor": [
+        ".github/workflows/zizmor.yml"
+      ],
+      "zizmor-action": [
+        ".github/workflows/zizmor.yml"
+      ],
       "pre-commit": [
         ".pre-commit-config.yaml"
       ]
@@ -8385,16 +8393,16 @@
     "security_policy": null
   },
   "jupyter/notebook": {
-    "head": "154edfe9f1fb6a9b71d4133962021778aacfc1a9",
-    "n_files": 383,
+    "head": "1fab26550e1cb59f30e16876c0dc9c3003af5eeb",
+    "n_files": 387,
     "file_types": {
-      "config": 87,
+      "config": 88,
       "other": 18,
       "docs": 32,
-      "code": 96,
+      "code": 98,
       "web": 34,
       "notebook": 16,
-      "media": 100
+      "media": 101
     },
     "packages": [
       {
@@ -8797,7 +8805,7 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "247be7abbfed129a621840e4811b4da460776e37",
+    "head": "48e1e8dc38d869ef783b1028b12bfe70168ef71a",
     "n_files": 70,
     "file_types": {
       "config": 14,
@@ -9113,7 +9121,7 @@
     "security_policy": null
   },
   "jupyter/try-jupyter": {
-    "head": "3261e5dad266cf6c579d53c18ac1743552944a3d",
+    "head": "b05fdd917fa988a7bb5e061f97eb99a9128fad2a",
     "n_files": 41,
     "file_types": {
       "other": 4,
@@ -11461,12 +11469,12 @@
     "security_policy": null
   },
   "jupyterhub/chartpress": {
-    "head": "f7d727abccb67bbb352f330d92c68e8b995c96cb",
-    "n_files": 56,
+    "head": "8a829ecff4679f0cd2127c3d37e104cbc787dbba",
+    "n_files": 55,
     "file_types": {
       "other": 8,
       "config": 25,
-      "docs": 14,
+      "docs": 13,
       "code": 9
     },
     "packages": [
@@ -11521,12 +11529,12 @@
     "security_policy": null
   },
   "jupyterhub/configurable-http-proxy": {
-    "head": "ef7b279fbc1e76f914db9710801e5c6ec05e442c",
-    "n_files": 42,
+    "head": "ca589a2a6516dbc10f20507a90f83516af99ec4e",
+    "n_files": 41,
     "file_types": {
       "other": 9,
       "config": 7,
-      "docs": 4,
+      "docs": 3,
       "media": 1,
       "code": 16,
       "web": 5
@@ -11668,12 +11676,12 @@
     "security_policy": null
   },
   "jupyterhub/dockerspawner": {
-    "head": "a73d0de667e43a6967d4c870c00d6b11c9a0dd17",
-    "n_files": 61,
+    "head": "0a9e48e494997b42d76f5725bf3141dbe54da8fa",
+    "n_files": 60,
     "file_types": {
       "other": 11,
       "config": 8,
-      "docs": 19,
+      "docs": 18,
       "code": 21,
       "media": 2
     },
@@ -12106,7 +12114,7 @@
     "security_policy": null
   },
   "jupyterhub/jupyterhub": {
-    "head": "bfc912d0f6a2fd2ce5615a8398a7d63bcdd2d0a6",
+    "head": "a8baf1bed11af907a4bcaef30b02988d1610a1d1",
     "n_files": 429,
     "file_types": {
       "other": 18,
@@ -12242,12 +12250,12 @@
     "security_policy": null
   },
   "jupyterhub/jupyterhub-deploy-docker": {
-    "head": "e2b79700d32662403ad951a13f19030864ad581a",
-    "n_files": 14,
+    "head": "bf57ce69e2eb05d4766cad2c7b77093885b019ba",
+    "n_files": 13,
     "file_types": {
       "other": 5,
       "config": 4,
-      "docs": 2,
+      "docs": 1,
       "code": 3
     },
     "packages": [],
@@ -12278,10 +12286,10 @@
     "security_policy": null
   },
   "jupyterhub/jupyterhub-deploy-hpc": {
-    "head": "fbffef1aacf15f656ca6a1b7b2b24906212263d7",
-    "n_files": 16,
+    "head": "e08e3c2e3ca8a9fd67da7dc792d6b07f5b2753b9",
+    "n_files": 15,
     "file_types": {
-      "docs": 4,
+      "docs": 3,
       "code": 9,
       "config": 1,
       "other": 2
@@ -12302,11 +12310,11 @@
     "security_policy": null
   },
   "jupyterhub/jupyterhub-deploy-teaching": {
-    "head": "609b0eb2e7f1a2c5d025a40e64ef281a304ae249",
-    "n_files": 69,
+    "head": "f879395820a336e793d186ab83a3766304b46e2f",
+    "n_files": 68,
     "file_types": {
       "other": 10,
-      "docs": 13,
+      "docs": 12,
       "config": 35,
       "code": 5,
       "web": 6
@@ -13546,12 +13554,12 @@
     "security_policy": null
   },
   "jupyterhub/sudospawner": {
-    "head": "304be890e24a0d64c394ea26690a82bedb367681",
-    "n_files": 24,
+    "head": "a27a067b76d56c610ce28327ef2b2c7fb13aac5b",
+    "n_files": 23,
     "file_types": {
       "other": 6,
       "config": 6,
-      "docs": 4,
+      "docs": 3,
       "code": 8
     },
     "packages": [
@@ -13645,7 +13653,7 @@
     "security_policy": null
   },
   "jupyterhub/team-compass": {
-    "head": "04ca6db9ff183050f4ecf8ff589f515181433f94",
+    "head": "1c21456b1809dd00c36d21f4449468ebe61303cd",
     "n_files": 154,
     "file_types": {
       "docs": 136,
@@ -13841,12 +13849,12 @@
     "security_policy": null
   },
   "jupyterhub/wrapspawner": {
-    "head": "cb74046aa0217cf48c76944fae2d8c0cbae2a701",
-    "n_files": 13,
+    "head": "0440021f041a56f72c0e1a10a8c2c67c2f301695",
+    "n_files": 12,
     "file_types": {
       "config": 2,
       "other": 2,
-      "docs": 4,
+      "docs": 3,
       "media": 1,
       "code": 4
     },
@@ -14884,7 +14892,7 @@
     "security_policy": null
   },
   "jupyterlab/jupyter-ai": {
-    "head": "63c2e541c87317720eaeb42cb94162bff8947074",
+    "head": "efd78adae1ef4f98cbd42255bbd7a274cd0bc4bb",
     "n_files": 207,
     "file_types": {
       "other": 21,
@@ -14933,15 +14941,15 @@
       "pull_request_target": {}
     },
     "uses": [
-      "actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830",
-      "actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
-      "actions/create-github-app-token@d72941d797fd3113feb6b93fd0dec494b13a2547",
-      "actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
-      "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
-      "astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
-      "jupyter-server/jupyter_releaser@fb873e098a95b1c510af2481e7cbeccb21d81d7c",
-      "jupyterlab/maintainer-tools@95d85449e4f3f352e261221f6529f8ed307f5728",
-      "zizmorcore/zizmor-action@5f14fd08f7cf1cb1609c1e344975f152c7ee938d"
+      "actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
+      "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+      "actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510",
+      "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+      "actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+      "astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2",
+      "jupyter-server/jupyter_releaser@22aa25e85d4813f996f30ba5ba8a9a82be495a94",
+      "jupyterlab/maintainer-tools@b9d5c28489f8b460cef48868f303b97c20f8fe1b",
+      "zizmorcore/zizmor-action@45d7276c9ca790aabd705e31ca99c6185c3e76dd"
     ],
     "images": [],
     "build_requires": [
@@ -16923,13 +16931,13 @@
     "security_policy": null
   },
   "jupyterlab/jupyterlab_server": {
-    "head": "9ba39a1835d424aa1f95b92e12131c96e4c3d591",
-    "n_files": 94,
+    "head": "b1254811eee508ef18e03568bf235e1887a68e3a",
+    "n_files": 96,
     "file_types": {
       "other": 12,
       "config": 26,
       "docs": 12,
-      "code": 41,
+      "code": 43,
       "web": 3
     },
     "packages": [
@@ -17953,15 +17961,15 @@
     }
   },
   "jupyterlite/cockle": {
-    "head": "1f8f71d03da8e8245e20bbc9b00da1e4c00eae28",
-    "n_files": 289,
+    "head": "86a3eaeb644192fdf75e13823d82865bb34f0b63",
+    "n_files": 292,
     "file_types": {
-      "config": 24,
+      "config": 27,
       "other": 7,
-      "docs": 7,
+      "docs": 8,
       "media": 3,
       "web": 4,
-      "code": 244
+      "code": 243
     },
     "packages": [
       {
@@ -18244,14 +18252,14 @@
     "security_policy": null
   },
   "jupyterlite/jupyterlite": {
-    "head": "9e837d343c4634f389486807a54fbbd6262277ba",
-    "n_files": 506,
+    "head": "1fdcd92dc33c88a65c5f35ceb7781920545f8717",
+    "n_files": 511,
     "file_types": {
       "config": 94,
       "docs": 71,
       "other": 14,
       "code": 168,
-      "media": 77,
+      "media": 82,
       "notebook": 43,
       "web": 37,
       "data": 2
