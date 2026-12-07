@@ -1965,7 +1965,7 @@
       "description": "Jupyter GitHub inventory tools for public security purposes",
       "is_fork": false,
       "owner": "Jupyter Security",
-      "ci": null
+      "ci": "success"
     },
     {
       "full_name": "jupyter/software-steering-council-team-compass",
@@ -3117,7 +3117,7 @@
       "description": "ESLint plugin for Jupyter core and extensions with early error catching and best practices enforcement",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "jupyterlab/extension-cookiecutter-js",
