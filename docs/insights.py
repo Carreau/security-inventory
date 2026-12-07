@@ -703,16 +703,17 @@ def topic_page(data: Data, topic: dict) -> str:
 
 
 def topic_json(data: Data, topic: dict) -> dict:
-    """The repos a topic applies to, for jupyter.org, which has its own wording for done, partial and neither.
+    """The repos a topic applies to, and apart from them those it doesn't, for jupyter.org, which has its own wording
+    for done, partial and neither.
 
     Pages there depend on these names, so only add to them.
     """
     results = data.results[topic["id"]]
     history = topic_history_table(data, topic)
-    repos = []
-    for name in data.by_reach(name for name, answer in results.items() if answer["status"] != NOT_APPLICABLE):
+    repos, not_applicable = [], []
+    for name in data.by_reach(results):
         repo, answer = data.repos[name], results[name]
-        repos.append(
+        (not_applicable if answer["status"] == NOT_APPLICABLE else repos).append(
             {
                 "repo": name,
                 "owner": repo["owner"],
@@ -740,6 +741,7 @@ def topic_json(data: Data, topic: dict) -> dict:
     return {
         "updated": max(data.history),
         "repos": repos,
+        "not_applicable": not_applicable,
         "history": [dict(zip(history.header, row)) for row in history.rows],
     }
 

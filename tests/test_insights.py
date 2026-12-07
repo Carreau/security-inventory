@@ -228,4 +228,5 @@ def test_the_json_of_a_topic_has_what_jupyter_org_reads():
         "downloads",
         "packages",
     }
-    assert topic["history"][0].keys() >= {"date", "in scope", "done", "partial", "missing"}
+    assert topic["history"][0].keys() >= {"date", "in scope", "done", "partial", "missing", "not applicable"}
+    assert "not_applicable" in topic
