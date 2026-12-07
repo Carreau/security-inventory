@@ -660,7 +660,7 @@
       "description": "A demonstration JS plugin for use with the MyST Document Engine",
       "is_fork": false,
       "owner": "Jupyter Book",
-      "ci": "success"
+      "ci": null
     },
     {
       "full_name": "jupyter-book/example-landing-pages",
@@ -930,7 +930,7 @@
       "description": "Funding proposals for the Jupyter Foundation",
       "is_fork": false,
       "owner": "Executive Council",
-      "ci": "failure"
+      "ci": "success"
     },
     {
       "full_name": "jupyter-governance/jupyter-foundation-governing-board",
@@ -1020,7 +1020,7 @@
       "description": "Run Jupyter notebooks as jobs",
       "is_fork": false,
       "owner": "Jupyter Server",
-      "ci": "failure"
+      "ci": "success"
     },
     {
       "full_name": "jupyter-server/jupyter_releaser",
@@ -1416,7 +1416,7 @@
       "description": "Jupyter kernel for the R programming language",
       "is_fork": false,
       "owner": "Jupyter Kernels",
-      "ci": "failure"
+      "ci": "success"
     },
     {
       "full_name": "jupyter-xeus/xeus-sql",
@@ -1722,7 +1722,7 @@
       "description": "Core Jupyter functionality",
       "is_fork": false,
       "owner": "Jupyter Foundations and Standards",
-      "ci": "pending"
+      "ci": "success"
     },
     {
       "full_name": "jupyter/jupyter_events",
@@ -1965,7 +1965,7 @@
       "description": "Jupyter GitHub inventory tools for public security purposes",
       "is_fork": false,
       "owner": "Jupyter Security",
-      "ci": "success"
+      "ci": null
     },
     {
       "full_name": "jupyter/software-steering-council-team-compass",
@@ -2037,7 +2037,7 @@
       "description": "A JupyterLite deployment to try JupyterLab, Jupyter Notebook and IPython in the browser",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "failure"
+      "ci": "success"
     },
     {
       "full_name": "jupyter/try.jupyter.org",
@@ -2874,7 +2874,7 @@
       "description": "Deployment config files for mybinder.org",
       "is_fork": false,
       "owner": "JupyterHub and Binder",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "jupyterhub/mybinder.org-user-guide",
@@ -3261,7 +3261,7 @@
       "description": "JupyterLab computational environment.",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "jupyterlab/jupyterlab-commenting",
@@ -3414,7 +3414,7 @@
       "description": "A dynamic extension loader for JupyterLab",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "jupyterlab/pull-requests",
@@ -3558,7 +3558,7 @@
       "description": "Wasm powered Jupyter running in the browser 💡",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "pending"
+      "ci": "success"
     },
     {
       "full_name": "jupyterlite/jupyterlite-lsp",
