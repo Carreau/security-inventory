@@ -6876,7 +6876,7 @@
     "security_policy": null
   },
   "jupyter/docker-stacks": {
-    "head": "e5bcd4a39625c189ede78ce82b6be1e6c7b96110",
+    "head": "8bf993244e0e1c72bd3394fffcd1bcf24d43f420",
     "n_files": 312,
     "file_types": {
       "other": 59,
@@ -6916,7 +6916,7 @@
       "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
       "actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
       "anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56",
-      "cargo-bins/cargo-binstall@4b6fa09d0d1ef9740a0c332e31b9ae336f97efa0",
+      "cargo-bins/cargo-binstall@4d49f1d1ac88532b821c23d8f99c7ead3753d536",
       "christian-korneck/update-container-description-action@d36005551adeaba9698d8d67a296bd16fa91f8e8",
       "github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934",
       "ossf/scorecard-action@23f22cd43608bae7a1f1fa2603d7314dee9538a5",
@@ -8596,14 +8596,14 @@
     "security_policy": null
   },
   "jupyter/papyri": {
-    "head": "3ef74d2eab807c7850f18cd22d3a04bc1467a423",
-    "n_files": 343,
+    "head": "11cfd1bab7de8f6c2d7f739e057096be76954028",
+    "n_files": 355,
     "file_types": {
       "other": 57,
       "config": 35,
       "docs": 29,
       "media": 19,
-      "code": 199,
+      "code": 211,
       "web": 4
     },
     "packages": [
@@ -8638,10 +8638,10 @@
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
-      "actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c",
-      "actions/setup-node@820762786026740c76f36085b0efc47a31fe5020",
+      "actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333",
+      "actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
       "actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97",
-      "actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a",
+      "actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
       "codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5",
       "docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc",
       "docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069",
@@ -8805,7 +8805,7 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "7011620ef35cbabfca37fb2e900a2ddd6d52acad",
+    "head": "41952673a8c37439a2a34b5948d861694aa6f53d",
     "n_files": 70,
     "file_types": {
       "config": 14,
@@ -17497,7 +17497,7 @@
     "security_policy": null
   },
   "jupyterlab/plugin-playground": {
-    "head": "82e66d5d4e66fa5249c02bacf695d16154770d91",
+    "head": "640d89e58d8fd0a663e386c70e4399ef10f8f1e4",
     "n_files": 112,
     "file_types": {
       "config": 24,
