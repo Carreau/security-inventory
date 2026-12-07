@@ -15,8 +15,12 @@ def test_public_repos_keeps_what_the_other_steps_need(monkeypatch):
     ]
     owners = '["jupyter/notebook","notebook-council"]\n["jupyter/new-idea",null]\n'
 
+    ci = '["jupyter/notebook","SUCCESS"]\n["jupyter/new-idea",null]\n'
+
     def run(command, **kwargs):
-        return SimpleNamespace(stdout=json.dumps(listing) if command[1] == "repo" else owners)
+        if command[1] == "repo":
+            return SimpleNamespace(stdout=json.dumps(listing))
+        return SimpleNamespace(stdout=ci if command[2] == "graphql" else owners, returncode=0)
 
     monkeypatch.setattr(inventory.subprocess, "run", run)
 
@@ -28,5 +32,6 @@ def test_public_repos_keeps_what_the_other_steps_need(monkeypatch):
             "description": None,
             "is_fork": False,
             "owner": "notebook-council",
+            "ci": "success",
         },
     ]

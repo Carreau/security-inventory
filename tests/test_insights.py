@@ -82,7 +82,7 @@ def test_published_lists_one_registry_most_downloaded_first():
 def test_package_table_has_the_values_and_the_links_of_a_package():
     data = make_data(make_repo("jupyterhub/jupyterhub", [("PYPI", "jupyterhub", 1234, 56)], "runs multi-user servers"))
     table = insights.package_table(data, "PYPI", ["jupyterhub/jupyterhub"])
-    assert table.rows == [["jupyterhub", "jupyterhub", "jupyterhub/jupyterhub", 1234, 56, "2026-10-20"]]
+    assert table.rows == [["jupyterhub", "jupyterhub", "jupyterhub/jupyterhub", 1234, 56, "2026-10-20", None, None]]
     assert table.cells == [
         [
             "[jupyterhub](https://pypi.org/project/jupyterhub/)",
@@ -91,6 +91,8 @@ def test_package_table_has_the_values_and_the_links_of_a_package():
             "[1,234](https://pypistats.org/packages/jupyterhub)",
             "56",
             "[2026-10-20]{.date}",
+            "",
+            "",
         ]
     ]
 
@@ -216,5 +218,14 @@ def test_the_json_of_a_topic_has_what_jupyter_org_reads():
     data = insights.Data()
     topic = insights.topic_json(data, data.topics[0])
     assert topic.keys() >= {"updated"}
-    assert topic["repos"][0].keys() >= {"repo", "owner", "done", "partial", "evidence", "commit", "downloads"}
+    assert topic["repos"][0].keys() >= {
+        "repo",
+        "owner",
+        "done",
+        "partial",
+        "evidence",
+        "commit",
+        "downloads",
+        "packages",
+    }
     assert topic["history"][0].keys() >= {"date", "in scope", "done", "partial", "missing"}

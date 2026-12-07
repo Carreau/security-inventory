@@ -11,6 +11,7 @@ Usage: python scripts/6_build_dataset.py    Output: output/jupyter_repos.json
 import re
 
 from common import OUTPUT, load_json, pep503, prose_ratio, save_json
+from topics.supported_python import oldest_python
 
 
 def find_users(repos: list[dict], scan: dict, packages: list[dict]) -> tuple[dict, dict]:
@@ -45,6 +46,19 @@ def main():
     labels = load_json(OUTPUT / "classification.json")
     ci_refs, build_users = find_users(inventory["repos"], scan, packages)
 
+    # The repo's own Requires-Python, which may be ahead of the latest release; the shallowest manifest wins.
+    in_repo = {}
+    for name, found in scan.items():
+        for p in sorted(found["packages"], key=lambda p: -len(p["path"].split("/"))):
+            if p["system"] == "PYPI" and not p["in_test_or_example_folder"]:
+                in_repo[(name, pep503(p["name"]))] = p.get("requires_python")
+    for p in packages:
+        if p["system"] == "PYPI":
+            p["repo_requires_python"] = in_repo.get((p["repo"], pep503(p["name"])))
+            # None: no Requires-Python, which installs on any Python (on PyPI) or isn't known (in the repo)
+            for key in ["requires_python", "repo_requires_python"]:
+                p[key.replace("requires", "oldest")] = oldest_python(p[key]) if p[key] else None
+
     records = []
     for repo in inventory["repos"]:
         name = repo["full_name"]
@@ -64,6 +78,7 @@ def main():
                 "top_package_dependents": (mine[0]["dependents"] or 0) if mine else 0,
                 "content": {
                     "commit": scan[name]["head"],
+                    "last_commit": scan[name]["last_commit"],
                     "n_files": scan[name]["n_files"],
                     "file_types": scan[name]["file_types"],
                     "prose_ratio": prose_ratio(scan[name]["file_types"]),

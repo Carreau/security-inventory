@@ -38,6 +38,31 @@ ORGS = [
 ]
 
 
+CI_STATUS = """query($org: String!, $endCursor: String) {
+  organization(login: $org) {
+    repositories(first: 50, after: $endCursor, privacy: PUBLIC, isArchived: false) {
+      pageInfo { hasNextPage endCursor }
+      nodes { nameWithOwner defaultBranchRef { target { ... on Commit { statusCheckRollup { state } } } } }
+    }
+  }
+}"""
+
+
+def ci_status(org: str) -> dict[str, str | None]:
+    """{repo: the CI status of the last commit on its default branch}: "success", "failure", "error", "pending",
+    "expected", or None without CI. Empty if GitHub refuses: not every token can read it, and it's only nice to have."""
+    query = (
+        ".data.organization.repositories.nodes[]"
+        " | [.nameWithOwner, .defaultBranchRef.target.statusCheckRollup.state] | @json"
+    )
+    command = ["gh", "api", "graphql", "--paginate", "-f", f"query={CI_STATUS}", "-f", f"org={org}", "--jq", query]
+    result = subprocess.run(command, capture_output=True, text=True)
+    if result.returncode:
+        print(f"no CI status for {org}: {result.stderr.strip()}")
+        return {}
+    return {name: state and state.lower() for name, state in map(json.loads, result.stdout.splitlines())}
+
+
 def owners(org: str) -> dict[str, str | None]:
     """{repo: its Owner custom property}. The REST listing of an org's repos carries each repo's custom properties,
     so a page of 100 repos costs one request instead of one per repo."""
@@ -62,7 +87,7 @@ def public_repos(org: str) -> list[dict]:
         "nameWithOwner,description,isFork,isEmpty",
     ]
     listing = json.loads(subprocess.run(command, capture_output=True, text=True, check=True).stdout)
-    owner = owners(org)
+    owner, ci = owners(org), ci_status(org)
     repos = []
     for item in listing:
         if item["isEmpty"]:
@@ -76,6 +101,7 @@ def public_repos(org: str) -> list[dict]:
                 "description": item["description"] or None,
                 "is_fork": item["isFork"],
                 "owner": owner.get(full_name),
+                "ci": ci.get(full_name),
             }
         )
     return repos
