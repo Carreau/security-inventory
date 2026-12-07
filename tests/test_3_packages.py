@@ -40,7 +40,10 @@ def test_a_pypi_release_is_attested_only_if_every_file_is(monkeypatch):
         "https://pypi.org/integrity/a/1.0/a.whl/provenance": {"attestation_bundles": []},
     }
     monkeypatch.setattr(packages, "fetch_json", lambda url, delay=0: answers.get(url))  # PyPI answers 404 otherwise
-    assert packages.publishing("PYPI", "a") == {"attested": False, "requires_python": None}
+    assert packages.publishing("PYPI", "a") == {"archived": False, "attested": False, "requires_python": None}
+    simple = "https://pypi.org/simple/a/?format=application/vnd.pypi.simple.v1+json"
+    answers[simple] = {"project-status": {"status": "archived"}}
+    assert packages.publishing("PYPI", "a")["archived"] is True
     answers["https://pypi.org/integrity/a/1.0/a.zip/provenance"] = {"attestation_bundles": []}
     assert packages.publishing("PYPI", "a")["attested"] is True
 

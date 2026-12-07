@@ -320,6 +320,7 @@ class Data:
     def __init__(self):
         dataset = load("jupyter_repos.json")
         self.repos = {repo["full_name"]: repo for repo in dataset["repos"]}
+        self.archived = dataset.get("archived_repos", [])
         self.scan = load("scan.json")
         self.images = load("images.json")["images"]
         self.orgs = load("repos.json")["orgs"]
@@ -702,6 +703,21 @@ def topic_page(data: Data, topic: dict) -> str:
     )
 
 
+def pypi_packages(repo: dict) -> list[dict]:
+    return [
+        {
+            "name": p["name"],
+            "published": p["latest_published"],
+            "downloads": p["downloads_last_month"],
+            "archived": p.get("archived", False),
+            "oldest_python": p.get("oldest_python"),
+            "repo_oldest_python": p.get("repo_oldest_python"),
+        }
+        for p in repo["packages"]
+        if p["system"] == "PYPI"
+    ]
+
+
 def topic_json(data: Data, topic: dict) -> dict:
     """The repos a topic applies to, and apart from them those it doesn't, for jupyter.org, which has its own wording
     for done, partial and neither.
@@ -725,23 +741,17 @@ def topic_json(data: Data, topic: dict) -> dict:
                 "tested_python": repo["content"]["workflows"].get("tested_python"),
                 "last_commit": repo["content"].get("last_commit"),
                 "ci": repo.get("ci"),
-                "packages": [
-                    {
-                        "name": p["name"],
-                        "published": p["latest_published"],
-                        "downloads": p["downloads_last_month"],
-                        "oldest_python": p.get("oldest_python"),
-                        "repo_oldest_python": p.get("repo_oldest_python"),
-                    }
-                    for p in repo["packages"]
-                    if p["system"] == "PYPI"
-                ],
+                "packages": pypi_packages(repo),
             }
         )
     return {
         "updated": max(data.history),
         "repos": repos,
         "not_applicable": not_applicable,
+        "archived_repos": [
+            {"repo": repo["full_name"], "owner": repo["owner"], "packages": pypi_packages(repo)}
+            for repo in data.archived
+        ],
         "history": [dict(zip(history.header, row)) for row in history.rows],
     }
 
