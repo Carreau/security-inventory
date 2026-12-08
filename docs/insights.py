@@ -320,6 +320,12 @@ class Data:
     def __init__(self):
         dataset = load("jupyter_repos.json")
         self.repos = {repo["full_name"]: repo for repo in dataset["repos"]}
+        self.archived = dataset.get("archived_repos", [])
+        # not before step 8 has written them
+        self.coverage, self.attestations = (
+            load(name) if (OUTPUT / name).exists() else {}
+            for name in ("security_policy_history.json", "attestations_history.json")
+        )
         self.scan = load("scan.json")
         self.images = load("images.json")["images"]
         self.orgs = load("repos.json")["orgs"]
@@ -702,17 +708,74 @@ def topic_page(data: Data, topic: dict) -> str:
     )
 
 
+def pypi_packages(repo: dict) -> list[dict]:
+    return [
+        {
+            "name": p["name"],
+            "published": p["latest_published"],
+            "downloads": p["downloads_last_month"],
+            "archived": p.get("archived", False),
+            "attested": p.get("attested"),
+            "oldest_python": p.get("oldest_python"),
+            "repo_oldest_python": p.get("repo_oldest_python"),
+        }
+        for p in repo["packages"]
+        if p["system"] == "PYPI"
+    ]
+
+
+def organizations(data: Data) -> list[dict]:
+    """Which orgs have a SECURITY.md in their .github repo, and which of their repos have one of their own."""
+
+    def policy(name):
+        return (data.scan.get(name, {}).get("security_policy") or {}).get("path")
+
+    found = []
+    for org in data.orgs:
+        names = [name for name, repo in data.repos.items() if repo["org"] == org]
+        if names:
+            github = f"{org}/.github"
+            own = [{"repo": name, "path": policy(name)} for name in names if name != github and policy(name)]
+            entry = {"name": org, "repos": len(names), "dot_github": github in names, "security_policy": policy(github)}
+            found.append(entry | {"own": own})
+    return found
+
+
+def pypi_publishing(workflows: dict) -> str | None:
+    """How a repo's workflows seem to publish to PyPI, which says what it takes to get attestations."""
+    if any("PYPI" in secret or "TWINE" in secret for secret in map(str.upper, workflows.get("secrets", []))):
+        return "token"
+    publishes = workflows.get("publishes", [])
+    return "workflow" if "pypi" in publishes else "releaser" if "jupyter_releaser" in publishes else None
+
+
+def npm_packages(repo: dict) -> list[dict]:
+    return [
+        {
+            "name": p["name"],
+            "published": p.get("latest_published"),
+            "downloads": p.get("downloads_last_month") or 0,
+            # data from before step 3 recorded it: trusted publishing from a public repo adds provenance
+            "attested": p.get("attested", p.get("trusted_publishing")),
+            "trusted_publishing": p.get("trusted_publishing"),
+        }
+        for p in repo["packages"]
+        if p["system"] == "NPM"
+    ]
+
+
 def topic_json(data: Data, topic: dict) -> dict:
-    """The repos a topic applies to, for jupyter.org, which has its own wording for done, partial and neither.
+    """The repos a topic applies to, and apart from them those it doesn't, for jupyter.org, which has its own wording
+    for done, partial and neither.
 
     Pages there depend on these names, so only add to them.
     """
     results = data.results[topic["id"]]
     history = topic_history_table(data, topic)
-    repos = []
-    for name in data.by_reach(name for name, answer in results.items() if answer["status"] != NOT_APPLICABLE):
+    repos, not_applicable = [], []
+    for name in data.by_reach(results):
         repo, answer = data.repos[name], results[name]
-        repos.append(
+        (not_applicable if answer["status"] == NOT_APPLICABLE else repos).append(
             {
                 "repo": name,
                 "owner": repo["owner"],
@@ -724,23 +787,23 @@ def topic_json(data: Data, topic: dict) -> dict:
                 "tested_python": repo["content"]["workflows"].get("tested_python"),
                 "last_commit": repo["content"].get("last_commit"),
                 "ci": repo.get("ci"),
-                "packages": [
-                    {
-                        "name": p["name"],
-                        "published": p["latest_published"],
-                        "downloads": p["downloads_last_month"],
-                        "oldest_python": p.get("oldest_python"),
-                        "repo_oldest_python": p.get("repo_oldest_python"),
-                    }
-                    for p in repo["packages"]
-                    if p["system"] == "PYPI"
-                ],
+                "pypi_publishing": pypi_publishing(repo["content"]["workflows"]),
+                "packages": pypi_packages(repo),
+                "npm_packages": npm_packages(repo),
             }
         )
     return {
         "updated": max(data.history),
         "repos": repos,
+        "not_applicable": not_applicable,
+        "archived_repos": [
+            {"repo": repo["full_name"], "owner": repo["owner"], "packages": pypi_packages(repo)}
+            for repo in data.archived
+        ],
         "history": [dict(zip(history.header, row)) for row in history.rows],
+        "organizations": organizations(data),
+        "coverage": [{"date": day, **counted} for day, counted in data.coverage.items()],
+        "attestations": [{"date": day, **counted} for day, counted in data.attestations.items()],
     }
 
 

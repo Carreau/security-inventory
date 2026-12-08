@@ -107,11 +107,23 @@ def public_repos(org: str) -> list[dict]:
     return repos
 
 
+def archived_repos(org: str) -> list[dict]:
+    """Listed apart: only their PyPI packages are of interest."""
+    command = ["gh", "repo", "list", org, "--visibility", "public", "--archived", "--source", "--limit", "1000"]
+    command += ["--json", "nameWithOwner"]
+    listing = json.loads(subprocess.run(command, capture_output=True, text=True, check=True).stdout)
+    owner = owners(org)
+    names = sorted(item["nameWithOwner"] for item in listing)
+    return [{"full_name": name, "owner": owner.get(name)} for name in names]
+
+
 def main():
     listed = Progress("orgs listed", len(ORGS)).wrap(public_repos)
     repos = [repo for org in ORGS for repo in listed(org)]
     repos.sort(key=lambda repo: repo["full_name"].lower())
-    save_json(OUTPUT / "repos.json", {"fetched_on": str(datetime.date.today()), "orgs": ORGS, "repos": repos})
+    archived = [repo for org in ORGS for repo in archived_repos(org)]
+    inventory = {"fetched_on": str(datetime.date.today()), "orgs": ORGS, "repos": repos, "archived_repos": archived}
+    save_json(OUTPUT / "repos.json", inventory)
     print(f"{len(repos)} public, non-archived repos in {len(ORGS)} orgs")
 
 

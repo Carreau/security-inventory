@@ -131,18 +131,26 @@ def deps_dev(system: str, name: str) -> dict:
 
 
 def publishing(system: str, name: str) -> dict:
-    """Whether the latest release has an attestation on every file (PyPI) or used trusted publishing (npm), and for
-    PyPI its Requires-Python."""
+    """Whether the latest release has attestations (on PyPI on every file, on npm as provenance), for npm whether it
+    used trusted publishing, and for PyPI its Requires-Python and whether the project is archived."""
     if system == "PYPI":
         body = fetch_json(f"https://pypi.org/pypi/{quote(name)}/json")
         version, files = body["info"]["version"], [file["filename"] for file in body["urls"]]
         base = f"https://pypi.org/integrity/{quote(name)}/{quote(version)}"
+        # Only the simple API says a project is archived.
+        simple = fetch_json(
+            f"https://pypi.org/simple/{quote(pep503(name))}/?format=application/vnd.pypi.simple.v1+json"
+        )
         return {
+            "archived": ((simple or {}).get("project-status") or {}).get("status") == "archived",
             "attested": bool(files) and all(fetch_json(f"{base}/{quote(file)}/provenance") for file in files),
             "requires_python": body["info"].get("requires_python") or None,
         }
     body = fetch_json(f"https://registry.npmjs.org/{quote(name)}/latest", delay=0.1)
-    return {"trusted_publishing": bool((body.get("_npmUser") or {}).get("trustedPublisher"))}
+    return {
+        "attested": bool((body.get("dist") or {}).get("attestations")),
+        "trusted_publishing": bool((body.get("_npmUser") or {}).get("trustedPublisher")),
+    }
 
 
 def find_candidates(repos: dict, scan: dict) -> dict:
@@ -185,6 +193,24 @@ def pick_publishers(candidates: dict, entries: dict, repos: dict, jupyter_orgs: 
             best[key] = (rank, {"system": system, "name": entry["name"], "repo": full_name, "reason": why})
     accepted = sorted((package for _, package in best.values()), key=lambda p: (p["repo"], p["system"], p["name"]))
     return accepted, rejected
+
+
+def archived_repo_packages(full_names: list[str]) -> list[dict]:
+    """The PyPI packages of archived repos. Those aren't cloned, so a package is found only if it has the repo's name
+    and links back to it."""
+    found = []
+    for full_name in full_names:
+        entry = registry_entry("PYPI", full_name.split("/")[1].lower())
+        if entry and full_name.lower() in entry["links"]:
+            name = entry["name"]
+            package = {
+                "system": "PYPI",
+                "name": name,
+                "repo": full_name,
+                "downloads_last_month": downloads("PYPI", name),
+            }
+            found.append(package | deps_dev("PYPI", name) | publishing("PYPI", name))
+    return found
 
 
 def took(what: str, since: float) -> float:
@@ -235,7 +261,8 @@ def main():
     for package, deps in zip(packages, known):
         package.update(deps)
 
-    save_json(OUTPUT / "packages.json", {"accepted": packages, "rejected": rejected})
+    archived = archived_repo_packages([repo["full_name"] for repo in inventory["archived_repos"]])
+    save_json(OUTPUT / "packages.json", {"accepted": packages, "rejected": rejected, "archived_repos": archived})
     n_repos = len({p["repo"] for p in packages})
     print(f"{len(packages)} packages from {n_repos} repos; {len(rejected)} candidates rejected")
 

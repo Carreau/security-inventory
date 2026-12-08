@@ -41,18 +41,20 @@ def find_users(repos: list[dict], scan: dict, packages: list[dict]) -> tuple[dic
 def main():
     inventory = load_json(OUTPUT / "repos.json")
     scan = load_json(OUTPUT / "scan.json")
-    packages = load_json(OUTPUT / "packages.json")["accepted"]
+    found = load_json(OUTPUT / "packages.json")
+    packages = found["accepted"]
     images = load_json(OUTPUT / "images.json")["images"]
     labels = load_json(OUTPUT / "classification.json")
     ci_refs, build_users = find_users(inventory["repos"], scan, packages)
 
     # The repo's own Requires-Python, which may be ahead of the latest release; the shallowest manifest wins.
     in_repo = {}
-    for name, found in scan.items():
-        for p in sorted(found["packages"], key=lambda p: -len(p["path"].split("/"))):
+    for name, facts in scan.items():
+        for p in sorted(facts["packages"], key=lambda p: -len(p["path"].split("/"))):
             if p["system"] == "PYPI" and not p["in_test_or_example_folder"]:
                 in_repo[(name, pep503(p["name"]))] = p.get("requires_python")
-    for p in packages:
+    archived_packages = found.get("archived_repos", [])  # missing until steps 1 and 3 run again
+    for p in packages + archived_packages:
         if p["system"] == "PYPI":
             p["repo_requires_python"] = in_repo.get((p["repo"], pep503(p["name"])))
             # None: no Requires-Python, which installs on any Python (on PyPI) or isn't known (in the repo)
@@ -92,7 +94,17 @@ def main():
                 "classification": labels[name],
             }
         )
-    save_json(OUTPUT / "jupyter_repos.json", {"fetched_on": inventory["fetched_on"], "repos": records})
+    archived = []
+    for repo in inventory.get("archived_repos", []):
+        mine = [p for p in archived_packages if p["repo"] == repo["full_name"]]
+        if mine:
+            archived.append(
+                {**repo, "packages": [{key: value for key, value in p.items() if key != "repo"} for p in mine]}
+            )
+    dataset = {"fetched_on": inventory["fetched_on"], "repos": records}
+    if archived:
+        dataset["archived_repos"] = archived
+    save_json(OUTPUT / "jupyter_repos.json", dataset)
     print(f"wrote {len(records)} repos")
 
 
