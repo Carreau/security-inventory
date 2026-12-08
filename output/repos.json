@@ -1,5 +1,5 @@
 {
-  "fetched_on": "2026-12-07",
+  "fetched_on": "2026-12-08",
   "orgs": [
     "binder-examples",
     "binderhub-ci-repos",
@@ -543,7 +543,7 @@
       "description": "Pygments lexers for syntax-highlighting IPython code & sessions",
       "is_fork": false,
       "owner": "Jupyter Kernels",
-      "ci": null
+      "ci": "success"
     },
     {
       "full_name": "ipython/ipython-website",
@@ -1416,7 +1416,7 @@
       "description": "Jupyter kernel for the R programming language",
       "is_fork": false,
       "owner": "Jupyter Kernels",
-      "ci": "success"
+      "ci": "pending"
     },
     {
       "full_name": "jupyter-xeus/xeus-sql",
@@ -1857,7 +1857,7 @@
       "description": "A system for assigning and grading notebooks",
       "is_fork": false,
       "owner": "Software Steering Council",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "jupyter/nbmanager",
@@ -1965,7 +1965,7 @@
       "description": "Jupyter GitHub inventory tools for public security purposes",
       "is_fork": false,
       "owner": "Jupyter Security",
-      "ci": "success"
+      "ci": null
     },
     {
       "full_name": "jupyter/software-steering-council-team-compass",
@@ -2298,7 +2298,7 @@
       "description": "demo notebooks to be run on the JupyterHealth deployment",
       "is_fork": false,
       "owner": "JupyterHub and Binder",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "jupyterhealth/edgemed-demo-app",
@@ -2397,7 +2397,7 @@
       "description": "Collect and Share Health Data over FHIR",
       "is_fork": false,
       "owner": "JupyterHub and Binder",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "jupyterhealth/jupyterhealth-sof-provider-template",
@@ -2577,7 +2577,7 @@
       "description": "Custom Spawner for Jupyterhub to start servers in batch scheduled systems",
       "is_fork": false,
       "owner": "JupyterHub and Binder",
-      "ci": null
+      "ci": "failure"
     },
     {
       "full_name": "jupyterhub/binder-billing",
@@ -2712,7 +2712,7 @@
       "description": "Jupyter extensions for running an RStudio rsession proxy",
       "is_fork": false,
       "owner": "JupyterHub and Binder",
-      "ci": "success"
+      "ci": null
     },
     {
       "full_name": "jupyterhub/jupyter-server-proxy",
@@ -2874,7 +2874,7 @@
       "description": "Deployment config files for mybinder.org",
       "is_fork": false,
       "owner": "JupyterHub and Binder",
-      "ci": "failure"
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/mybinder.org-user-guide",
@@ -3216,7 +3216,7 @@
       "description": "An extension to add a chat panel to JupyterLab",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "jupyterlab/jupyter-collaboration",
@@ -3261,7 +3261,7 @@
       "description": "JupyterLab computational environment.",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "failure"
+      "ci": "success"
     },
     {
       "full_name": "jupyterlab/jupyterlab-commenting",

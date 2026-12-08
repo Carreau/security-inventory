@@ -1706,8 +1706,8 @@
     "security_policy": null
   },
   "ipython/ipython-pygments-lexers": {
-    "head": "80e13a5ff8397da8beb3f74a4cf78611b9c6f664",
-    "last_commit": "2026-12-03",
+    "head": "037bb944847482b63dfa0414313ca86d7326dd76",
+    "last_commit": "2026-12-07",
     "n_files": 12,
     "file_types": {
       "config": 6,
@@ -1745,7 +1745,7 @@
       "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
       "actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
       "pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086",
-      "zizmorcore/zizmor-action@85b2b9fb8e3325e7a23d7d0a9d7ba5ae0f999e3e"
+      "zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1"
     ],
     "images": [],
     "build_requires": [
@@ -2990,13 +2990,13 @@
     "security_policy": null
   },
   "jupyter-book/myst-theme": {
-    "head": "1ed7a7d6d837d5bad5d84d158fb5fd803db9e6a2",
-    "last_commit": "2026-12-04",
-    "n_files": 475,
+    "head": "9837e5a84fe884094e0c298ac24f421808f08037",
+    "last_commit": "2026-12-07",
+    "n_files": 480,
     "file_types": {
-      "docs": 79,
+      "docs": 80,
       "config": 70,
-      "code": 270,
+      "code": 274,
       "other": 18,
       "media": 4,
       "data": 2,
@@ -4407,8 +4407,8 @@
     "security_policy": null
   },
   "jupyter-server/jupyter_releaser": {
-    "head": "a4bf7f37616a78f38a84a7db62d2af7e6a27ce67",
-    "last_commit": "2026-12-03",
+    "head": "97b5f53a6bd75473c259d53116b0fb975b611ad7",
+    "last_commit": "2026-12-07",
     "n_files": 88,
     "file_types": {
       "config": 24,
@@ -4424,7 +4424,7 @@
         "name": "jupyter_releaser",
         "path": "pyproject.toml",
         "in_test_or_example_folder": false,
-        "requires_python": ">=3.10"
+        "requires_python": ">=3.11"
       }
     ],
     "workflows": {
@@ -4448,14 +4448,14 @@
         "jupyter_releaser"
       ],
       "pull_request_target": {},
-      "tested_python": "3.13"
+      "tested_python": "3.15"
     },
     "uses": [
       "actions/checkout@v4",
       "actions/create-github-app-token@v3",
       "actions/upload-artifact@v4",
       "jupyter-server/jupyter_releaser@v2",
-      "jupyterlab/maintainer-tools@v1",
+      "jupyterlab/maintainer-tools@e0531d17898ade9ef2ccaa4e3110695cf84ba2ac",
       "re-actors/alls-green@release/v1"
     ],
     "images": [],
@@ -6719,8 +6719,8 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-r": {
-    "head": "d5bd0b6ad1af95fce9e36357007aeb32c6b46c26",
-    "last_commit": "2026-12-05",
+    "head": "34dbe84a62359f63e79953e2f9e5d12ed44fec72",
+    "last_commit": "2026-12-08",
     "n_files": 92,
     "file_types": {
       "docs": 12,
@@ -8772,8 +8772,8 @@
     "security_policy": null
   },
   "jupyter/nbgrader": {
-    "head": "0695a7585b9286df2a75a6836d3d00fef4c34b73",
-    "last_commit": "2026-11-30",
+    "head": "3f1f50ff22a525d4b072626f01fb7c2e22795bd3",
+    "last_commit": "2026-12-07",
     "n_files": 609,
     "file_types": {
       "other": 38,
@@ -9451,7 +9451,7 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "4988070b4569ed0ba14f4fd2ceb45dfacfa05e37",
+    "head": "1f2145b3c18a70d1d403b4725d94e464acdc4b58",
     "last_commit": "2026-12-07",
     "n_files": 70,
     "file_types": {
@@ -10737,8 +10737,8 @@
     "security_policy": null
   },
   "jupyterhealth/demos": {
-    "head": "2238d949729466053d100298041173268b9985fd",
-    "last_commit": "2026-10-26",
+    "head": "34d4301c489b6423b83bd36fe13cab725b81d477",
+    "last_commit": "2026-12-07",
     "n_files": 63,
     "file_types": {
       "config": 4,
@@ -11217,14 +11217,14 @@
     "security_policy": null
   },
   "jupyterhealth/jupyterhealth-exchange": {
-    "head": "f31d3655f9a604a3d3a93e2f3a7090a2ef8ac784",
-    "last_commit": "2026-11-20",
-    "n_files": 948,
+    "head": "58f5012749339150114a3fb386e41dc1f27823de",
+    "last_commit": "2026-12-07",
+    "n_files": 958,
     "file_types": {
-      "other": 10,
-      "config": 539,
-      "docs": 12,
-      "code": 311,
+      "other": 13,
+      "config": 540,
+      "docs": 13,
+      "code": 316,
       "web": 62,
       "media": 14
     },
@@ -11294,7 +11294,7 @@
         ".pre-commit-config.yaml"
       ]
     },
-    "readme": "# JupyterHealth Exchange\nJupyterHealth Exchange is a Django web application that facilitates sharing patient-consented health data with authorized users via a Web UI and REST, MCP, and FHIR APIs.\n\n<p align=\"center\">\n\t<img src=\"docs/jupyterhealth-exchange.png\" width=\"400\">\n</p>\nFeatures include:\n\n- OAuth 2.0, OIDC using [django-oauth-toolkit](https://github.com/jazzband/django-oauth-toolkit) and [django-allauth](https://github.com/pennersr/django-allauth) for account login and SAML/SSO\n- Simple Role Based Access Control\n- FHIR R5 validation using [fhir.resources](https://github.com/glichtner/fhir.resources)\n- [Open mHealth](https://www.openmhealth.org/) validation using JSON schemas\n- REST APIs using [Django Rest Framework](https://github.com/encode/django-rest-framework)\n- Built-in, light-weight Vanilla JS SPA UI (npm not required) using [oidc-clinet-ts](https://github.com/authts/oidc-client-ts), [handlebars](https://github.com/handlebars-lang/handlebars.js) and [bootstrap](https://github.com/twbs/bootstrap)\n\n---\n\n\n## Documentation\n\n- https://jupyterhealth.github.io/software-documentation/\n\n\n## What It Does\n\n##### Typical User Flow\n\nResearchers create studies and recruit patients, who consent and submit observations via client apps, and the data is then stored in JupyterHealth Exchange and queried by researchers using Jupyter Notebooks or other systems.\n\n<p align=\"center\">\n\t<img src=\"docs/jupyterhealth-exchange-user_flow.jpg\" height=\"400\">\n</p>\n\n**Typical Data Flow**\n\nUsers manage the system via the Web UI, and data producers receive invitation credentials by email, manage consents through the Admin API, and upload data to JupyterHealth Exchange using the FHIR API. Data consumers such as Jupyter Notebooks or other systems then query and read the data through REST and MCP APIs.\n\n<p align=\"center\">\n\t<img src=\"docs/jupyterhealth-exchange-data_flow.jpg\" height=\"400\">\n</p>\n\n\n## Getting Started\n\n> [!NOTE]\n> Getting started with Docker is in the works!\n\n1. Set up your Python environment and install dependencies with [uv](https://docs.astral.sh/uv/): `uv sync` - this project uses Django **version 5.2**\n    - `uv sync` installs the exact versions from `uv.lock` into `.venv` (dev dependencies included by default; use `uv sync --no-dev` for a production-only install)\n\n1. Create a new Postgres DB (currently only Postgres is supported)\n\n1. Copy `.env.example` to `.env` and update the `DB_*` parameters to match (2) above.\n\n   -  Optionally you can add a Django `SECRET_K",
+    "readme": "# JupyterHealth Exchange\nJupyterHealth Exchange is a Django web application that facilitates sharing patient-consented health data with authorized users via a Web UI and REST, MCP, and FHIR APIs.\n\n<p align=\"center\">\n\t<img src=\"docs/jupyterhealth-exchange.png\" width=\"400\">\n</p>\nFeatures include:\n\n- OAuth 2.0, OIDC using [django-oauth-toolkit](https://github.com/jazzband/django-oauth-toolkit) and [django-allauth](https://github.com/pennersr/django-allauth) for account login and SAML/SSO\n- Simple Role Based Access Control\n- FHIR R5 validation using [fhir.resources](https://github.com/glichtner/fhir.resources)\n- [Open mHealth](https://www.openmhealth.org/) validation using JSON schemas\n- REST APIs using [Django Rest Framework](https://github.com/encode/django-rest-framework)\n- Built-in, light-weight Vanilla JS SPA UI (npm not required) using [oidc-clinet-ts](https://github.com/authts/oidc-client-ts), [handlebars](https://github.com/handlebars-lang/handlebars.js) and [bootstrap](https://github.com/twbs/bootstrap)\n\n---\n\n\n## Documentation\n\n- https://jupyterhealth.github.io/software-documentation/\n\n\n## What It Does\n\n##### Typical User Flow\n\nResearchers create studies and recruit patients, who consent and submit observations via client apps, and the data is then stored in JupyterHealth Exchange and queried by researchers using Jupyter Notebooks or other systems.\n\n<p align=\"center\">\n\t<img src=\"docs/jupyterhealth-exchange-user_flow.jpg\" height=\"400\">\n</p>\n\n**Typical Data Flow**\n\nUsers manage the system via the Web UI, and data producers receive invitation credentials by email, manage consents through the Admin API, and upload data to JupyterHealth Exchange using the FHIR API. Data consumers such as Jupyter Notebooks or other systems then query and read the data through REST and MCP APIs.\n\n<p align=\"center\">\n\t<img src=\"docs/jupyterhealth-exchange-data_flow.jpg\" height=\"400\">\n</p>\n\n\n## Quick Start with Docker (local development)\n\nRequires Docker with Compose v2.\n\n```\ndocker compose build\ndocker compose up\n```\n\nThe first start migrates and seeds the database. Then browse to http://localhost:8000 and log in as `manager_mary@example.com` / `Jhe1234!`, or as `admin@example.com` / `Jhe1234!` for Django admin at http://localhost:8000/admin.\n\nWhat's running:\n\n| service | what | host address |\n| --- | --- | --- |\n| `jhe` | Django dev server; reloads on code and template edits | http://localhost:8000 |\n| `db` | Postgres 16; data in `./local/db` (survives `docker compose down`) ",
     "security_policy": null
   },
   "jupyterhealth/jupyterhealth-sof-provider-template": {
@@ -11413,8 +11413,8 @@
     "security_policy": null
   },
   "jupyterhealth/jupyterhealth.org": {
-    "head": "48476c650fb35be0fb0a5b9991a1644fc7a835f1",
-    "last_commit": "2026-11-16",
+    "head": "2450a0230d75130c4fae79c3d02e72df5c6cb508",
+    "last_commit": "2026-12-07",
     "n_files": 963,
     "file_types": {
       "config": 57,
@@ -11622,8 +11622,8 @@
     "security_policy": null
   },
   "jupyterhealth/singleuser-image": {
-    "head": "e980a453ad2d7a7871a55747b4d3c45dd29c1595",
-    "last_commit": "2026-10-14",
+    "head": "b2a9bcaded2e55d9f3ae3d33cb6738237efe9d7b",
+    "last_commit": "2026-12-07",
     "n_files": 16,
     "file_types": {
       "config": 6,
@@ -12075,13 +12075,13 @@
     "security_policy": null
   },
   "jupyterhub/batchspawner": {
-    "head": "451dcf171cff7883904845d5de8c5e5e250b64d9",
-    "last_commit": "2025-10-01",
-    "n_files": 23,
+    "head": "7f39ec8711788b00ddeb665a632cd11f6113bcbe",
+    "last_commit": "2026-12-07",
+    "n_files": 22,
     "file_types": {
       "other": 3,
       "config": 6,
-      "docs": 5,
+      "docs": 4,
       "code": 9
     },
     "packages": [
@@ -12843,13 +12843,13 @@
     "security_policy": null
   },
   "jupyterhub/jupyter-rsession-proxy": {
-    "head": "5fa36637fe14b483519efd59d920f9b952f7764c",
-    "last_commit": "2026-11-09",
-    "n_files": 15,
+    "head": "d29b2c4741e5c75381eef0511e597cf621193830",
+    "last_commit": "2026-12-07",
+    "n_files": 14,
     "file_types": {
       "config": 5,
       "other": 2,
-      "docs": 5,
+      "docs": 4,
       "code": 1,
       "media": 2
     },
@@ -13721,7 +13721,7 @@
     "security_policy": null
   },
   "jupyterhub/mybinder.org-deploy": {
-    "head": "109cff025892b53b7bc59ae6712a2fd423a32276",
+    "head": "f65b1836da231dc793e632086a194e08cfb7352e",
     "last_commit": "2026-12-07",
     "n_files": 315,
     "file_types": {
@@ -16047,8 +16047,8 @@
     "security_policy": null
   },
   "jupyterlab/jupyter-ai-lite": {
-    "head": "b974f035ad61c27daf2b2cafc29ebe0e126bdfe8",
-    "last_commit": "2026-11-24",
+    "head": "9083c159a9506232d690f2538b7312d9a620e83d",
+    "last_commit": "2026-12-07",
     "n_files": 158,
     "file_types": {
       "config": 35,
@@ -16224,8 +16224,8 @@
     "security_policy": null
   },
   "jupyterlab/jupyter-chat": {
-    "head": "d0afd52f9b1dc2d52dbe68b3ac989e341fee37c2",
-    "last_commit": "2026-12-03",
+    "head": "8c102fd6da81d108e09da80f4ed89245d54c0b95",
+    "last_commit": "2026-12-07",
     "n_files": 275,
     "file_types": {
       "config": 37,
@@ -16642,8 +16642,8 @@
     "security_policy": null
   },
   "jupyterlab/jupyterlab": {
-    "head": "a02b38e0bf5c1cf18c3f1c634018c50a05436959",
-    "last_commit": "2026-12-06",
+    "head": "1c05deedf53b1f5be60bcfe940ba3d3c918d7e04",
+    "last_commit": "2026-12-07",
     "n_files": 3157,
     "file_types": {
       "config": 607,
@@ -17505,8 +17505,8 @@
       "astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884",
       "dessant/lock-threads@89ae32b08ed1a541efecbab17912962a5e38981c",
       "github/codeql-action@6f2ac81f5cd81fe351a197ba0b00d91d03cd2aee",
-      "jupyter-server/jupyter_releaser@5c607487b0b2e92907dc1a7eed0ac97aa0a9c482",
-      "jupyterlab/maintainer-tools@7fdff066fd26a47fabe44e7f91fcc5f659e0b792",
+      "jupyter-server/jupyter_releaser@775577b212f5ee64df550745ae3d80a2d2691379",
+      "jupyterlab/maintainer-tools@671111fac0b243881046be79ceaec7f7072f7089",
       "toshimaru/auto-author-assign@a78a94b219445cece8ccf0d45fec60af449f212a"
     ],
     "images": [],
@@ -18322,8 +18322,8 @@
     "security_policy": null
   },
   "jupyterlab/language-packs": {
-    "head": "ef5babe21b34fca5500a2f47f7ed183383b8c009",
-    "last_commit": "2026-12-03",
+    "head": "79f37e1d931ea20182c2953864f893e0699afa1e",
+    "last_commit": "2026-12-07",
     "n_files": 832,
     "file_types": {
       "docs": 101,
@@ -18773,7 +18773,7 @@
     "security_policy": null
   },
   "jupyterlab/maintainer-tools": {
-    "head": "e0531d17898ade9ef2ccaa4e3110695cf84ba2ac",
+    "head": "671111fac0b243881046be79ceaec7f7072f7089",
     "last_commit": "2026-12-07",
     "n_files": 42,
     "file_types": {
@@ -18822,8 +18822,8 @@
       "astral-sh/setup-uv@cec208311dfd045dd5311c1add060b2062131d57",
       "github/codeql-action@c10b8064de6f491fea524254123dbe5e09572f13",
       "ifaxity/wait-on-action@a7d13170ec542bdca4ef8ac4b15e9c6aa00a6866",
-      "jupyter-server/jupyter_releaser@70e58c50c736ad496cca11fe4f2446033b68b027",
-      "jupyterlab/maintainer-tools@93556350e3433849ea434d68e8b8f7d9e9a402a4",
+      "jupyter-server/jupyter_releaser@775577b212f5ee64df550745ae3d80a2d2691379",
+      "jupyterlab/maintainer-tools@e0531d17898ade9ef2ccaa4e3110695cf84ba2ac",
       "pnpm/action-setup@0ebf47130e4866e96fce0953f49152a61190b271",
       "pre-commit/action@2c7b3805fd2a0fd8c1884dcaebf91fc102a13ecd",
       "re-actors/alls-green@05ac9388f0aebcb5727afa17fcccfecd6f8ec5fe"
@@ -19653,8 +19653,8 @@
     "security_policy": null
   },
   "jupyterlite/jupyterlite": {
-    "head": "1fdcd92dc33c88a65c5f35ceb7781920545f8717",
-    "last_commit": "2026-12-04",
+    "head": "6a5110756eecd21ce624d72e199a58e9fbd34323",
+    "last_commit": "2026-12-07",
     "n_files": 511,
     "file_types": {
       "config": 94,
