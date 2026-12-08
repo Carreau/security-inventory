@@ -712,6 +712,7 @@ def pypi_packages(repo: dict) -> list[dict]:
             "published": p["latest_published"],
             "downloads": p["downloads_last_month"],
             "archived": p.get("archived", False),
+            "attested": p.get("attested"),
             "oldest_python": p.get("oldest_python"),
             "repo_oldest_python": p.get("repo_oldest_python"),
         }
@@ -737,6 +738,14 @@ def organizations(data: Data) -> list[dict]:
     return found
 
 
+def pypi_publishing(workflows: dict) -> str | None:
+    """How a repo's workflows seem to publish to PyPI, which says what it takes to get attestations."""
+    if any("PYPI" in secret or "TWINE" in secret for secret in map(str.upper, workflows.get("secrets", []))):
+        return "token"
+    publishes = workflows.get("publishes", [])
+    return "workflow" if "pypi" in publishes else "releaser" if "jupyter_releaser" in publishes else None
+
+
 def topic_json(data: Data, topic: dict) -> dict:
     """The repos a topic applies to, and apart from them those it doesn't, for jupyter.org, which has its own wording
     for done, partial and neither.
@@ -760,6 +769,7 @@ def topic_json(data: Data, topic: dict) -> dict:
                 "tested_python": repo["content"]["workflows"].get("tested_python"),
                 "last_commit": repo["content"].get("last_commit"),
                 "ci": repo.get("ci"),
+                "pypi_publishing": pypi_publishing(repo["content"]["workflows"]),
                 "packages": pypi_packages(repo),
             }
         )
