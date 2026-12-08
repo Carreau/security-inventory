@@ -197,20 +197,21 @@ def pick_publishers(candidates: dict, entries: dict, repos: dict, jupyter_orgs: 
 
 
 def archived_repo_packages(full_names: list[str]) -> list[dict]:
-    """The PyPI packages of archived repos. Those aren't cloned, so a package is found only if it has the repo's name
-    and links back to it."""
+    """The PyPI and npm packages of archived repos. Those aren't cloned, so a package is found only if it has the repo's
+    name and links back to it."""
     found = []
     for full_name in full_names:
-        entry = registry_entry("PYPI", full_name.split("/")[1].lower())
-        if entry and full_name.lower() in entry["links"]:
-            name = entry["name"]
-            package = {
-                "system": "PYPI",
-                "name": name,
-                "repo": full_name,
-                "downloads_last_month": downloads("PYPI", name),
-            }
-            found.append(package | deps_dev("PYPI", name) | publishing("PYPI", name))
+        for system in ("PYPI", "NPM"):
+            entry = registry_entry(system, full_name.split("/")[1].lower())
+            if entry and full_name.lower() in entry["links"]:
+                name = entry["name"]
+                package = {
+                    "system": system,
+                    "name": name,
+                    "repo": full_name,
+                    "downloads_last_month": downloads(system, name),
+                }
+                found.append(package | deps_dev(system, name) | publishing(system, name))
     return found
 
 

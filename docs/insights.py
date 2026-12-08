@@ -798,7 +798,12 @@ def topic_json(data: Data, topic: dict) -> dict:
         "repos": repos,
         "not_applicable": not_applicable,
         "archived_repos": [
-            {"repo": repo["full_name"], "owner": repo["owner"], "packages": pypi_packages(repo)}
+            {
+                "repo": repo["full_name"],
+                "owner": repo["owner"],
+                "packages": pypi_packages(repo),
+                "npm_packages": npm_packages(repo),
+            }
             for repo in data.archived
         ],
         "history": [dict(zip(history.header, row)) for row in history.rows],
