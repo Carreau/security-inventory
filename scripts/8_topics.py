@@ -5,7 +5,8 @@ repo and topic, so a new topic adds rows, not columns. It also keeps the number 
 day, to show progress.
 
 Usage: python scripts/8_topics.py    Output: output/topics.json, output/topics_history.json,
-output/security_policy_history.json
+output/security_policy_history.json,
+output/attestations_history.json
 """
 
 import json
@@ -35,6 +36,7 @@ TOPICS = [
 ]
 HISTORY = OUTPUT / "topics_history.json"
 COVERAGE = OUTPUT / "security_policy_history.json"
+ATTESTATIONS = OUTPUT / "attestations_history.json"
 
 
 def answer(repos: dict, scan: dict, day: str) -> list[dict]:
@@ -69,6 +71,14 @@ def policy_coverage(names: list[str], scan: dict) -> dict:
     return {"covered": covered, "repos": len(names)}
 
 
+def attestation_count(repos: list[dict]) -> dict:
+    """The topic's history counts repos; this counts packages, leaving out the archived ones."""
+    packages = [
+        p for repo in repos for p in repo.get("packages", []) if p["system"] == "PYPI" and not p.get("archived")
+    ]
+    return {"attested": sum(bool(p.get("attested")) for p in packages), "packages": len(packages)}
+
+
 def main():
     scan = load_json(OUTPUT / "scan.json")
     inventory = load_json(OUTPUT / "jupyter_repos.json")
@@ -82,6 +92,10 @@ def main():
     coverage = load_json(COVERAGE) if COVERAGE.exists() else {}
     coverage[inventory["fetched_on"]] = policy_coverage([repo["full_name"] for repo in inventory["repos"]], scan)
     save_json(COVERAGE, dict(sorted(coverage.items())))
+
+    attestations = load_json(ATTESTATIONS) if ATTESTATIONS.exists() else {}
+    attestations[inventory["fetched_on"]] = attestation_count(inventory["repos"])
+    save_json(ATTESTATIONS, dict(sorted(attestations.items())))
     print(f"answered {len(TOPICS)} topics for {len(scan)} repos")
 
 
