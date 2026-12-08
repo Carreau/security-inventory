@@ -321,6 +321,8 @@ class Data:
         dataset = load("jupyter_repos.json")
         self.repos = {repo["full_name"]: repo for repo in dataset["repos"]}
         self.archived = dataset.get("archived_repos", [])
+        has_coverage = (OUTPUT / "security_policy_history.json").exists()  # not before step 8 has written it
+        self.coverage = load("security_policy_history.json") if has_coverage else {}
         self.scan = load("scan.json")
         self.images = load("images.json")["images"]
         self.orgs = load("repos.json")["orgs"]
@@ -771,6 +773,7 @@ def topic_json(data: Data, topic: dict) -> dict:
         ],
         "history": [dict(zip(history.header, row)) for row in history.rows],
         "organizations": organizations(data),
+        "coverage": [{"date": day, **counted} for day, counted in data.coverage.items()],
     }
 
 
