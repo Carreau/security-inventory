@@ -718,6 +718,23 @@ def pypi_packages(repo: dict) -> list[dict]:
     ]
 
 
+def organizations(data: Data) -> list[dict]:
+    """Which orgs have a SECURITY.md in their .github repo, and which of their repos have one of their own."""
+
+    def policy(name):
+        return (data.scan.get(name, {}).get("security_policy") or {}).get("path")
+
+    found = []
+    for org in data.orgs:
+        names = [name for name, repo in data.repos.items() if repo["org"] == org]
+        if names:
+            github = f"{org}/.github"
+            own = [{"repo": name, "path": policy(name)} for name in names if name != github and policy(name)]
+            entry = {"name": org, "repos": len(names), "dot_github": github in names, "security_policy": policy(github)}
+            found.append(entry | {"own": own})
+    return found
+
+
 def topic_json(data: Data, topic: dict) -> dict:
     """The repos a topic applies to, and apart from them those it doesn't, for jupyter.org, which has its own wording
     for done, partial and neither.
@@ -753,6 +770,7 @@ def topic_json(data: Data, topic: dict) -> dict:
             for repo in data.archived
         ],
         "history": [dict(zip(history.header, row)) for row in history.rows],
+        "organizations": organizations(data),
     }
 
 
