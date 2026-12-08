@@ -71,12 +71,14 @@ def policy_coverage(names: list[str], scan: dict) -> dict:
     return {"covered": covered, "repos": len(names)}
 
 
-def attestation_count(repos: list[dict]) -> dict:
+def attestation_count(repos: list[dict], system: str) -> dict:
     """The topic's history counts repos; this counts packages, leaving out the archived ones."""
     packages = [
-        p for repo in repos for p in repo.get("packages", []) if p["system"] == "PYPI" and not p.get("archived")
+        p for repo in repos for p in repo.get("packages", []) if p["system"] == system and not p.get("archived")
     ]
-    return {"attested": sum(bool(p.get("attested")) for p in packages), "packages": len(packages)}
+    # before step 3 recorded npm's: trusted publishing from a public repo adds provenance
+    attested = sum(bool(p.get("attested", p.get("trusted_publishing"))) for p in packages)
+    return {"attested": attested, "packages": len(packages)}
 
 
 def main():
@@ -94,7 +96,9 @@ def main():
     save_json(COVERAGE, dict(sorted(coverage.items())))
 
     attestations = load_json(ATTESTATIONS) if ATTESTATIONS.exists() else {}
-    attestations[inventory["fetched_on"]] = attestation_count(inventory["repos"])
+    attestations[inventory["fetched_on"]] = {
+        system.lower(): attestation_count(inventory["repos"], system) for system in ("PYPI", "NPM")
+    }
     save_json(ATTESTATIONS, dict(sorted(attestations.items())))
     print(f"answered {len(TOPICS)} topics for {len(scan)} repos")
 

@@ -749,6 +749,21 @@ def pypi_publishing(workflows: dict) -> str | None:
     return "workflow" if "pypi" in publishes else "releaser" if "jupyter_releaser" in publishes else None
 
 
+def npm_packages(repo: dict) -> list[dict]:
+    return [
+        {
+            "name": p["name"],
+            "published": p.get("latest_published"),
+            "downloads": p.get("downloads_last_month") or 0,
+            # data from before step 3 recorded it: trusted publishing from a public repo adds provenance
+            "attested": p.get("attested", p.get("trusted_publishing")),
+            "trusted_publishing": p.get("trusted_publishing"),
+        }
+        for p in repo["packages"]
+        if p["system"] == "NPM"
+    ]
+
+
 def topic_json(data: Data, topic: dict) -> dict:
     """The repos a topic applies to, and apart from them those it doesn't, for jupyter.org, which has its own wording
     for done, partial and neither.
@@ -774,6 +789,7 @@ def topic_json(data: Data, topic: dict) -> dict:
                 "ci": repo.get("ci"),
                 "pypi_publishing": pypi_publishing(repo["content"]["workflows"]),
                 "packages": pypi_packages(repo),
+                "npm_packages": npm_packages(repo),
             }
         )
     return {

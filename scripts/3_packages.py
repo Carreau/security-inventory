@@ -131,8 +131,8 @@ def deps_dev(system: str, name: str) -> dict:
 
 
 def publishing(system: str, name: str) -> dict:
-    """Whether the latest release has an attestation on every file (PyPI) or used trusted publishing (npm), and for
-    PyPI its Requires-Python and whether the project is archived."""
+    """Whether the latest release has attestations (on PyPI on every file, on npm as provenance), for npm whether it
+    used trusted publishing, and for PyPI its Requires-Python and whether the project is archived."""
     if system == "PYPI":
         body = fetch_json(f"https://pypi.org/pypi/{quote(name)}/json")
         version, files = body["info"]["version"], [file["filename"] for file in body["urls"]]
@@ -147,7 +147,10 @@ def publishing(system: str, name: str) -> dict:
             "requires_python": body["info"].get("requires_python") or None,
         }
     body = fetch_json(f"https://registry.npmjs.org/{quote(name)}/latest", delay=0.1)
-    return {"trusted_publishing": bool((body.get("_npmUser") or {}).get("trustedPublisher"))}
+    return {
+        "attested": bool((body.get("dist") or {}).get("attestations")),
+        "trusted_publishing": bool((body.get("_npmUser") or {}).get("trustedPublisher")),
+    }
 
 
 def find_candidates(repos: dict, scan: dict) -> dict:

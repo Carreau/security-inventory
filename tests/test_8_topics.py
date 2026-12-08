@@ -41,11 +41,12 @@ def test_policy_coverage_counts_a_repo_with_its_own_file_or_its_orgs():
     assert topics.policy_coverage(names, scan) == {"covered": 2, "repos": 3}
 
 
-def test_attestation_count_leaves_out_archived_and_npm_packages():
+def test_attestation_count_counts_one_registry_without_archived_packages():
     packages = [
         {"system": "PYPI", "attested": True},
         {"system": "PYPI", "attested": False},
         {"system": "PYPI", "attested": True, "archived": True},
-        {"system": "NPM"},
+        {"system": "NPM", "trusted_publishing": True},
     ]
-    assert topics.attestation_count([{"packages": packages}]) == {"attested": 1, "packages": 2}
+    assert topics.attestation_count([{"packages": packages}], "PYPI") == {"attested": 1, "packages": 2}
+    assert topics.attestation_count([{"packages": packages}], "NPM") == {"attested": 1, "packages": 1}
