@@ -140,6 +140,7 @@
       "last_published": "2026-11-25",
       "latest_published": "2026-11-25",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -165,6 +166,7 @@
       "last_published": "2026-10-02",
       "latest_published": "2026-10-02",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -190,6 +192,7 @@
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -202,6 +205,7 @@
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -214,6 +218,7 @@
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -226,6 +231,7 @@
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -238,6 +244,7 @@
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -250,6 +257,7 @@
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -262,6 +270,7 @@
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -274,6 +283,7 @@
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -286,6 +296,7 @@
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -298,6 +309,7 @@
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -310,6 +322,7 @@
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -322,6 +335,7 @@
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -334,6 +348,7 @@
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -346,6 +361,7 @@
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -358,6 +374,7 @@
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -370,6 +387,7 @@
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -382,6 +400,7 @@
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -394,6 +413,7 @@
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -406,6 +426,7 @@
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -418,6 +439,7 @@
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -430,6 +452,7 @@
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -442,6 +465,7 @@
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -454,6 +478,7 @@
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -466,6 +491,7 @@
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -478,6 +504,7 @@
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -490,6 +517,7 @@
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -502,6 +530,7 @@
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -514,6 +543,7 @@
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -526,6 +556,7 @@
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -538,6 +569,7 @@
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -550,6 +582,7 @@
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -562,6 +595,7 @@
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -574,6 +608,7 @@
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -586,6 +621,7 @@
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -598,6 +634,7 @@
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -610,6 +647,7 @@
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -622,6 +660,7 @@
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -634,6 +673,7 @@
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -646,6 +686,7 @@
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -658,6 +699,7 @@
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -670,6 +712,7 @@
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -682,6 +725,7 @@
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -694,6 +738,7 @@
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -706,6 +751,7 @@
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -718,6 +764,7 @@
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -730,6 +777,7 @@
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -742,6 +790,7 @@
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -754,6 +803,7 @@
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -766,6 +816,7 @@
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -778,6 +829,7 @@
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -790,6 +842,7 @@
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -815,6 +868,7 @@
       "last_published": "2025-01-28",
       "latest_published": "2025-01-28",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -827,6 +881,7 @@
       "last_published": "2025-01-28",
       "latest_published": "2025-01-28",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -839,6 +894,7 @@
       "last_published": "2025-01-28",
       "latest_published": "2025-01-28",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -851,6 +907,7 @@
       "last_published": "2025-01-28",
       "latest_published": "2025-01-28",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -915,6 +972,7 @@
       "last_published": "2026-11-16",
       "latest_published": "2026-11-16",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -940,6 +998,7 @@
       "last_published": "2025-05-16",
       "latest_published": "2025-05-16",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -1030,6 +1089,7 @@
       "last_published": "2026-11-02",
       "latest_published": "2026-11-02",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -1679,6 +1739,7 @@
       "last_published": "2024-12-17",
       "latest_published": "2024-12-17",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -1704,6 +1765,7 @@
       "last_published": "2025-06-13",
       "latest_published": "2025-06-13",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -1742,6 +1804,7 @@
       "last_published": "2026-08-18",
       "latest_published": "2026-08-18",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -1754,6 +1817,7 @@
       "last_published": "2026-08-18",
       "latest_published": "2026-08-18",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -1766,6 +1830,7 @@
       "last_published": "2026-08-18",
       "latest_published": "2026-08-18",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -1778,6 +1843,7 @@
       "last_published": "2026-08-18",
       "latest_published": "2026-08-18",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -1790,6 +1856,7 @@
       "last_published": "2026-08-18",
       "latest_published": "2026-08-18",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -1802,6 +1869,7 @@
       "last_published": "2026-08-18",
       "latest_published": "2026-08-18",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -1814,6 +1882,7 @@
       "last_published": "2024-08-22",
       "latest_published": "2024-08-22",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -1865,6 +1934,7 @@
       "last_published": "2026-02-27",
       "latest_published": "2026-02-27",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -1890,6 +1960,7 @@
       "last_published": "2019-07-12",
       "latest_published": "2019-07-12",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -1915,6 +1986,7 @@
       "last_published": "2023-02-20",
       "latest_published": "2023-02-20",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -2135,6 +2207,7 @@
       "last_published": "2026-02-10",
       "latest_published": "2026-02-10",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -2147,6 +2220,7 @@
       "last_published": "2026-02-10",
       "latest_published": "2026-02-10",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -2172,6 +2246,7 @@
       "last_published": "2024-04-04",
       "latest_published": "2024-04-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -2197,6 +2272,7 @@
       "last_published": "2026-09-30",
       "latest_published": "2026-09-30",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -2209,6 +2285,7 @@
       "last_published": "2024-03-26",
       "latest_published": "2024-03-26",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -2247,6 +2324,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -2259,6 +2337,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -2271,6 +2350,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -2283,6 +2363,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -2295,6 +2376,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -2307,6 +2389,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -2319,6 +2402,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -2331,6 +2415,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -2343,6 +2428,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -2355,6 +2441,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -2367,6 +2454,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -2379,6 +2467,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -2547,6 +2636,7 @@
       "last_published": "2025-09-09",
       "latest_published": "2025-09-09",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -2559,6 +2649,7 @@
       "last_published": "2025-09-08",
       "latest_published": "2025-09-08",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -2597,6 +2688,7 @@
       "last_published": "2026-10-31",
       "latest_published": "2026-10-31",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -2700,6 +2792,7 @@
       "last_published": "2026-11-11",
       "latest_published": "2026-11-11",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -2738,6 +2831,7 @@
       "last_published": "2023-07-19",
       "latest_published": "2023-07-19",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -2799,8 +2893,8 @@
       "reason": "registry links to this repo",
       "downloads_last_month": 32285,
       "dependents": 6,
-      "last_published": "2026-12-08",
-      "latest_published": "2026-12-08",
+      "last_published": "2026-11-09",
+      "latest_published": "2026-11-09",
       "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
@@ -2903,8 +2997,8 @@
       "reason": "registry links to this repo",
       "downloads_last_month": 51989,
       "dependents": 18,
-      "last_published": "2026-12-08",
-      "latest_published": "2026-12-08",
+      "last_published": "2026-11-09",
+      "latest_published": "2026-11-09",
       "archived": false,
       "attested": true,
       "requires_python": ">=3.10"
@@ -3023,6 +3117,7 @@
       "last_published": "2026-11-27",
       "latest_published": "2026-11-27",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3100,6 +3195,7 @@
       "last_published": "2026-11-23",
       "latest_published": "2026-11-23",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3112,6 +3208,7 @@
       "last_published": "2026-11-23",
       "latest_published": "2026-11-23",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3163,6 +3260,7 @@
       "last_published": "2026-11-27",
       "latest_published": "2026-11-27",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3188,6 +3286,7 @@
       "last_published": "2026-11-27",
       "latest_published": "2026-11-27",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3200,6 +3299,7 @@
       "last_published": "2026-11-27",
       "latest_published": "2026-11-27",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3212,6 +3312,7 @@
       "last_published": "2026-11-27",
       "latest_published": "2026-11-27",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3237,6 +3338,7 @@
       "last_published": "2026-11-16",
       "latest_published": "2026-09-20",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3249,6 +3351,7 @@
       "last_published": "2026-11-16",
       "latest_published": "2026-09-20",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3261,6 +3364,7 @@
       "last_published": "2026-11-16",
       "latest_published": "2026-09-20",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3273,6 +3377,7 @@
       "last_published": "2026-11-16",
       "latest_published": "2026-09-20",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3285,6 +3390,7 @@
       "last_published": "2026-11-16",
       "latest_published": "2026-09-20",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3349,6 +3455,7 @@
       "last_published": "2023-08-01",
       "latest_published": "2023-08-01",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -3361,6 +3468,7 @@
       "last_published": "2023-08-01",
       "latest_published": "2023-08-01",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -3373,6 +3481,7 @@
       "last_published": "2023-08-01",
       "latest_published": "2023-08-01",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -3385,6 +3494,7 @@
       "last_published": "2024-08-26",
       "latest_published": "2023-08-01",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -3397,6 +3507,7 @@
       "last_published": "2023-08-01",
       "latest_published": "2023-08-01",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -3474,6 +3585,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3486,6 +3598,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3498,6 +3611,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3510,6 +3624,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3522,6 +3637,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3534,6 +3650,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3546,6 +3663,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3558,6 +3676,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3570,6 +3689,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3582,6 +3702,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3594,6 +3715,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3606,6 +3728,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3618,6 +3741,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3630,6 +3754,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3642,6 +3767,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3654,6 +3780,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3666,6 +3793,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3678,6 +3806,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3690,6 +3819,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3702,6 +3832,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3714,6 +3845,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3726,6 +3858,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3738,6 +3871,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3750,6 +3884,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3762,6 +3897,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3774,6 +3910,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3786,6 +3923,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3798,6 +3936,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3810,6 +3949,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3822,6 +3962,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3834,6 +3975,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3846,6 +3988,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3858,6 +4001,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3870,6 +4014,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3882,6 +4027,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3894,6 +4040,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3906,6 +4053,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3918,6 +4066,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3930,6 +4079,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3942,6 +4092,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3954,6 +4105,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3966,6 +4118,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3978,6 +4131,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -3990,6 +4144,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4002,6 +4157,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4014,6 +4170,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4026,6 +4183,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4038,6 +4196,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4050,6 +4209,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4062,6 +4222,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4074,6 +4235,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4086,6 +4248,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4098,6 +4261,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4110,6 +4274,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4122,6 +4287,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4134,6 +4300,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4146,6 +4313,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4158,6 +4326,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4170,6 +4339,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4182,6 +4352,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4194,6 +4365,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4206,6 +4378,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4218,6 +4391,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4230,6 +4404,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4242,6 +4417,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4254,6 +4430,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4266,6 +4443,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4278,6 +4456,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4290,6 +4469,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4302,6 +4482,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4314,6 +4495,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4326,6 +4508,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4338,6 +4521,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4350,6 +4534,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4362,6 +4547,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4374,6 +4560,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4386,6 +4573,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4398,6 +4586,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4410,6 +4599,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4422,6 +4612,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4434,6 +4625,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4446,6 +4638,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4458,6 +4651,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4470,6 +4664,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4482,6 +4677,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4494,6 +4690,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4506,6 +4703,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4518,6 +4716,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4530,6 +4729,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4542,6 +4742,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4554,6 +4755,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4566,6 +4768,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4578,6 +4781,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4590,6 +4794,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4602,6 +4807,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4614,6 +4820,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4626,6 +4833,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4638,6 +4846,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4650,6 +4859,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4662,6 +4872,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4674,6 +4885,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4686,6 +4898,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4698,6 +4911,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4710,6 +4924,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4722,6 +4937,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4734,6 +4950,7 @@
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4746,6 +4963,7 @@
       "last_published": "2017-03-13",
       "latest_published": "2017-03-13",
       "attested": false,
+      "deprecated": true,
       "trusted_publishing": false
     },
     {
@@ -4771,6 +4989,7 @@
       "last_published": "2020-05-01",
       "latest_published": "2020-05-01",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -4783,6 +5002,7 @@
       "last_published": "2019-07-03",
       "latest_published": "2019-07-03",
       "attested": false,
+      "deprecated": true,
       "trusted_publishing": false
     },
     {
@@ -4795,6 +5015,7 @@
       "last_published": "2026-10-07",
       "latest_published": "2026-10-07",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4833,6 +5054,7 @@
       "last_published": "2023-08-02",
       "latest_published": "2023-08-02",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -4858,6 +5080,7 @@
       "last_published": "2023-03-08",
       "latest_published": "2023-03-08",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -4883,6 +5106,7 @@
       "last_published": "2025-12-17",
       "latest_published": "2025-12-17",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -4934,6 +5158,7 @@
       "last_published": "2022-04-14",
       "latest_published": "2022-04-14",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -4959,7 +5184,7 @@
       "last_published": "2026-12-08",
       "latest_published": "2026-12-08",
       "archived": false,
-      "attested": true,
+      "attested": false,
       "requires_python": ">=3.10"
     },
     {
@@ -5362,6 +5587,7 @@
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5374,6 +5600,7 @@
       "last_published": "2026-11-26",
       "latest_published": "2026-11-26",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5386,6 +5613,7 @@
       "last_published": "2025-11-13",
       "latest_published": "2025-11-13",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -5398,6 +5626,7 @@
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5410,6 +5639,7 @@
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5422,6 +5652,7 @@
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5434,6 +5665,7 @@
       "last_published": "2026-11-26",
       "latest_published": "2026-11-26",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5446,6 +5678,7 @@
       "last_published": "2026-11-26",
       "latest_published": "2026-11-26",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5458,6 +5691,7 @@
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5470,6 +5704,7 @@
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5482,6 +5717,7 @@
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5494,6 +5730,7 @@
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5506,6 +5743,7 @@
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5518,6 +5756,7 @@
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5530,6 +5769,7 @@
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5542,6 +5782,7 @@
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5554,6 +5795,7 @@
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5566,6 +5808,7 @@
       "last_published": "2026-11-26",
       "latest_published": "2026-11-26",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5578,6 +5821,7 @@
       "last_published": "2026-05-06",
       "latest_published": "2026-05-06",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5603,6 +5847,7 @@
       "last_published": "2021-09-16",
       "latest_published": "2021-09-16",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -5628,6 +5873,7 @@
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5653,6 +5899,7 @@
       "last_published": "2026-11-19",
       "latest_published": "2026-11-19",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5665,6 +5912,7 @@
       "last_published": "2025-11-26",
       "latest_published": "2025-11-26",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5690,6 +5938,7 @@
       "last_published": "2026-07-14",
       "latest_published": "2024-03-26",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -5702,6 +5951,7 @@
       "last_published": "2026-07-14",
       "latest_published": "2024-03-26",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -5727,6 +5977,7 @@
       "last_published": "2022-04-23",
       "latest_published": "2022-04-23",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -5752,6 +6003,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5764,6 +6016,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5776,6 +6029,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5788,6 +6042,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5800,6 +6055,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5812,6 +6068,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5824,6 +6081,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5836,6 +6094,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5848,6 +6107,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5860,6 +6120,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": true,
       "trusted_publishing": true
     },
     {
@@ -5872,6 +6133,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5884,6 +6146,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5896,6 +6159,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5908,6 +6172,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5920,6 +6185,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5932,6 +6198,7 @@
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -5983,6 +6250,7 @@
       "last_published": "2026-09-15",
       "latest_published": "2026-09-15",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -6008,6 +6276,7 @@
       "last_published": "2026-03-09",
       "latest_published": "2025-12-02",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -6020,6 +6289,7 @@
       "last_published": "2026-03-09",
       "latest_published": "2025-12-02",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -6045,6 +6315,7 @@
       "last_published": "2026-12-08",
       "latest_published": "2026-12-08",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -6057,6 +6328,7 @@
       "last_published": "2026-12-08",
       "latest_published": "2026-12-08",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -6095,6 +6367,7 @@
       "last_published": "2026-11-20",
       "latest_published": "2026-11-20",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -6120,6 +6393,7 @@
       "last_published": "2026-12-08",
       "latest_published": "2026-12-08",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -6132,6 +6406,7 @@
       "last_published": "2026-12-08",
       "latest_published": "2026-12-08",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -6144,6 +6419,7 @@
       "last_published": "2026-12-08",
       "latest_published": "2026-12-08",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -6208,6 +6484,7 @@
       "last_published": "2026-09-04",
       "latest_published": "2026-09-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -6220,6 +6497,7 @@
       "last_published": "2026-09-04",
       "latest_published": "2026-09-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -6232,6 +6510,7 @@
       "last_published": "2026-09-04",
       "latest_published": "2026-09-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -6244,6 +6523,7 @@
       "last_published": "2026-09-04",
       "latest_published": "2026-09-04",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": true
     },
     {
@@ -6269,6 +6549,7 @@
       "last_published": "2024-02-06",
       "latest_published": "2024-02-06",
       "attested": true,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -6307,6 +6588,7 @@
       "last_published": "2023-08-22",
       "latest_published": "2023-08-22",
       "attested": false,
+      "deprecated": false,
       "trusted_publishing": false
     },
     {
@@ -6919,6 +7201,150 @@
       "requires_python": null
     },
     {
+      "system": "NPM",
+      "name": "jupyter-js-cells",
+      "repo": "jupyter/jupyter-js-cells",
+      "downloads_last_month": 70,
+      "dependents": 2,
+      "last_published": "2016-02-04",
+      "latest_published": "2016-02-04",
+      "attested": false,
+      "deprecated": true,
+      "trusted_publishing": false
+    },
+    {
+      "system": "NPM",
+      "name": "jupyter-js-docmanager",
+      "repo": "jupyter/jupyter-js-docmanager",
+      "downloads_last_month": 59,
+      "dependents": 1,
+      "last_published": "2016-03-10",
+      "latest_published": "2016-03-10",
+      "attested": false,
+      "deprecated": true,
+      "trusted_publishing": false
+    },
+    {
+      "system": "NPM",
+      "name": "jupyter-js-domutils",
+      "repo": "jupyter/jupyter-js-domutils",
+      "downloads_last_month": 51,
+      "dependents": 2,
+      "last_published": "2016-03-10",
+      "latest_published": "2016-03-10",
+      "attested": false,
+      "deprecated": true,
+      "trusted_publishing": false
+    },
+    {
+      "system": "NPM",
+      "name": "jupyter-js-editor",
+      "repo": "jupyter/jupyter-js-editor",
+      "downloads_last_month": 98,
+      "dependents": 4,
+      "last_published": "2016-03-10",
+      "latest_published": "2016-03-10",
+      "attested": false,
+      "deprecated": true,
+      "trusted_publishing": false
+    },
+    {
+      "system": "NPM",
+      "name": "jupyter-js-filebrowser",
+      "repo": "jupyter/jupyter-js-filebrowser",
+      "downloads_last_month": 273,
+      "dependents": 1,
+      "last_published": "2016-03-10",
+      "latest_published": "2016-03-10",
+      "attested": false,
+      "deprecated": true,
+      "trusted_publishing": false
+    },
+    {
+      "system": "NPM",
+      "name": "jupyter-js-input-area",
+      "repo": "jupyter/jupyter-js-input-area",
+      "downloads_last_month": 56,
+      "dependents": 3,
+      "last_published": "2016-02-04",
+      "latest_published": "2016-02-04",
+      "attested": false,
+      "deprecated": true,
+      "trusted_publishing": false
+    },
+    {
+      "system": "NPM",
+      "name": "jupyter-js-notebook",
+      "repo": "jupyter/jupyter-js-notebook",
+      "downloads_last_month": 498,
+      "dependents": 2,
+      "last_published": "2016-06-03",
+      "latest_published": "2016-06-03",
+      "attested": false,
+      "deprecated": true,
+      "trusted_publishing": false
+    },
+    {
+      "system": "NPM",
+      "name": "jupyter-js-output-area",
+      "repo": "jupyter/jupyter-js-output-area",
+      "downloads_last_month": 182,
+      "dependents": 3,
+      "last_published": "2016-02-04",
+      "latest_published": "2016-02-04",
+      "attested": false,
+      "deprecated": true,
+      "trusted_publishing": false
+    },
+    {
+      "system": "NPM",
+      "name": "jupyter-js-plugins",
+      "repo": "jupyter/jupyter-js-plugins",
+      "downloads_last_month": 131,
+      "dependents": 0,
+      "last_published": "2016-06-02",
+      "latest_published": "2016-06-02",
+      "attested": false,
+      "deprecated": true,
+      "trusted_publishing": false
+    },
+    {
+      "system": "NPM",
+      "name": "jupyter-js-terminal",
+      "repo": "jupyter/jupyter-js-terminal",
+      "downloads_last_month": 177,
+      "dependents": 1,
+      "last_published": "2016-03-10",
+      "latest_published": "2016-03-10",
+      "attested": false,
+      "deprecated": true,
+      "trusted_publishing": false
+    },
+    {
+      "system": "NPM",
+      "name": "jupyter-js-ui",
+      "repo": "jupyter/jupyter-js-ui",
+      "downloads_last_month": 364,
+      "dependents": 3,
+      "last_published": "2016-06-02",
+      "latest_published": "2016-06-02",
+      "attested": false,
+      "deprecated": true,
+      "trusted_publishing": false
+    },
+    {
+      "system": "NPM",
+      "name": "jupyter-js-utils",
+      "repo": "jupyter/jupyter-js-utils",
+      "downloads_last_month": 628,
+      "dependents": 10,
+      "last_published": "2016-04-12",
+      "latest_published": "2016-04-12",
+      "attested": false,
+      "deprecated": false,
+      "trusted_publishing": false
+    },
+    {
       "system": "PYPI",
       "name": "tmpnb",
       "repo": "jupyter/tmpnb",
@@ -6931,6 +7357,18 @@
       "requires_python": null
     },
     {
+      "system": "NPM",
+      "name": "myst-spec",
+      "repo": "jupyter-book/myst-spec",
+      "downloads_last_month": 140526,
+      "dependents": 105,
+      "last_published": "2026-11-24",
+      "latest_published": "2026-11-24",
+      "attested": true,
+      "deprecated": false,
+      "trusted_publishing": true
+    },
+    {
       "system": "PYPI",
       "name": "alabaster_jupyterhub",
       "repo": "jupyterhub/alabaster-jupyterhub",
@@ -6941,6 +7379,18 @@
       "archived": true,
       "attested": false,
       "requires_python": null
+    },
+    {
+      "system": "NPM",
+      "name": "jupyterlab-hub",
+      "repo": "jupyterhub/jupyterlab-hub",
+      "downloads_last_month": 45,
+      "dependents": 0,
+      "last_published": "2017-06-16",
+      "latest_published": "2017-06-16",
+      "attested": false,
+      "deprecated": false,
+      "trusted_publishing": false
     },
     {
       "system": "PYPI",

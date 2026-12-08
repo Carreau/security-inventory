@@ -7904,16 +7904,16 @@
     "security_policy": null
   },
   "jupyter/jupyter.github.io": {
-    "head": "66623fc00697b9a521b2bb00b11a3fe85250c952",
-    "last_commit": "2026-12-01",
-    "n_files": 331,
+    "head": "7f2a0c3f8a3b9d6f6f0dad099bdf25c0e2738f11",
+    "last_commit": "2026-12-09",
+    "n_files": 335,
     "file_types": {
       "media": 240,
       "config": 12,
       "other": 5,
       "docs": 13,
-      "web": 51,
-      "code": 10
+      "web": 54,
+      "code": 11
     },
     "packages": [],
     "workflows": {
@@ -9005,8 +9005,8 @@
     "security_policy": null
   },
   "jupyter/notebook": {
-    "head": "191362af889b6b532547d5a90c0945244ed1b015",
-    "last_commit": "2026-12-08",
+    "head": "36ba494220be97415778c0c5dc4b2a45c543aed8",
+    "last_commit": "2026-12-09",
     "n_files": 387,
     "file_types": {
       "config": 88,
@@ -9450,8 +9450,8 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "17498f407aec949fc36b8d70a7b8c8ad5ac17950",
-    "last_commit": "2026-12-08",
+    "head": "7fcf44287541cf31406a954455ccafaaa28c2f00",
+    "last_commit": "2026-12-09",
     "n_files": 73,
     "file_types": {
       "config": 17,
@@ -15971,8 +15971,8 @@
     "security_policy": null
   },
   "jupyterlab/jupyter-ai": {
-    "head": "eedaf0eae9b1281639ba411a046e5bc86ab4ad61",
-    "last_commit": "2026-12-08",
+    "head": "a6972d58b6d9edf9aab02babee8c24be13272898",
+    "last_commit": "2026-12-09",
     "n_files": 210,
     "file_types": {
       "other": 22,
@@ -16158,8 +16158,8 @@
     "security_policy": null
   },
   "jupyterlab/jupyter-builder": {
-    "head": "3424ceb5f1060cd78e6dedca3cb8c537f37a8376",
-    "last_commit": "2026-11-28",
+    "head": "707c58abf93ff2b3f27bd91547e128050a08c5e8",
+    "last_commit": "2026-12-09",
     "n_files": 66,
     "file_types": {
       "config": 19,
@@ -16646,8 +16646,8 @@
     "security_policy": null
   },
   "jupyterlab/jupyterlab": {
-    "head": "69fe073de375658902f343bcfdf7528a234aff61",
-    "last_commit": "2026-12-08",
+    "head": "8921a232c36f0796929891e093838373cc1ec2df",
+    "last_commit": "2026-12-09",
     "n_files": 3157,
     "file_types": {
       "config": 607,
@@ -20038,13 +20038,13 @@
     "security_policy": null
   },
   "jupyterlite/p5-kernel": {
-    "head": "f74f267d8ea18693ae311a96bb6df50b027dc323",
-    "last_commit": "2026-03-09",
-    "n_files": 56,
+    "head": "3f41fdfab3bf1fe689bad3e481b5b2dc81b487c9",
+    "last_commit": "2026-12-09",
+    "n_files": 55,
     "file_types": {
       "other": 5,
       "code": 13,
-      "config": 20,
+      "config": 19,
       "docs": 3,
       "notebook": 8,
       "web": 6,
@@ -20074,10 +20074,9 @@
       }
     ],
     "workflows": {
-      "count": 6,
+      "count": 5,
       "triggers": [
         "pull_request",
-        "pull_request_target",
         "push",
         "workflow_dispatch"
       ],
@@ -20090,18 +20089,14 @@
         "jupyter_releaser",
         "website"
       ],
-      "pull_request_target": {
-        ".github/workflows/rtd-preview.yml": false
-      },
-      "tested_python": "3.11",
-      "disabled": []
+      "pull_request_target": {},
+      "tested_python": "3.11"
     },
     "uses": [
       "actions/checkout@v4",
       "actions/create-github-app-token@v1",
       "actions/deploy-pages@v4",
       "actions/download-artifact@v4",
-      "actions/github-script@v6",
       "actions/setup-python@v5",
       "actions/upload-artifact@v4",
       "actions/upload-pages-artifact@v3",
@@ -20115,11 +20110,11 @@
       "jupyterlab"
     ],
     "mentions": {},
-    "readme": "# jupyterlite-p5-kernel\n\n[![Github Actions Status](https://github.com/jupyterlite/p5-kernel/workflows/Build/badge.svg)](https://github.com/jupyterlite/p5-kernel/actions/workflows/build.yml)\n[![JupyterLite](https://jupyterlite.rtfd.io/en/latest/_static/badge-launch.svg)](https://jupyterlite.github.io/p5-kernel)\n\nA p5.js kernel for JupyterLite, built on top of the [JavaScript kernel](https://github.com/jupyterlite/javascript-kernel).\n\n![image](https://user-images.githubusercontent.com/591645/135318337-8e63861c-c598-48db-8c90-2c86d3a8936b.png)\n\n## Requirements\n\n- [JupyterLite](https://github.com/jupyterlite/jupyterlite) `0.1.0b18+`\n\n## Install\n\nThis JupyterLite kernel can be installed as a federated server extension.\n\n```bash\n# Install the kernel\npip install jupyterlite-p5-kernel\n\n# Build a new JupyterLite site\njupyter lite build\n```\n\n## Uninstall\n\n```bash\npip uninstall jupyterlite-p5-kernel\n```\n\n## Contributing\n\n### Development install\n\n```bash\n# Clone the repo to your local environment\n# Change directory to the fork directory\n\n# create a new enviroment\nmamba create --name jupyterlite-p5-kernel -c conda-forge python=3.9 yarn jupyterlab\nmamba activate jupyterlite-p5-kernel\n\n# Install package in development mode\npython -m pip install -e .\n\n# Link your development version of the extension with JupyterLab\njlpm run install:extension\n\n# Rebuild the extension Typescript source after making changes\njlpm run build\n```\n\nThe extension should be linked to `PREFIX/share/jupyter/labextensions` and can be picked up by `jupyterlite`:\n\n```bash\n# Install jupyterlite\npython -m pip install jupyterlite\n\n# Build a new JupyterLite site\njupyter lite build\n\n# Serve the site\njupyter lite serve\n\n# Launch a browser to the Jupyterlite server url\npython -m webbrowser http://localhost:8000/\n```\n\n## References\n\n### p5.js\n\n- Processing > ProcessingJS > p5.js\n  https://en.wikipedia.org/wiki/Processing#p5.js\n- https://github.com/processing/p5.js\n- https://p5js.org/tutorials/\n- https://p5js.org/reference/ API docs\n- https://p5js.org/examples/\n  - https://p5js.org/examples/angles-and-motion-sine-cosine/\n  - https://p5js.org/examples/animation-and-variables-animation-with-events/\n- https://p5js.org/examples/classes-and-objects-snowflakes/\n- https://github.com/processing/p5.js/wiki/Beyond-the-canvas#creating-html-images\n- https://github.com/processing/p5.js/wiki/Getting-started-with-WebGL-in-p5#introducing-webgl-in-p5js\n- Summer of Code\n  https://github.com/processing/p5.js/wiki#google-summer-of-",
+    "readme": "# jupyterlite-p5-kernel\n\n[![Github Actions Status](https://github.com/jupyterlite/p5-kernel/workflows/Build/badge.svg)](https://github.com/jupyterlite/p5-kernel/actions/workflows/build.yml)\n[![JupyterLite](https://jupyterlite.rtfd.io/en/latest/_static/badge-launch.svg)](https://jupyterlite.github.io/p5-kernel)\n\nA p5.js kernel for JupyterLite, built on top of the [JavaScript kernel](https://github.com/jupyterlite/javascript-kernel).\n\n![image](https://user-images.githubusercontent.com/591645/135318337-8e63861c-c598-48db-8c90-2c86d3a8936b.png)\n\n## Requirements\n\n- [JupyterLite](https://github.com/jupyterlite/jupyterlite) `0.1.0b18+`\n\n## Install\n\nThis JupyterLite kernel can be installed as a federated server extension.\n\n```bash\n# Install the kernel\npip install jupyterlite-p5-kernel\n\n# Build a new JupyterLite site\njupyter lite build\n```\n\n## Uninstall\n\n```bash\npip uninstall jupyterlite-p5-kernel\n```\n\n## Contributing\n\n### Development install\n\n```bash\n# Clone the repo to your local environment\n# Change directory to the fork directory\n\n# create a new enviroment\nmamba create --name jupyterlite-p5-kernel -c conda-forge python=3.9 yarn jupyterlab\nmamba activate jupyterlite-p5-kernel\n\n# Install package in development mode\npython -m pip install -e .\n\n# Link your development version of the extension with JupyterLab\njlpm run install:extension\n\n# Rebuild the extension Typescript source after making changes\njlpm run build\n```\n\nThe extension should be linked to `PREFIX/share/jupyter/labextensions` and can be picked up by `jupyterlite`:\n\n```bash\n# Install jupyterlite\npython -m pip install jupyterlite\n\n# Build a new JupyterLite site\njupyter lite build\n\n# Serve the site\njupyter lite serve\n\n# Launch a browser to the Jupyterlite server url\npython -m webbrowser http://localhost:8000/\n```\n\n## References\n\n### p5.js\n\n- Processing > ProcessingJS > p5.js\n  https://en.wikipedia.org/wiki/Processing#p5.js\n- https://github.com/processing/p5.js\n- https://p5js.org/tutorials/\n- https://p5js.org/reference/ API docs\n- https://p5js.org/examples/\n  - https://p5js.org/examples/Angles-And-Motion-Sine-Cosine/\n  - https://p5js.org/examples/Animation-And-Variables-Animation-With-Events/\n- https://p5js.org/examples/Classes-And-Objects-Snowflakes/\n- https://github.com/processing/p5.js/wiki/Beyond-the-canvas#creating-html-images\n- https://github.com/processing/p5.js/wiki/Getting-started-with-WebGL-in-p5#introducing-webgl-in-p5js\n- Summer of Code\n  https://github.com/processing/p5.js/wiki#google-summer-of-",
     "security_policy": null
   },
   "jupyterlite/pyodide-kernel": {
-    "head": "f62fdbbc4f0795ccc9a8005048bfd36c9ff628aa",
+    "head": "0d00affb893d1c4dcbd110ee9eab5fadddad2de6",
     "last_commit": "2026-12-09",
     "n_files": 123,
     "file_types": {

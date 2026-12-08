@@ -4230,6 +4230,7 @@
           "last_published": "2026-11-25",
           "latest_published": "2026-11-25",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         }
       ],
@@ -4439,6 +4440,7 @@
           "last_published": "2026-10-02",
           "latest_published": "2026-10-02",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         }
       ],
@@ -4675,6 +4677,7 @@
           "last_published": "2026-11-17",
           "latest_published": "2026-11-17",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -4686,6 +4689,7 @@
           "last_published": "2026-11-17",
           "latest_published": "2026-11-17",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -4697,6 +4701,7 @@
           "last_published": "2026-11-17",
           "latest_published": "2026-11-17",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -4708,6 +4713,7 @@
           "last_published": "2026-11-17",
           "latest_published": "2026-11-17",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -4719,6 +4725,7 @@
           "last_published": "2026-11-17",
           "latest_published": "2026-11-17",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -4730,6 +4737,7 @@
           "last_published": "2026-11-17",
           "latest_published": "2026-11-17",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -4741,6 +4749,7 @@
           "last_published": "2026-11-17",
           "latest_published": "2026-11-17",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -4752,6 +4761,7 @@
           "last_published": "2026-11-17",
           "latest_published": "2026-11-17",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -4763,6 +4773,7 @@
           "last_published": "2026-11-17",
           "latest_published": "2026-11-17",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -4774,6 +4785,7 @@
           "last_published": "2026-11-17",
           "latest_published": "2026-11-17",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -4785,6 +4797,7 @@
           "last_published": "2026-11-17",
           "latest_published": "2026-11-17",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -4796,6 +4809,7 @@
           "last_published": "2026-11-17",
           "latest_published": "2026-11-17",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -4807,6 +4821,7 @@
           "last_published": "2026-11-17",
           "latest_published": "2026-11-17",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -4818,6 +4833,7 @@
           "last_published": "2026-11-17",
           "latest_published": "2026-11-17",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -4829,6 +4845,7 @@
           "last_published": "2026-11-17",
           "latest_published": "2026-11-17",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         }
       ],
@@ -4904,6 +4921,7 @@
           "last_published": "2026-11-24",
           "latest_published": "2026-11-24",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -4915,6 +4933,7 @@
           "last_published": "2026-12-01",
           "latest_published": "2026-12-01",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -4926,6 +4945,7 @@
           "last_published": "2026-12-01",
           "latest_published": "2026-12-01",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -4937,6 +4957,7 @@
           "last_published": "2026-11-24",
           "latest_published": "2026-11-24",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -4948,6 +4969,7 @@
           "last_published": "2026-11-24",
           "latest_published": "2026-11-24",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -4959,6 +4981,7 @@
           "last_published": "2026-12-01",
           "latest_published": "2026-12-01",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -4970,6 +4993,7 @@
           "last_published": "2026-12-01",
           "latest_published": "2026-12-01",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -4981,6 +5005,7 @@
           "last_published": "2026-12-01",
           "latest_published": "2026-12-01",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -4992,6 +5017,7 @@
           "last_published": "2026-12-01",
           "latest_published": "2026-12-01",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -5003,6 +5029,7 @@
           "last_published": "2026-12-01",
           "latest_published": "2026-12-01",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -5014,6 +5041,7 @@
           "last_published": "2026-11-24",
           "latest_published": "2026-11-24",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -5025,6 +5053,7 @@
           "last_published": "2026-11-24",
           "latest_published": "2026-11-24",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -5036,6 +5065,7 @@
           "last_published": "2026-12-01",
           "latest_published": "2026-12-01",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -5047,6 +5077,7 @@
           "last_published": "2026-12-01",
           "latest_published": "2026-12-01",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -5058,6 +5089,7 @@
           "last_published": "2026-11-24",
           "latest_published": "2026-11-24",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -5069,6 +5101,7 @@
           "last_published": "2026-11-24",
           "latest_published": "2026-11-24",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -5080,6 +5113,7 @@
           "last_published": "2026-11-24",
           "latest_published": "2026-11-24",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -5106,6 +5140,7 @@
           "last_published": "2026-12-01",
           "latest_published": "2026-12-01",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -5117,6 +5152,7 @@
           "last_published": "2026-11-24",
           "latest_published": "2026-11-24",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -5128,6 +5164,7 @@
           "last_published": "2026-11-24",
           "latest_published": "2026-11-24",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -5139,6 +5176,7 @@
           "last_published": "2026-11-24",
           "latest_published": "2026-11-24",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -5150,6 +5188,7 @@
           "last_published": "2026-11-24",
           "latest_published": "2026-11-24",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -5161,6 +5200,7 @@
           "last_published": "2026-12-01",
           "latest_published": "2026-12-01",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -5172,6 +5212,7 @@
           "last_published": "2026-12-01",
           "latest_published": "2026-12-01",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -5183,6 +5224,7 @@
           "last_published": "2026-11-24",
           "latest_published": "2026-11-24",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -5194,6 +5236,7 @@
           "last_published": "2026-11-24",
           "latest_published": "2026-11-24",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -5205,6 +5248,7 @@
           "last_published": "2026-11-24",
           "latest_published": "2026-11-24",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -5216,6 +5260,7 @@
           "last_published": "2026-11-24",
           "latest_published": "2026-11-24",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -5227,6 +5272,7 @@
           "last_published": "2026-11-24",
           "latest_published": "2026-11-24",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -5238,6 +5284,7 @@
           "last_published": "2026-12-01",
           "latest_published": "2026-12-01",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -5249,6 +5296,7 @@
           "last_published": "2026-11-24",
           "latest_published": "2026-11-24",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -5260,6 +5308,7 @@
           "last_published": "2026-11-24",
           "latest_published": "2026-11-24",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -5271,6 +5320,7 @@
           "last_published": "2026-12-01",
           "latest_published": "2026-12-01",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -5282,6 +5332,7 @@
           "last_published": "2026-11-24",
           "latest_published": "2026-11-24",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -5293,6 +5344,7 @@
           "last_published": "2026-11-24",
           "latest_published": "2026-11-24",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -5304,6 +5356,7 @@
           "last_published": "2026-11-24",
           "latest_published": "2026-11-24",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         }
       ],
@@ -5627,6 +5680,7 @@
           "last_published": "2025-01-28",
           "latest_published": "2025-01-28",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         },
         {
@@ -5638,6 +5692,7 @@
           "last_published": "2025-01-28",
           "latest_published": "2025-01-28",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         },
         {
@@ -5649,6 +5704,7 @@
           "last_published": "2025-01-28",
           "latest_published": "2025-01-28",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         },
         {
@@ -5660,6 +5716,7 @@
           "last_published": "2025-01-28",
           "latest_published": "2025-01-28",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         }
       ],
@@ -6545,6 +6602,7 @@
           "last_published": "2026-11-16",
           "latest_published": "2026-11-16",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         }
       ],
@@ -6633,6 +6691,7 @@
           "last_published": "2025-05-16",
           "latest_published": "2025-05-16",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         }
       ],
@@ -7173,6 +7232,7 @@
           "last_published": "2026-11-02",
           "latest_published": "2026-11-02",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         }
       ],
@@ -8369,6 +8429,7 @@
           "last_published": "2024-12-17",
           "latest_published": "2024-12-17",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         }
       ],
@@ -8473,6 +8534,7 @@
           "last_published": "2025-06-13",
           "latest_published": "2025-06-13",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         }
       ],
@@ -8586,6 +8648,7 @@
           "last_published": "2026-08-18",
           "latest_published": "2026-08-18",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         },
         {
@@ -8597,6 +8660,7 @@
           "last_published": "2026-08-18",
           "latest_published": "2026-08-18",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         },
         {
@@ -8608,6 +8672,7 @@
           "last_published": "2026-08-18",
           "latest_published": "2026-08-18",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         },
         {
@@ -8619,6 +8684,7 @@
           "last_published": "2026-08-18",
           "latest_published": "2026-08-18",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         },
         {
@@ -8630,6 +8696,7 @@
           "last_published": "2026-08-18",
           "latest_published": "2026-08-18",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         },
         {
@@ -8641,6 +8708,7 @@
           "last_published": "2024-08-22",
           "latest_published": "2024-08-22",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         },
         {
@@ -8652,6 +8720,7 @@
           "last_published": "2026-08-18",
           "latest_published": "2026-08-18",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         }
       ],
@@ -8740,6 +8809,7 @@
           "last_published": "2026-02-27",
           "latest_published": "2026-02-27",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         }
       ],
@@ -8811,6 +8881,7 @@
           "last_published": "2019-07-12",
           "latest_published": "2019-07-12",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         },
         {
@@ -8903,6 +8974,7 @@
           "last_published": "2023-02-20",
           "latest_published": "2023-02-20",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         }
       ],
@@ -12233,18 +12305,18 @@
       "max_downloads_last_month": 0,
       "top_package_dependents": 0,
       "content": {
-        "commit": "66623fc00697b9a521b2bb00b11a3fe85250c952",
-        "last_commit": "2026-12-01",
-        "n_files": 331,
+        "commit": "7f2a0c3f8a3b9d6f6f0dad099bdf25c0e2738f11",
+        "last_commit": "2026-12-09",
+        "n_files": 335,
         "file_types": {
           "media": 240,
           "config": 12,
           "other": 5,
           "docs": 13,
-          "web": 51,
-          "code": 10
+          "web": 54,
+          "code": 11
         },
-        "prose_ratio": 0.968,
+        "prose_ratio": 0.965,
         "workflows": {
           "count": 1,
           "triggers": [
@@ -13252,6 +13324,7 @@
           "last_published": "2026-02-10",
           "latest_published": "2026-02-10",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -13263,6 +13336,7 @@
           "last_published": "2026-02-10",
           "latest_published": "2026-02-10",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         }
       ],
@@ -13358,6 +13432,7 @@
           "last_published": "2024-04-04",
           "latest_published": "2024-04-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": false
         }
       ],
@@ -13444,6 +13519,7 @@
           "last_published": "2024-03-26",
           "latest_published": "2024-03-26",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         },
         {
@@ -13455,6 +13531,7 @@
           "last_published": "2026-09-30",
           "latest_published": "2026-09-30",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         }
       ],
@@ -13715,7 +13792,7 @@
       "description": "Jupyter Interactive Notebook",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "failure",
+      "ci": "pending",
       "packages": [
         {
           "system": "PYPI",
@@ -13741,6 +13818,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -13752,6 +13830,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -13763,6 +13842,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -13774,6 +13854,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -13785,6 +13866,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -13796,6 +13878,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -13807,6 +13890,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -13818,6 +13902,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -13829,6 +13914,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -13840,6 +13926,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -13851,6 +13938,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -13862,6 +13950,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         }
       ],
@@ -13872,8 +13961,8 @@
       "max_downloads_last_month": 29620253,
       "top_package_dependents": 3038,
       "content": {
-        "commit": "191362af889b6b532547d5a90c0945244ed1b015",
-        "last_commit": "2026-12-08",
+        "commit": "36ba494220be97415778c0c5dc4b2a45c543aed8",
+        "last_commit": "2026-12-09",
         "n_files": 387,
         "file_types": {
           "config": 88,
@@ -14339,8 +14428,8 @@
       "max_downloads_last_month": 0,
       "top_package_dependents": 0,
       "content": {
-        "commit": "17498f407aec949fc36b8d70a7b8c8ad5ac17950",
-        "last_commit": "2026-12-08",
+        "commit": "7fcf44287541cf31406a954455ccafaaa28c2f00",
+        "last_commit": "2026-12-09",
         "n_files": 73,
         "file_types": {
           "config": 17,
@@ -18207,6 +18296,7 @@
           "last_published": "2025-09-09",
           "latest_published": "2025-09-09",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         },
         {
@@ -18233,6 +18323,7 @@
           "last_published": "2025-09-08",
           "latest_published": "2025-09-08",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         }
       ],
@@ -18403,6 +18494,7 @@
           "last_published": "2026-10-31",
           "latest_published": "2026-10-31",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         }
       ],
@@ -19196,6 +19288,7 @@
           "last_published": "2026-11-11",
           "latest_published": "2026-11-11",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -19296,6 +19389,7 @@
           "last_published": "2023-07-19",
           "latest_published": "2023-07-19",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         }
       ],
@@ -20018,8 +20112,8 @@
           "reason": "registry links to this repo",
           "downloads_last_month": 32285,
           "dependents": 6,
-          "last_published": "2026-12-08",
-          "latest_published": "2026-12-08",
+          "last_published": "2026-11-09",
+          "latest_published": "2026-11-09",
           "archived": false,
           "attested": false,
           "requires_python": ">=3.10",
@@ -20833,8 +20927,8 @@
           "reason": "registry links to this repo",
           "downloads_last_month": 51989,
           "dependents": 18,
-          "last_published": "2026-12-08",
-          "latest_published": "2026-12-08",
+          "last_published": "2026-11-09",
+          "latest_published": "2026-11-09",
           "archived": false,
           "attested": true,
           "requires_python": ">=3.10",
@@ -22163,6 +22257,7 @@
           "last_published": "2026-11-27",
           "latest_published": "2026-11-27",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         }
       ],
@@ -22693,7 +22788,7 @@
       "description": "An open source extension that connects AI agents to computational notebooks in JupyterLab.",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "success",
+      "ci": null,
       "packages": [
         {
           "system": "PYPI",
@@ -22733,8 +22828,8 @@
       "max_downloads_last_month": 75688,
       "top_package_dependents": 9,
       "content": {
-        "commit": "eedaf0eae9b1281639ba411a046e5bc86ab4ad61",
-        "last_commit": "2026-12-08",
+        "commit": "a6972d58b6d9edf9aab02babee8c24be13272898",
+        "last_commit": "2026-12-09",
         "n_files": 210,
         "file_types": {
           "other": 22,
@@ -22841,6 +22936,7 @@
           "last_published": "2026-11-23",
           "latest_published": "2026-11-23",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -22852,6 +22948,7 @@
           "last_published": "2026-11-23",
           "latest_published": "2026-11-23",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         }
       ],
@@ -22940,6 +23037,7 @@
           "last_published": "2026-11-27",
           "latest_published": "2026-11-27",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         }
       ],
@@ -22950,8 +23048,8 @@
       "max_downloads_last_month": 21833796,
       "top_package_dependents": 3958,
       "content": {
-        "commit": "3424ceb5f1060cd78e6dedca3cb8c537f37a8376",
-        "last_commit": "2026-11-28",
+        "commit": "707c58abf93ff2b3f27bd91547e128050a08c5e8",
+        "last_commit": "2026-12-09",
         "n_files": 66,
         "file_types": {
           "config": 19,
@@ -23041,6 +23139,7 @@
           "last_published": "2026-11-27",
           "latest_published": "2026-11-27",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23052,6 +23151,7 @@
           "last_published": "2026-11-27",
           "latest_published": "2026-11-27",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23063,6 +23163,7 @@
           "last_published": "2026-11-27",
           "latest_published": "2026-11-27",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         }
       ],
@@ -23203,6 +23304,7 @@
           "last_published": "2026-11-16",
           "latest_published": "2026-09-20",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23214,6 +23316,7 @@
           "last_published": "2026-11-16",
           "latest_published": "2026-09-20",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23225,6 +23328,7 @@
           "last_published": "2026-11-16",
           "latest_published": "2026-09-20",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23236,6 +23340,7 @@
           "last_published": "2026-11-16",
           "latest_published": "2026-09-20",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23247,6 +23352,7 @@
           "last_published": "2026-11-16",
           "latest_published": "2026-09-20",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         }
       ],
@@ -23328,6 +23434,7 @@
           "last_published": "2024-08-26",
           "latest_published": "2023-08-01",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         },
         {
@@ -23369,6 +23476,7 @@
           "last_published": "2023-08-01",
           "latest_published": "2023-08-01",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         },
         {
@@ -23380,6 +23488,7 @@
           "last_published": "2023-08-01",
           "latest_published": "2023-08-01",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         },
         {
@@ -23406,6 +23515,7 @@
           "last_published": "2023-08-01",
           "latest_published": "2023-08-01",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         },
         {
@@ -23417,6 +23527,7 @@
           "last_published": "2023-08-01",
           "latest_published": "2023-08-01",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         },
         {
@@ -23606,7 +23717,7 @@
       "description": "JupyterLab computational environment.",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "success",
+      "ci": "pending",
       "packages": [
         {
           "system": "PYPI",
@@ -23632,6 +23743,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23643,6 +23755,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23654,6 +23767,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23665,6 +23779,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23676,6 +23791,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23687,6 +23803,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23698,6 +23815,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23709,6 +23827,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23720,6 +23839,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23731,6 +23851,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23742,6 +23863,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23753,6 +23875,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23764,6 +23887,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23775,6 +23899,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23786,6 +23911,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23797,6 +23923,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23808,6 +23935,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23819,6 +23947,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23830,6 +23959,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23841,6 +23971,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23852,6 +23983,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23863,6 +23995,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23874,6 +24007,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23885,6 +24019,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23896,6 +24031,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23907,6 +24043,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23918,6 +24055,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23929,6 +24067,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23940,6 +24079,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23951,6 +24091,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23962,6 +24103,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23973,6 +24115,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23984,6 +24127,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -23995,6 +24139,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24006,6 +24151,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24017,6 +24163,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24028,6 +24175,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24039,6 +24187,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24050,6 +24199,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24061,6 +24211,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24072,6 +24223,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24083,6 +24235,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24094,6 +24247,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24105,6 +24259,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24116,6 +24271,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24127,6 +24283,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24138,6 +24295,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24149,6 +24307,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24160,6 +24319,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24171,6 +24331,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24182,6 +24343,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24193,6 +24355,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24204,6 +24367,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24215,6 +24379,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24226,6 +24391,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24237,6 +24403,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24248,6 +24415,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24259,6 +24427,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24270,6 +24439,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24281,6 +24451,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24292,6 +24463,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24303,6 +24475,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24314,6 +24487,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24325,6 +24499,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24336,6 +24511,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24347,6 +24523,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24358,6 +24535,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24369,6 +24547,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24380,6 +24559,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24391,6 +24571,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24402,6 +24583,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24413,6 +24595,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24424,6 +24607,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24435,6 +24619,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24446,6 +24631,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24457,6 +24643,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24468,6 +24655,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24479,6 +24667,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24490,6 +24679,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24501,6 +24691,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24512,6 +24703,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24523,6 +24715,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24534,6 +24727,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24545,6 +24739,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24556,6 +24751,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24567,6 +24763,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24578,6 +24775,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24589,6 +24787,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24600,6 +24799,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24611,6 +24811,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24622,6 +24823,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24633,6 +24835,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24644,6 +24847,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24655,6 +24859,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24666,6 +24871,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24677,6 +24883,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24688,6 +24895,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24699,6 +24907,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24710,6 +24919,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24721,6 +24931,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24732,6 +24943,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24743,6 +24955,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24754,6 +24967,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24765,6 +24979,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24776,6 +24991,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24787,6 +25003,7 @@
           "last_published": "2026-12-03",
           "latest_published": "2026-12-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -24798,6 +25015,7 @@
           "last_published": "2017-03-13",
           "latest_published": "2017-03-13",
           "attested": false,
+          "deprecated": true,
           "trusted_publishing": false
         }
       ],
@@ -24808,8 +25026,8 @@
       "max_downloads_last_month": 32372093,
       "top_package_dependents": 3937,
       "content": {
-        "commit": "69fe073de375658902f343bcfdf7528a234aff61",
-        "last_commit": "2026-12-08",
+        "commit": "8921a232c36f0796929891e093838373cc1ec2df",
+        "last_commit": "2026-12-09",
         "n_files": 3157,
         "file_types": {
           "config": 607,
@@ -24913,6 +25131,7 @@
           "last_published": "2020-05-01",
           "latest_published": "2020-05-01",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         },
         {
@@ -24924,6 +25143,7 @@
           "last_published": "2019-07-03",
           "latest_published": "2019-07-03",
           "attested": false,
+          "deprecated": true,
           "trusted_publishing": false
         }
       ],
@@ -25147,6 +25367,7 @@
           "last_published": "2026-10-07",
           "latest_published": "2026-10-07",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         }
       ],
@@ -25242,6 +25463,7 @@
           "last_published": "2023-08-02",
           "latest_published": "2023-08-02",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         }
       ],
@@ -25317,6 +25539,7 @@
           "last_published": "2023-03-08",
           "latest_published": "2023-03-08",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         },
         {
@@ -25418,6 +25641,7 @@
           "last_published": "2025-12-17",
           "latest_published": "2025-12-17",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         }
       ],
@@ -25709,6 +25933,7 @@
           "last_published": "2022-04-14",
           "latest_published": "2022-04-14",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         }
       ],
@@ -25789,7 +26014,7 @@
           "last_published": "2026-12-08",
           "latest_published": "2026-12-08",
           "archived": false,
-          "attested": true,
+          "attested": false,
           "requires_python": ">=3.10",
           "repo_requires_python": ">=3.10",
           "oldest_python": "3.10",
@@ -26425,6 +26650,7 @@
           "last_published": "2026-07-03",
           "latest_published": "2026-07-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -26436,6 +26662,7 @@
           "last_published": "2026-07-03",
           "latest_published": "2026-07-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -26447,6 +26674,7 @@
           "last_published": "2026-07-03",
           "latest_published": "2026-07-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -26458,6 +26686,7 @@
           "last_published": "2026-07-03",
           "latest_published": "2026-07-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -26469,6 +26698,7 @@
           "last_published": "2026-07-03",
           "latest_published": "2026-07-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -26480,6 +26710,7 @@
           "last_published": "2026-07-03",
           "latest_published": "2026-07-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -26491,6 +26722,7 @@
           "last_published": "2026-07-03",
           "latest_published": "2026-07-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -26502,6 +26734,7 @@
           "last_published": "2026-07-03",
           "latest_published": "2026-07-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -26513,6 +26746,7 @@
           "last_published": "2026-07-03",
           "latest_published": "2026-07-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -26524,6 +26758,7 @@
           "last_published": "2026-07-03",
           "latest_published": "2026-07-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -26535,6 +26770,7 @@
           "last_published": "2026-07-03",
           "latest_published": "2026-07-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -26546,6 +26782,7 @@
           "last_published": "2026-11-26",
           "latest_published": "2026-11-26",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -26557,6 +26794,7 @@
           "last_published": "2026-07-03",
           "latest_published": "2026-07-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -26568,6 +26806,7 @@
           "last_published": "2026-07-03",
           "latest_published": "2026-07-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -26579,6 +26818,7 @@
           "last_published": "2026-11-26",
           "latest_published": "2026-11-26",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -26590,6 +26830,7 @@
           "last_published": "2026-11-26",
           "latest_published": "2026-11-26",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -26601,6 +26842,7 @@
           "last_published": "2026-11-26",
           "latest_published": "2026-11-26",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -26612,6 +26854,7 @@
           "last_published": "2025-11-13",
           "latest_published": "2025-11-13",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": false
         }
       ],
@@ -26850,6 +27093,7 @@
           "last_published": "2026-05-06",
           "latest_published": "2026-05-06",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         }
       ],
@@ -26926,6 +27170,7 @@
           "last_published": "2021-09-16",
           "latest_published": "2021-09-16",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         }
       ],
@@ -27270,6 +27515,7 @@
           "last_published": "2026-07-03",
           "latest_published": "2026-07-03",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -27509,6 +27755,7 @@
           "last_published": "2026-11-19",
           "latest_published": "2026-11-19",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         }
       ],
@@ -27639,6 +27886,7 @@
           "last_published": "2025-11-26",
           "latest_published": "2025-11-26",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -27726,6 +27974,7 @@
           "last_published": "2026-07-14",
           "latest_published": "2024-03-26",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": false
         },
         {
@@ -27752,6 +28001,7 @@
           "last_published": "2026-07-14",
           "latest_published": "2024-03-26",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": false
         }
       ],
@@ -27841,6 +28091,7 @@
           "last_published": "2022-04-23",
           "latest_published": "2022-04-23",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         }
       ],
@@ -27927,6 +28178,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -27938,6 +28190,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -27949,6 +28202,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -27960,6 +28214,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": true,
           "trusted_publishing": true
         },
         {
@@ -27971,6 +28226,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -27982,6 +28238,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -28008,6 +28265,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -28019,6 +28277,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -28030,6 +28289,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -28041,6 +28301,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -28052,6 +28313,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -28063,6 +28325,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -28074,6 +28337,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -28085,6 +28349,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -28096,6 +28361,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -28107,6 +28373,7 @@
           "last_published": "2026-12-04",
           "latest_published": "2026-12-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         }
       ],
@@ -28327,6 +28594,7 @@
           "last_published": "2026-09-15",
           "latest_published": "2026-09-15",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         }
       ],
@@ -28419,6 +28687,7 @@
           "last_published": "2026-03-09",
           "latest_published": "2025-12-02",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -28430,6 +28699,7 @@
           "last_published": "2026-03-09",
           "latest_published": "2025-12-02",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         }
       ],
@@ -28440,13 +28710,13 @@
       "max_downloads_last_month": 1458,
       "top_package_dependents": 1,
       "content": {
-        "commit": "f74f267d8ea18693ae311a96bb6df50b027dc323",
-        "last_commit": "2026-03-09",
-        "n_files": 56,
+        "commit": "3f41fdfab3bf1fe689bad3e481b5b2dc81b487c9",
+        "last_commit": "2026-12-09",
+        "n_files": 55,
         "file_types": {
           "other": 5,
           "code": 13,
-          "config": 20,
+          "config": 19,
           "docs": 3,
           "notebook": 8,
           "web": 6,
@@ -28454,10 +28724,9 @@
         },
         "prose_ratio": 0.581,
         "workflows": {
-          "count": 6,
+          "count": 5,
           "triggers": [
             "pull_request",
-            "pull_request_target",
             "push",
             "workflow_dispatch"
           ],
@@ -28470,11 +28739,8 @@
             "jupyter_releaser",
             "website"
           ],
-          "pull_request_target": {
-            ".github/workflows/rtd-preview.yml": false
-          },
-          "tested_python": "3.11",
-          "disabled": []
+          "pull_request_target": {},
+          "tested_python": "3.11"
         }
       },
       "used_by": {
@@ -28523,6 +28789,7 @@
           "last_published": "2026-12-08",
           "latest_published": "2026-12-08",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -28534,6 +28801,7 @@
           "last_published": "2026-12-08",
           "latest_published": "2026-12-08",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         }
       ],
@@ -28544,7 +28812,7 @@
       "max_downloads_last_month": 58316,
       "top_package_dependents": 8,
       "content": {
-        "commit": "f62fdbbc4f0795ccc9a8005048bfd36c9ff628aa",
+        "commit": "0d00affb893d1c4dcbd110ee9eab5fadddad2de6",
         "last_commit": "2026-12-09",
         "n_files": 123,
         "file_types": {
@@ -28745,6 +29013,7 @@
           "last_published": "2026-11-20",
           "latest_published": "2026-11-20",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         }
       ],
@@ -28888,6 +29157,7 @@
           "last_published": "2026-12-08",
           "latest_published": "2026-12-08",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -28899,6 +29169,7 @@
           "last_published": "2026-12-08",
           "latest_published": "2026-12-08",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -28910,6 +29181,7 @@
           "last_published": "2026-12-08",
           "latest_published": "2026-12-08",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         }
       ],
@@ -29427,6 +29699,7 @@
           "last_published": "2026-09-04",
           "latest_published": "2026-09-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -29438,6 +29711,7 @@
           "last_published": "2026-09-04",
           "latest_published": "2026-09-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -29449,6 +29723,7 @@
           "last_published": "2026-09-04",
           "latest_published": "2026-09-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         },
         {
@@ -29460,6 +29735,7 @@
           "last_published": "2026-09-04",
           "latest_published": "2026-09-04",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": true
         }
       ],
@@ -29657,6 +29933,7 @@
           "last_published": "2024-02-06",
           "latest_published": "2024-02-06",
           "attested": true,
+          "deprecated": false,
           "trusted_publishing": false
         }
       ],
@@ -30016,6 +30293,7 @@
           "last_published": "2023-08-22",
           "latest_published": "2023-08-22",
           "attested": false,
+          "deprecated": false,
           "trusted_publishing": false
         }
       ],
@@ -30573,6 +30851,210 @@
       ]
     },
     {
+      "full_name": "jupyter/jupyter-js-cells",
+      "owner": "Jupyter Frontends",
+      "packages": [
+        {
+          "system": "NPM",
+          "name": "jupyter-js-cells",
+          "downloads_last_month": 70,
+          "dependents": 2,
+          "last_published": "2016-02-04",
+          "latest_published": "2016-02-04",
+          "attested": false,
+          "deprecated": true,
+          "trusted_publishing": false
+        }
+      ]
+    },
+    {
+      "full_name": "jupyter/jupyter-js-docmanager",
+      "owner": "Jupyter Frontends",
+      "packages": [
+        {
+          "system": "NPM",
+          "name": "jupyter-js-docmanager",
+          "downloads_last_month": 59,
+          "dependents": 1,
+          "last_published": "2016-03-10",
+          "latest_published": "2016-03-10",
+          "attested": false,
+          "deprecated": true,
+          "trusted_publishing": false
+        }
+      ]
+    },
+    {
+      "full_name": "jupyter/jupyter-js-domutils",
+      "owner": "Jupyter Frontends",
+      "packages": [
+        {
+          "system": "NPM",
+          "name": "jupyter-js-domutils",
+          "downloads_last_month": 51,
+          "dependents": 2,
+          "last_published": "2016-03-10",
+          "latest_published": "2016-03-10",
+          "attested": false,
+          "deprecated": true,
+          "trusted_publishing": false
+        }
+      ]
+    },
+    {
+      "full_name": "jupyter/jupyter-js-editor",
+      "owner": "Jupyter Frontends",
+      "packages": [
+        {
+          "system": "NPM",
+          "name": "jupyter-js-editor",
+          "downloads_last_month": 98,
+          "dependents": 4,
+          "last_published": "2016-03-10",
+          "latest_published": "2016-03-10",
+          "attested": false,
+          "deprecated": true,
+          "trusted_publishing": false
+        }
+      ]
+    },
+    {
+      "full_name": "jupyter/jupyter-js-filebrowser",
+      "owner": "Jupyter Frontends",
+      "packages": [
+        {
+          "system": "NPM",
+          "name": "jupyter-js-filebrowser",
+          "downloads_last_month": 273,
+          "dependents": 1,
+          "last_published": "2016-03-10",
+          "latest_published": "2016-03-10",
+          "attested": false,
+          "deprecated": true,
+          "trusted_publishing": false
+        }
+      ]
+    },
+    {
+      "full_name": "jupyter/jupyter-js-input-area",
+      "owner": "Jupyter Frontends",
+      "packages": [
+        {
+          "system": "NPM",
+          "name": "jupyter-js-input-area",
+          "downloads_last_month": 56,
+          "dependents": 3,
+          "last_published": "2016-02-04",
+          "latest_published": "2016-02-04",
+          "attested": false,
+          "deprecated": true,
+          "trusted_publishing": false
+        }
+      ]
+    },
+    {
+      "full_name": "jupyter/jupyter-js-notebook",
+      "owner": "Jupyter Frontends",
+      "packages": [
+        {
+          "system": "NPM",
+          "name": "jupyter-js-notebook",
+          "downloads_last_month": 498,
+          "dependents": 2,
+          "last_published": "2016-06-03",
+          "latest_published": "2016-06-03",
+          "attested": false,
+          "deprecated": true,
+          "trusted_publishing": false
+        }
+      ]
+    },
+    {
+      "full_name": "jupyter/jupyter-js-output-area",
+      "owner": "Jupyter Frontends",
+      "packages": [
+        {
+          "system": "NPM",
+          "name": "jupyter-js-output-area",
+          "downloads_last_month": 182,
+          "dependents": 3,
+          "last_published": "2016-02-04",
+          "latest_published": "2016-02-04",
+          "attested": false,
+          "deprecated": true,
+          "trusted_publishing": false
+        }
+      ]
+    },
+    {
+      "full_name": "jupyter/jupyter-js-plugins",
+      "owner": "Jupyter Frontends",
+      "packages": [
+        {
+          "system": "NPM",
+          "name": "jupyter-js-plugins",
+          "downloads_last_month": 131,
+          "dependents": 0,
+          "last_published": "2016-06-02",
+          "latest_published": "2016-06-02",
+          "attested": false,
+          "deprecated": true,
+          "trusted_publishing": false
+        }
+      ]
+    },
+    {
+      "full_name": "jupyter/jupyter-js-terminal",
+      "owner": "Jupyter Frontends",
+      "packages": [
+        {
+          "system": "NPM",
+          "name": "jupyter-js-terminal",
+          "downloads_last_month": 177,
+          "dependents": 1,
+          "last_published": "2016-03-10",
+          "latest_published": "2016-03-10",
+          "attested": false,
+          "deprecated": true,
+          "trusted_publishing": false
+        }
+      ]
+    },
+    {
+      "full_name": "jupyter/jupyter-js-ui",
+      "owner": "Jupyter Frontends",
+      "packages": [
+        {
+          "system": "NPM",
+          "name": "jupyter-js-ui",
+          "downloads_last_month": 364,
+          "dependents": 3,
+          "last_published": "2016-06-02",
+          "latest_published": "2016-06-02",
+          "attested": false,
+          "deprecated": true,
+          "trusted_publishing": false
+        }
+      ]
+    },
+    {
+      "full_name": "jupyter/jupyter-js-utils",
+      "owner": "Jupyter Frontends",
+      "packages": [
+        {
+          "system": "NPM",
+          "name": "jupyter-js-utils",
+          "downloads_last_month": 628,
+          "dependents": 10,
+          "last_published": "2016-04-12",
+          "latest_published": "2016-04-12",
+          "attested": false,
+          "deprecated": false,
+          "trusted_publishing": false
+        }
+      ]
+    },
+    {
       "full_name": "jupyter/tmpnb",
       "owner": "JupyterHub and Binder",
       "packages": [
@@ -30593,6 +31075,23 @@
       ]
     },
     {
+      "full_name": "jupyter-book/myst-spec",
+      "owner": "Jupyter Book",
+      "packages": [
+        {
+          "system": "NPM",
+          "name": "myst-spec",
+          "downloads_last_month": 140526,
+          "dependents": 105,
+          "last_published": "2026-11-24",
+          "latest_published": "2026-11-24",
+          "attested": true,
+          "deprecated": false,
+          "trusted_publishing": true
+        }
+      ]
+    },
+    {
       "full_name": "jupyterhub/alabaster-jupyterhub",
       "owner": "JupyterHub and Binder",
       "packages": [
@@ -30609,6 +31108,23 @@
           "repo_requires_python": null,
           "oldest_python": null,
           "repo_oldest_python": null
+        }
+      ]
+    },
+    {
+      "full_name": "jupyterhub/jupyterlab-hub",
+      "owner": "JupyterHub and Binder",
+      "packages": [
+        {
+          "system": "NPM",
+          "name": "jupyterlab-hub",
+          "downloads_last_month": 45,
+          "dependents": 0,
+          "last_published": "2017-06-16",
+          "latest_published": "2017-06-16",
+          "attested": false,
+          "deprecated": false,
+          "trusted_publishing": false
         }
       ]
     },
