@@ -758,6 +758,7 @@ def npm_packages(repo: dict) -> list[dict]:
             # data from before step 3 recorded it: trusted publishing from a public repo adds provenance
             "attested": p.get("attested", p.get("trusted_publishing")),
             "trusted_publishing": p.get("trusted_publishing"),
+            "deprecated": p.get("deprecated", False),
         }
         for p in repo["packages"]
         if p["system"] == "NPM"

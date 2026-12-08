@@ -72,9 +72,12 @@ def policy_coverage(names: list[str], scan: dict) -> dict:
 
 
 def attestation_count(repos: list[dict], system: str) -> dict:
-    """The topic's history counts repos; this counts packages, leaving out the archived ones."""
+    """The topic's history counts repos; this counts packages, leaving out the archived and deprecated ones."""
     packages = [
-        p for repo in repos for p in repo.get("packages", []) if p["system"] == system and not p.get("archived")
+        p
+        for repo in repos
+        for p in repo.get("packages", [])
+        if p["system"] == system and not (p.get("archived") or p.get("deprecated"))
     ]
     # before step 3 recorded npm's: trusted publishing from a public repo adds provenance
     attested = sum(bool(p.get("attested", p.get("trusted_publishing"))) for p in packages)
