@@ -9005,8 +9005,8 @@
     "security_policy": null
   },
   "jupyter/notebook": {
-    "head": "1fab26550e1cb59f30e16876c0dc9c3003af5eeb",
-    "last_commit": "2026-12-04",
+    "head": "191362af889b6b532547d5a90c0945244ed1b015",
+    "last_commit": "2026-12-08",
     "n_files": 387,
     "file_types": {
       "config": 88,
@@ -9149,9 +9149,8 @@
       "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
       "dessant/lock-threads@89ae32b08ed1a541efecbab17912962a5e38981c",
       "github/codeql-action@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea",
-      "jupyter-server/jupyter_releaser@ae340ad3f2f83e1a2f50b988050bf453b932e69a",
-      "jupyterlab/maintainer-tools@21b1cac622018fd37ec13a1c8081da814e10d94e",
-      "jupyterlab/maintainer-tools@b9d5c28489f8b460cef48868f303b97c20f8fe1b",
+      "jupyter-server/jupyter_releaser@775577b212f5ee64df550745ae3d80a2d2691379",
+      "jupyterlab/maintainer-tools@671111fac0b243881046be79ceaec7f7072f7089",
       "re-actors/alls-green@b5b5b37504aa4183270bd3d855c52a67f212be35",
       "toshimaru/auto-author-assign@415448809ea5ba0e171b251632720b009df3d8d6"
     ],
@@ -9451,11 +9450,11 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "1f2145b3c18a70d1d403b4725d94e464acdc4b58",
-    "last_commit": "2026-12-07",
-    "n_files": 70,
+    "head": "26f8cb4c256737f8d1094f48db826cce64074cb5",
+    "last_commit": "2026-12-08",
+    "n_files": 73,
     "file_types": {
-      "config": 14,
+      "config": 17,
       "other": 2,
       "docs": 15,
       "web": 2,
@@ -9472,7 +9471,7 @@
       }
     ],
     "workflows": {
-      "count": 2,
+      "count": 3,
       "triggers": [
         "pull_request",
         "push",
@@ -9488,16 +9487,23 @@
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
-      "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0"
+      "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+      "zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1"
     ],
     "images": [],
     "build_requires": [],
     "mentions": {
+      "zizmor": [
+        ".github/workflows/zizmor.yml"
+      ],
+      "zizmor-action": [
+        ".github/workflows/zizmor.yml"
+      ],
       "pre-commit": [
         ".github/workflows/ci.yml"
       ]
     },
-    "readme": "# Jupyter Security Inventory\n\nProject Jupyter has over 400 public repositories across 20 GitHub organizations. This project collects, for each repository, some data like how many people install it, how many other Jupyter repositories run its code in CI, whether it runs a live service, and whether it's a security boundary.\n\n## Eventual goals\n\n- Expose a \"todo list\" of bite-sized security improvements from which contributors can pick from.\n- Be a tool to prioritize where security time is spent first using metrics\n- And eventually aggregate more data (like trusted publishing) in an effort to centralize what we do manually in https://github.com/jupyter/security/issues.\n\n## Structure\n\n- In `output/`: the results of the scripts described below. Do not write here.\n- In `docs/`: a sphinx website that makes the results browsable.\n\n## How it works\n\nEight scripts run in order (they depend on each other):\n\n| Step | What it does | Data from |\n|---|---|---|\n| 1. Inventory | Lists the public, non-archived repositories of each organization, with the CI status of their default branch | GitHub |\n| 2. Scan | Clones each repository and reads its workflows, actions, package manifests, chartpress files, pre-commit config, README and SECURITY.md | GitHub |\n| 3. Packages | Matches PyPI and npm packages to repositories, with downloads, dependents, the date of the last release, how the latest release was published and the Python versions it allows | PyPI, npm, pypistats.org, deps.dev |\n| 4. Images | Lists the images published on Docker Hub and Quay and matches them to repositories. Also writes `output/images.txt`, one image per line | Docker Hub, Quay |\n| 5. Labels | Decides each repository's kind, the live service it deploys and whether it's a security boundary, and why | LLM |\n| 6. Merge | Puts it all together and works out which repositories run each other's code | |\n| 7. Table | Writes `output/repos.csv` | |\n| 8. Topics | Answers each security topic for every repository and counts the answers each day | |\n\n[architecture.md](https://github.com/Yann-P/jupyter-security-inventory/blob/main/architecture.md) explains how the pieces fit together.\n\n## The columns\n\n- **kind**: package, application, tooling, deployment, documentation, example or other.\n- **owner**: its Owner custom property on GitHub.\n- **downloads/month** and **dependents**: for the repository's most downloaded package.\n- **image** and **all-time pulls**: for the repository's most pulled container image.\n- **used in CI*",
+    "readme": "# Jupyter Security Inventory\n\nProject Jupyter has over 400 public repositories across 20 GitHub organizations. This project collects, for each repository, some data like how many people install it, how many other Jupyter repositories run its code in CI, whether it runs a live service, and whether it's a security boundary.\n\n## Eventual goals\n\n- Expose a \"todo list\" of bite-sized security improvements from which contributors can pick from.\n- Be a tool to prioritize where security time is spent first using metrics\n- And eventually aggregate more data (like trusted publishing) in an effort to centralize what we do manually in https://github.com/jupyter/security/issues.\n\n## Structure\n\n- In `output/`: the results of the scripts described below. Do not write here.\n- In `docs/`: a sphinx website that makes the results browsable.\n\n## How it works\n\nEight scripts run in order (they depend on each other):\n\n| Step | What it does | Data from |\n|---|---|---|\n| 1. Inventory | Lists the public, non-archived repositories of each organization, with the CI status of their default branch. Archived ones are only listed for their PyPI packages | GitHub |\n| 2. Scan | Clones each repository and reads its workflows, actions, package manifests, chartpress files, pre-commit config, README and SECURITY.md | GitHub |\n| 3. Packages | Matches PyPI and npm packages to repositories, with downloads, dependents, the date of the last release, how the latest release was published and the Python versions it allows | PyPI, npm, pypistats.org, deps.dev |\n| 4. Images | Lists the images published on Docker Hub and Quay and matches them to repositories. Also writes `output/images.txt`, one image per line | Docker Hub, Quay |\n| 5. Labels | Decides each repository's kind, the live service it deploys and whether it's a security boundary, and why | LLM |\n| 6. Merge | Puts it all together and works out which repositories run each other's code | |\n| 7. Table | Writes `output/repos.csv` | |\n| 8. Topics | Answers each security topic for every repository and counts the answers each day | |\n\n[architecture.md](https://github.com/Yann-P/jupyter-security-inventory/blob/main/architecture.md) explains how the pieces fit together.\n\n## The columns\n\n- **kind**: package, application, tooling, deployment, documentation, example or other.\n- **owner**: its Owner custom property on GitHub.\n- **downloads/month** and **dependents**: for the repository's most downloaded package.\n- **image** and **all-time pulls**: for the re",
     "security_policy": null
   },
   "jupyter/software-steering-council-team-compass": {
@@ -9787,12 +9793,12 @@
     "security_policy": null
   },
   "jupyter/try-jupyter": {
-    "head": "b05fdd917fa988a7bb5e061f97eb99a9128fad2a",
-    "last_commit": "2026-12-04",
-    "n_files": 41,
+    "head": "23452953b9190cd59971ab00658fc0a76b42f089",
+    "last_commit": "2026-12-08",
+    "n_files": 40,
     "file_types": {
       "other": 4,
-      "config": 17,
+      "config": 16,
       "docs": 1,
       "data": 2,
       "media": 2,
@@ -9809,27 +9815,22 @@
       }
     ],
     "workflows": {
-      "count": 2,
+      "count": 1,
       "triggers": [
         "pull_request",
-        "pull_request_target",
         "push"
       ],
       "secrets": [],
       "publishes": [
         "website"
       ],
-      "pull_request_target": {
-        ".github/workflows/rtd-preview.yml": false
-      },
-      "tested_python": null,
-      "disabled": []
+      "pull_request_target": {},
+      "tested_python": null
     },
     "uses": [
       "actions/checkout@v4",
       "actions/deploy-pages@v4",
       "actions/download-artifact@v4",
-      "actions/github-script@v6",
       "actions/upload-artifact@v4",
       "actions/upload-pages-artifact@v4",
       "prefix-dev/setup-pixi@v0.9.3"
@@ -15967,14 +15968,14 @@
     "security_policy": null
   },
   "jupyterlab/jupyter-ai": {
-    "head": "efd78adae1ef4f98cbd42255bbd7a274cd0bc4bb",
-    "last_commit": "2026-12-04",
-    "n_files": 207,
+    "head": "eedaf0eae9b1281639ba411a046e5bc86ab4ad61",
+    "last_commit": "2026-12-08",
+    "n_files": 210,
     "file_types": {
-      "other": 21,
-      "docs": 47,
+      "other": 22,
+      "docs": 48,
       "config": 17,
-      "code": 25,
+      "code": 26,
       "media": 93,
       "web": 4
     },
@@ -16027,8 +16028,8 @@
       "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
       "actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
       "astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2",
-      "jupyter-server/jupyter_releaser@22aa25e85d4813f996f30ba5ba8a9a82be495a94",
-      "jupyterlab/maintainer-tools@b9d5c28489f8b460cef48868f303b97c20f8fe1b",
+      "jupyter-server/jupyter_releaser@775577b212f5ee64df550745ae3d80a2d2691379",
+      "jupyterlab/maintainer-tools@671111fac0b243881046be79ceaec7f7072f7089",
       "zizmorcore/zizmor-action@45d7276c9ca790aabd705e31ca99c6185c3e76dd"
     ],
     "images": [],
@@ -16642,8 +16643,8 @@
     "security_policy": null
   },
   "jupyterlab/jupyterlab": {
-    "head": "1c05deedf53b1f5be60bcfe940ba3d3c918d7e04",
-    "last_commit": "2026-12-07",
+    "head": "09c846f73eae1391ba039ce1ea2976192ae366e6",
+    "last_commit": "2026-12-08",
     "n_files": 3157,
     "file_types": {
       "config": 607,
@@ -18219,8 +18220,8 @@
     "security_policy": null
   },
   "jupyterlab/jupyterlab_server": {
-    "head": "b1254811eee508ef18e03568bf235e1887a68e3a",
-    "last_commit": "2026-12-04",
+    "head": "72365ef495fd288f1a5a95e1bca0ca8600569622",
+    "last_commit": "2026-12-08",
     "n_files": 96,
     "file_types": {
       "other": 12,
@@ -19344,8 +19345,8 @@
     }
   },
   "jupyterlite/cockle": {
-    "head": "86a3eaeb644192fdf75e13823d82865bb34f0b63",
-    "last_commit": "2026-12-04",
+    "head": "1f8f6b28aef8e0162a09598be1479b95d522ad93",
+    "last_commit": "2026-12-08",
     "n_files": 292,
     "file_types": {
       "config": 27,
@@ -19653,11 +19654,11 @@
     "security_policy": null
   },
   "jupyterlite/jupyterlite": {
-    "head": "6a5110756eecd21ce624d72e199a58e9fbd34323",
-    "last_commit": "2026-12-07",
-    "n_files": 511,
+    "head": "81e173aef77a6a6c17d979c76fbae23400e3437d",
+    "last_commit": "2026-12-08",
+    "n_files": 510,
     "file_types": {
-      "config": 94,
+      "config": 93,
       "docs": 71,
       "other": 14,
       "code": 168,
@@ -19802,10 +19803,9 @@
       }
     ],
     "workflows": {
-      "count": 10,
+      "count": 9,
       "triggers": [
         "pull_request",
-        "pull_request_target",
         "push",
         "workflow_dispatch"
       ],
@@ -19818,17 +19818,13 @@
         "npm",
         "jupyter_releaser"
       ],
-      "pull_request_target": {
-        ".github/workflows/rtd-preview.yml": false
-      },
-      "tested_python": "3.15",
-      "disabled": []
+      "pull_request_target": {},
+      "tested_python": "3.15"
     },
     "uses": [
       "actions/checkout@v7",
       "actions/create-github-app-token@v3",
       "actions/download-artifact@v8",
-      "actions/github-script@v9",
       "actions/upload-artifact@v7",
       "apache/skywalking-eyes@a196742f472feaffafea537ce5a2a4c3c53a8de4",
       "jupyter-server/jupyter_releaser@v2",
@@ -20120,15 +20116,15 @@
     "security_policy": null
   },
   "jupyterlite/pyodide-kernel": {
-    "head": "83291c09e1cd822aa9d38af2cf1d88b6245a68f4",
-    "last_commit": "2026-12-02",
-    "n_files": 123,
+    "head": "c04d01c1add4eedf343af30058787621573ed081",
+    "last_commit": "2026-12-08",
+    "n_files": 124,
     "file_types": {
       "config": 34,
       "other": 11,
       "docs": 16,
       "web": 5,
-      "code": 55,
+      "code": 56,
       "notebook": 1,
       "media": 1
     },
@@ -20321,15 +20317,15 @@
     "security_policy": null
   },
   "jupyterlite/terminal": {
-    "head": "214e4603521201999ed4420102d927d1e211f115",
-    "last_commit": "2026-11-26",
-    "n_files": 85,
+    "head": "f535f420967065e82ed676a73916b8255f127ac2",
+    "last_commit": "2026-12-08",
+    "n_files": 92,
     "file_types": {
       "config": 28,
       "other": 4,
       "docs": 9,
       "code": 32,
-      "media": 10,
+      "media": 17,
       "web": 2
     },
     "packages": [
@@ -20395,7 +20391,7 @@
       "jupyter-builder"
     ],
     "mentions": {},
-    "readme": "# JupyterLite Terminal\n\n[![Github Actions Status](https://github.com/jupyterlite/terminal/actions/workflows/build.yml/badge.svg)](https://github.com/jupyterlite/terminal/actions/workflows/build.yml)\n[![lite-badge](https://jupyterlite.rtfd.io/en/latest/_static/badge.svg)](https://jupyterlite.github.io/terminal/)\n\nA terminal for JupyterLite.\n\n![a screenshot showing a terminal running in JupyterLite](https://raw.githubusercontent.com/jupyterlite/terminal/main/screenshot.png)\n\n## Requirements\n\n- JupyterLite >= 0.8.0, < 0.9.0\n\n## Install\n\nTo install the extension, execute:\n\n```bash\npip install jupyterlite-terminal\n```\n\nYou will also need to install the JupyterLite CLI:\n\n```bash\npython -m pip install jupyterlite-core\n```\n\n## Usage\n\nAfter installing `jupyterlite-core` and `jupyterlite-terminal`, create a `jupyter-lite.json` file with the following content to activate the terminal extension:\n\n```json\n{\n  \"jupyter-lite-schema-version\": 0,\n  \"jupyter-config-data\": {\n    \"terminalsAvailable\": true\n  }\n}\n```\n\nThen build a new JupyterLite site:\n\n```bash\njupyter lite build\n```\n\n## Running commands programmatically\n\nBesides the interactive terminal, the extension registers JupyterLab commands that\nrun commands in a _headless_ `cockle` shell: one that captures the output and exit\ncode without opening a terminal widget. These are useful for other extensions or\nautomation that need to run shell commands in JupyterLite.\n\n| Command                                | Description                                       |\n| -------------------------------------- | ------------------------------------------------- |\n| `@jupyterlite/terminal:execute-shell`  | Run a command and return its output and exit code |\n| `@jupyterlite/terminal:start-shell`    | Start a reusable headless shell                   |\n| `@jupyterlite/terminal:shutdown-shell` | Shut down a headless shell by name                |\n| `@jupyterlite/terminal:list-shells`    | List the running headless shells                  |\n\nRun a single command (a throwaway shell is created and disposed automatically):\n\n```ts\nconst result = await app.commands.execute('@jupyterlite/terminal:execute-shell', {\n  code: 'echo hello'\n});\nconsole.log(result.exitCode); // 0\nconsole.log(result.output); // hello\n```\n\nPass a `shellName` to reuse a shell across calls so state such as the working\ndirectory persists:\n\n```ts\nconst { shellName } = await app.commands.execute('@jupyterlite/terminal:start-shell');\nawait app.commands.execute('@jupyterlit",
+    "readme": "# JupyterLite Terminal\n\n[![Github Actions Status](https://github.com/jupyterlite/terminal/actions/workflows/build.yml/badge.svg)](https://github.com/jupyterlite/terminal/actions/workflows/build.yml)\n[![lite-badge](https://jupyterlite.rtfd.io/en/latest/_static/badge.svg)](https://jupyterlite.github.io/terminal/)\n\nA terminal for JupyterLite.\n\n![a screenshot showing a terminal running in JupyterLite](https://raw.githubusercontent.com/jupyterlite/terminal/main/screenshot.png)\n\n## Requirements\n\n- JupyterLite >= 0.8.0, < 0.10.0\n\n## Install\n\nTo install the extension, execute:\n\n```bash\npip install jupyterlite-terminal\n```\n\nYou will also need to install the JupyterLite CLI:\n\n```bash\npython -m pip install jupyterlite-core\n```\n\n## Usage\n\nAfter installing `jupyterlite-core` and `jupyterlite-terminal`, create a `jupyter-lite.json` file with the following content to activate the terminal extension:\n\n```json\n{\n  \"jupyter-lite-schema-version\": 0,\n  \"jupyter-config-data\": {\n    \"terminalsAvailable\": true\n  }\n}\n```\n\nThen build a new JupyterLite site:\n\n```bash\njupyter lite build\n```\n\n## Running commands programmatically\n\nBesides the interactive terminal, the extension registers JupyterLab commands that\nrun commands in a _headless_ `cockle` shell: one that captures the output and exit\ncode without opening a terminal widget. These are useful for other extensions or\nautomation that need to run shell commands in JupyterLite.\n\n| Command                                | Description                                       |\n| -------------------------------------- | ------------------------------------------------- |\n| `@jupyterlite/terminal:execute-shell`  | Run a command and return its output and exit code |\n| `@jupyterlite/terminal:start-shell`    | Start a reusable headless shell                   |\n| `@jupyterlite/terminal:shutdown-shell` | Shut down a headless shell by name                |\n| `@jupyterlite/terminal:list-shells`    | List the running headless shells                  |\n\nRun a single command (a throwaway shell is created and disposed automatically):\n\n```ts\nconst result = await app.commands.execute('@jupyterlite/terminal:execute-shell', {\n  code: 'echo hello'\n});\nconsole.log(result.exitCode); // 0\nconsole.log(result.output); // hello\n```\n\nPass a `shellName` to reuse a shell across calls so state such as the working\ndirectory persists:\n\n```ts\nconst { shellName } = await app.commands.execute('@jupyterlite/terminal:start-shell');\nawait app.commands.execute('@jupyterli",
     "security_policy": null
   },
   "jupyterlite/wasm_lua": {
@@ -20426,8 +20422,8 @@
     "security_policy": null
   },
   "jupyterlite/xeus": {
-    "head": "412a91d60cc1204ecabfe70576872334edd902fe",
-    "last_commit": "2026-12-02",
+    "head": "7a228f2077321b80079ecdd9f3369566a09d474f",
+    "last_commit": "2026-12-08",
     "n_files": 105,
     "file_types": {
       "config": 49,
@@ -20659,8 +20655,8 @@
     "security_policy": null
   },
   "voila-dashboards/voici": {
-    "head": "5417f9acaa47d69354ee89a46d82c7c524b01ab8",
-    "last_commit": "2025-12-30",
+    "head": "c7f97b6e527873855472a8b32f89f29fc43e8768",
+    "last_commit": "2026-12-08",
     "n_files": 99,
     "file_types": {
       "docs": 15,
@@ -20992,8 +20988,8 @@
     "security_policy": null
   },
   "voila-dashboards/voila-gridstack": {
-    "head": "02f6233da825678438917ab843c16eae0641f0c0",
-    "last_commit": "2024-03-27",
+    "head": "a3c1ce1d980d329b33b6087c7c59ff4b82c25613",
+    "last_commit": "2026-12-08",
     "n_files": 136,
     "file_types": {
       "other": 7,
@@ -21046,20 +21042,15 @@
       "disabled": []
     },
     "uses": [
-      "actions/checkout@v1",
-      "actions/checkout@v2",
-      "actions/checkout@v3",
-      "actions/create-github-app-token@v1",
-      "actions/download-artifact@v3",
-      "actions/setup-node@v1",
-      "actions/setup-python@v1",
-      "actions/setup-python@v2",
-      "actions/upload-artifact@v2",
-      "actions/upload-artifact@v3",
+      "actions/checkout@v7",
+      "actions/create-github-app-token@v3",
+      "actions/download-artifact@v8",
+      "actions/setup-node@v7",
+      "actions/setup-python@v7",
+      "actions/upload-artifact@v7",
       "jupyter-server/jupyter_releaser@v2",
-      "jupyterlab/maintainer-tools@main",
       "jupyterlab/maintainer-tools@v1",
-      "mamba-org/provision-with-micromamba@main"
+      "mamba-org/provision-with-micromamba@v16"
     ],
     "images": [],
     "build_requires": [

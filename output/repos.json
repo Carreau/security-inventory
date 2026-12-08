@@ -1416,7 +1416,7 @@
       "description": "Jupyter kernel for the R programming language",
       "is_fork": false,
       "owner": "Jupyter Kernels",
-      "ci": "pending"
+      "ci": "success"
     },
     {
       "full_name": "jupyter-xeus/xeus-sql",
@@ -1893,7 +1893,7 @@
       "description": "Jupyter Interactive Notebook",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "jupyter/notebook_shim",
@@ -1965,7 +1965,7 @@
       "description": "Jupyter GitHub inventory tools for public security purposes",
       "is_fork": false,
       "owner": "Jupyter Security",
-      "ci": null
+      "ci": "success"
     },
     {
       "full_name": "jupyter/software-steering-council-team-compass",
@@ -3558,7 +3558,7 @@
       "description": "Wasm powered Jupyter running in the browser 💡",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "jupyterlite/jupyterlite-lsp",
@@ -3693,7 +3693,7 @@
       "description": "Voici turns any Jupyter Notebook into a static web application",
       "is_fork": false,
       "owner": "Voila",
-      "ci": null
+      "ci": "failure"
     },
     {
       "full_name": "voila-dashboards/voici-demo",
@@ -3747,7 +3747,7 @@
       "description": "Dashboard template for Voilà based on GridStackJS",
       "is_fork": false,
       "owner": "Voila",
-      "ci": null
+      "ci": "failure"
     },
     {
       "full_name": "voila-dashboards/voila-heroku",
@@ -3883,6 +3883,600 @@
       "is_fork": false,
       "owner": "Voila",
       "ci": null
+    }
+  ],
+  "archived_repos": [
+    {
+      "full_name": "ipython/disp",
+      "owner": "Jupyter Kernels"
+    },
+    {
+      "full_name": "ipython/front-to-back",
+      "owner": "Executive Council"
+    },
+    {
+      "full_name": "ipython/ipython-ansible-jenkins",
+      "owner": "Software Steering Council"
+    },
+    {
+      "full_name": "ipython/ipython-doc",
+      "owner": "Jupyter Kernels"
+    },
+    {
+      "full_name": "ipython/ipython_genutils",
+      "owner": "Jupyter Kernels"
+    },
+    {
+      "full_name": "ipython/marketing",
+      "owner": "Executive Council"
+    },
+    {
+      "full_name": "ipython/mozfest2014",
+      "owner": "Software Steering Council"
+    },
+    {
+      "full_name": "ipython/paper-notebook2013",
+      "owner": "Executive Council"
+    },
+    {
+      "full_name": "ipython/rlipython",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "ipython/salt-states-nbviewer",
+      "owner": "Software Steering Council"
+    },
+    {
+      "full_name": "ipython/sloan-2013-reports",
+      "owner": "Executive Council"
+    },
+    {
+      "full_name": "ipython/talks",
+      "owner": "Software Steering Council"
+    },
+    {
+      "full_name": "ipython/usersurveys",
+      "owner": "Executive Council"
+    },
+    {
+      "full_name": "jupyter/colaboratory",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/conf-event-log",
+      "owner": "Executive Council"
+    },
+    {
+      "full_name": "jupyter/dashboards",
+      "owner": "Voila"
+    },
+    {
+      "full_name": "jupyter/dashboards_bundlers",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/dashboards_server",
+      "owner": "Voila"
+    },
+    {
+      "full_name": "jupyter/dashboards_setup",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/debugger",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/declarativewidgets",
+      "owner": "Jupyter Widgets"
+    },
+    {
+      "full_name": "jupyter/docker-demo-images",
+      "owner": "JupyterHub and Binder"
+    },
+    {
+      "full_name": "jupyter/docker-notebook",
+      "owner": "Software Steering Council"
+    },
+    {
+      "full_name": "jupyter/etph",
+      "owner": "Software Steering Council"
+    },
+    {
+      "full_name": "jupyter/experiments",
+      "owner": "Executive Council"
+    },
+    {
+      "full_name": "jupyter/extension-builder",
+      "owner": "Software Steering Council"
+    },
+    {
+      "full_name": "jupyter/help",
+      "owner": "Software Steering Council"
+    },
+    {
+      "full_name": "jupyter/ipython-components",
+      "owner": "Software Steering Council"
+    },
+    {
+      "full_name": "jupyter/ipython-py3k",
+      "owner": "Jupyter Kernels"
+    },
+    {
+      "full_name": "jupyter/joss-papers",
+      "owner": "Executive Council"
+    },
+    {
+      "full_name": "jupyter/jsplugins",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/jupyter-alabaster-theme",
+      "owner": "Software Steering Council"
+    },
+    {
+      "full_name": "jupyter/jupyter-blog-theme",
+      "owner": "Jupyter Media Strategy"
+    },
+    {
+      "full_name": "jupyter/jupyter-drive",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/jupyter-js-cells",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/jupyter-js-docmanager",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/jupyter-js-domutils",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/jupyter-js-editor",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/jupyter-js-filebrowser",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/jupyter-js-input-area",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/jupyter-js-notebook",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/jupyter-js-output-area",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/jupyter-js-phosphide",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/jupyter-js-plugins",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/jupyter-js-terminal",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/jupyter-js-ui",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/jupyter-js-utils",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/jupyter-sphinx-theme",
+      "owner": "Software Steering Council"
+    },
+    {
+      "full_name": "jupyter/jupyter-sprints",
+      "owner": "Jupyter Community Building"
+    },
+    {
+      "full_name": "jupyter/jupyter_logger",
+      "owner": "Software Steering Council"
+    },
+    {
+      "full_name": "jupyter/jupyter_markdown",
+      "owner": "Jupyter Foundations and Standards"
+    },
+    {
+      "full_name": "jupyter/jupytercon2023",
+      "owner": "Executive Council"
+    },
+    {
+      "full_name": "jupyter/jupyterhub-2016-workshop",
+      "owner": "JupyterHub and Binder"
+    },
+    {
+      "full_name": "jupyter/jupyterhub-carina",
+      "owner": "JupyterHub and Binder"
+    },
+    {
+      "full_name": "jupyter/jupyterlab-fasta",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/jupyterlab_geojson",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/jupyterlab_json",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/kernel_gateway_bundlers",
+      "owner": "Jupyter Server"
+    },
+    {
+      "full_name": "jupyter/kernels",
+      "owner": "Jupyter Kernels"
+    },
+    {
+      "full_name": "jupyter/lbnl-jupyterday",
+      "owner": "Jupyter Community Building"
+    },
+    {
+      "full_name": "jupyter/medium-archive",
+      "owner": "Jupyter Media Strategy"
+    },
+    {
+      "full_name": "jupyter/mozfest15-training",
+      "owner": "Executive Council"
+    },
+    {
+      "full_name": "jupyter/nature-demo",
+      "owner": "Executive Council"
+    },
+    {
+      "full_name": "jupyter/nb2kg",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/nbcache",
+      "owner": "Software Steering Council"
+    },
+    {
+      "full_name": "jupyter/nbindex",
+      "owner": "Software Steering Council"
+    },
+    {
+      "full_name": "jupyter/nbshot",
+      "owner": "JupyterHub and Binder"
+    },
+    {
+      "full_name": "jupyter/newsletter",
+      "owner": "Executive Council"
+    },
+    {
+      "full_name": "jupyter/ngcm-tutorial",
+      "owner": "Software Steering Council"
+    },
+    {
+      "full_name": "jupyter/notebook-research",
+      "owner": "Executive Council"
+    },
+    {
+      "full_name": "jupyter/notebook-team-compass",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/phosphor-notebook",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/project-mgt",
+      "owner": "Executive Council"
+    },
+    {
+      "full_name": "jupyter/scipy-2015-advanced-topics",
+      "owner": "Executive Council"
+    },
+    {
+      "full_name": "jupyter/scipy-advanced-tutorial",
+      "owner": "Executive Council"
+    },
+    {
+      "full_name": "jupyter/services",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/showcase",
+      "owner": "Software Steering Council"
+    },
+    {
+      "full_name": "jupyter/spreadsheet",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/strata-sv-2015-tutorial",
+      "owner": "Executive Council"
+    },
+    {
+      "full_name": "jupyter/talks",
+      "owner": "Executive Council"
+    },
+    {
+      "full_name": "jupyter/test-grid",
+      "owner": "Software Steering Council"
+    },
+    {
+      "full_name": "jupyter/tmpnb",
+      "owner": "JupyterHub and Binder"
+    },
+    {
+      "full_name": "jupyter/tmpnb-deploy",
+      "owner": "JupyterHub and Binder"
+    },
+    {
+      "full_name": "jupyter/tmpnb-redirector",
+      "owner": "JupyterHub and Binder"
+    },
+    {
+      "full_name": "jupyter/tutorial-dashboards-declarativewidgets",
+      "owner": "Voila"
+    },
+    {
+      "full_name": "jupyter/tutorial-devteam-jupyterhub-2017",
+      "owner": "Executive Council"
+    },
+    {
+      "full_name": "jupyter/tutorial-devteam-projectmgt-2017",
+      "owner": "Executive Council"
+    },
+    {
+      "full_name": "jupyter/win-tornado-terminals",
+      "owner": "Software Steering Council"
+    },
+    {
+      "full_name": "jupyter-book/myst-spec",
+      "owner": "Jupyter Book"
+    },
+    {
+      "full_name": "jupyter-incubator/contentmanagement",
+      "owner": "Software Steering Council"
+    },
+    {
+      "full_name": "jupyter-incubator/declarativewidgets_explorer",
+      "owner": "Software Steering Council"
+    },
+    {
+      "full_name": "jupyter-incubator/proposals",
+      "owner": "Software Steering Council"
+    },
+    {
+      "full_name": "jupyter-server/message_replay",
+      "owner": "Jupyter Server"
+    },
+    {
+      "full_name": "jupyter-standard/.github",
+      "owner": "Jupyter Foundations and Standards"
+    },
+    {
+      "full_name": "jupyter-standards/schemas",
+      "owner": "Jupyter Foundations and Standards"
+    },
+    {
+      "full_name": "jupyter-xeus/robotframework-interpreter",
+      "owner": "Jupyter Kernels"
+    },
+    {
+      "full_name": "jupyter-xeus/xeus-calc",
+      "owner": "Jupyter Kernels"
+    },
+    {
+      "full_name": "jupyter-xeus/xeus-javascript",
+      "owner": "Jupyter Kernels"
+    },
+    {
+      "full_name": "jupyter-xeus/xeus-qt",
+      "owner": "Jupyter Kernels"
+    },
+    {
+      "full_name": "jupyter-xeus/xeus-qt-python",
+      "owner": "Jupyter Kernels"
+    },
+    {
+      "full_name": "jupyter-xeus/xeus-robot",
+      "owner": "Jupyter Kernels"
+    },
+    {
+      "full_name": "jupyter-xeus/xeus-robot-wheel",
+      "owner": "Jupyter Kernels"
+    },
+    {
+      "full_name": "jupyter-xeus/xeus-uv",
+      "owner": "Jupyter Kernels"
+    },
+    {
+      "full_name": "jupyter-xeus/xeus-wren",
+      "owner": "Jupyter Kernels"
+    },
+    {
+      "full_name": "jupytercon/2020-exactlyallan",
+      "owner": "Executive Council"
+    },
+    {
+      "full_name": "jupytercon/jupytercon2025-developingextensions",
+      "owner": "Executive Council"
+    },
+    {
+      "full_name": "jupytercon/jupytercon2025-developingextensions-demo",
+      "owner": "Executive Council"
+    },
+    {
+      "full_name": "jupyterhub/alabaster-jupyterhub",
+      "owner": "JupyterHub and Binder"
+    },
+    {
+      "full_name": "jupyterhub/dummyauthenticator",
+      "owner": "JupyterHub and Binder"
+    },
+    {
+      "full_name": "jupyterhub/hubshare",
+      "owner": "JupyterHub and Binder"
+    },
+    {
+      "full_name": "jupyterhub/jhub-proposals",
+      "owner": "JupyterHub and Binder"
+    },
+    {
+      "full_name": "jupyterhub/jupyterhub-example-kerberos",
+      "owner": "JupyterHub and Binder"
+    },
+    {
+      "full_name": "jupyterhub/jupyterhub-tutorial",
+      "owner": "JupyterHub and Binder"
+    },
+    {
+      "full_name": "jupyterhub/jupyterlab-hub",
+      "owner": "JupyterHub and Binder"
+    },
+    {
+      "full_name": "jupyterhub/nullauthenticator",
+      "owner": "JupyterHub and Binder"
+    },
+    {
+      "full_name": "jupyterhub/outreachy",
+      "owner": "JupyterHub and Binder"
+    },
+    {
+      "full_name": "jupyterhub/research-facilities",
+      "owner": "JupyterHub and Binder"
+    },
+    {
+      "full_name": "jupyterhub/simplespawner",
+      "owner": "JupyterHub and Binder"
+    },
+    {
+      "full_name": "jupyterhub/yarnspawner",
+      "owner": "JupyterHub and Binder"
+    },
+    {
+      "full_name": "jupyterlab/debugger",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyterlab/galata",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyterlab/jupyterlab-bot",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyterlab/jupyterlab-celltags",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyterlab/jupyterlab-data-explorer",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyterlab/jupyterlab-google-drive",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyterlab/jupyterlab-media",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyterlab/jupyterlab-metadata-service",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyterlab/jupyterlab-module-federation",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyterlab/jupyterlab-monaco",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyterlab/jupyterlab-mp4",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyterlab/jupyterlab-shortcutui",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyterlab/jupyterlab-statusbar",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyterlab/jupyterlab-telemetry",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyterlab/jupyterlab-toc",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyterlab/jupyterlab_xkcd",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyterlab/mimerender-cookiecutter",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyterlab/mimerender-cookiecutter-ts",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyterlab/retrolab",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyterlab/runall-extension",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyterlab/theme-cookiecutter",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyterlite/xeus-lfortran-kernel",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyterlite/xeus-lua-kernel",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyterlite/xeus-nelson-kernel",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyterlite/xeus-python-kernel",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyterlite/xeus-sqlite-kernel",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyterlite/xeus-wren-kernel",
+      "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "voila-dashboards/voila-reveal",
+      "owner": "Voila"
+    },
+    {
+      "full_name": "voila-gallery/voila-gallery.org-deploy",
+      "owner": "Voila"
     }
   ]
 }

@@ -1121,9 +1121,9 @@
   },
   "2026-12-08": {
     "zizmor": {
-      "done": 26,
+      "done": 27,
       "partial": 4,
-      "missing": 245,
+      "missing": 244,
       "n/a": 154
     },
     "security-policy": {
@@ -1133,9 +1133,9 @@
       "n/a": 280
     },
     "pypi-attestations": {
-      "done": 35,
+      "done": 36,
       "partial": 1,
-      "missing": 101,
+      "missing": 100,
       "n/a": 292
     },
     "npm-trusted-publishing": {
@@ -1145,9 +1145,9 @@
       "n/a": 377
     },
     "supported-python": {
-      "done": 12,
+      "done": 13,
       "partial": 1,
-      "missing": 124,
+      "missing": 123,
       "n/a": 292
     },
     "owner": {
@@ -1157,9 +1157,9 @@
       "n/a": 0
     },
     "pull-request-target": {
-      "done": 236,
+      "done": 238,
       "partial": 2,
-      "missing": 37,
+      "missing": 35,
       "n/a": 154
     }
   }

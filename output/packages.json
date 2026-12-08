@@ -9,6 +9,7 @@
       "dependents": 12040,
       "last_published": "2025-07-25",
       "latest_published": "2025-07-25",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -21,6 +22,7 @@
       "dependents": 7069,
       "last_published": "2026-09-29",
       "latest_published": "2026-09-29",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.11"
     },
@@ -33,6 +35,7 @@
       "dependents": 4,
       "last_published": "2017-10-23",
       "latest_published": "2017-10-23",
+      "archived": false,
       "attested": false,
       "requires_python": null
     },
@@ -45,6 +48,7 @@
       "dependents": 76,
       "last_published": "2026-05-12",
       "latest_published": "2026-05-12",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.10"
     },
@@ -57,6 +61,7 @@
       "dependents": 15497,
       "last_published": "2026-11-23",
       "latest_published": "2026-11-23",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.11"
     },
@@ -69,6 +74,7 @@
       "dependents": 15749,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.11"
     },
@@ -81,6 +87,7 @@
       "dependents": 16819,
       "last_published": "2026-05-08",
       "latest_published": "2026-05-08",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.9"
     },
@@ -93,6 +100,7 @@
       "dependents": 1114,
       "last_published": "2018-09-25",
       "latest_published": "2018-09-25",
+      "archived": false,
       "attested": false,
       "requires_python": null
     },
@@ -105,6 +113,7 @@
       "dependents": 19760,
       "last_published": "2026-08-03",
       "latest_published": "2026-08-03",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -117,6 +126,7 @@
       "dependents": 0,
       "last_published": "2024-09-04",
       "latest_published": "2024-09-04",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -125,10 +135,11 @@
       "name": "jupyter-book",
       "repo": "jupyter-book/jupyter-book",
       "reason": "registry links to this repo",
-      "downloads_last_month": 5644,
+      "downloads_last_month": 5722,
       "dependents": 0,
       "last_published": "2026-11-25",
       "latest_published": "2026-11-25",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -140,6 +151,7 @@
       "dependents": 22,
       "last_published": "2026-11-25",
       "latest_published": "2026-11-25",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.9"
     },
@@ -148,10 +160,11 @@
       "name": "jupyterlab-myst",
       "repo": "jupyter-book/jupyterlab-myst",
       "reason": "registry links to this repo",
-      "downloads_last_month": 172,
+      "downloads_last_month": 157,
       "dependents": 1,
       "last_published": "2026-10-02",
       "latest_published": "2026-10-02",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -163,6 +176,7 @@
       "dependents": 32,
       "last_published": "2026-10-02",
       "latest_published": "2026-06-17",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -171,10 +185,11 @@
       "name": "@myst-theme/anywidget",
       "repo": "jupyter-book/myst-theme",
       "reason": "registry links to this repo",
-      "downloads_last_month": 881,
+      "downloads_last_month": 891,
       "dependents": 1,
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -182,10 +197,11 @@
       "name": "@myst-theme/common",
       "repo": "jupyter-book/myst-theme",
       "reason": "registry links to this repo",
-      "downloads_last_month": 3502,
+      "downloads_last_month": 3574,
       "dependents": 23,
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -193,10 +209,11 @@
       "name": "@myst-theme/diagrams",
       "repo": "jupyter-book/myst-theme",
       "reason": "registry links to this repo",
-      "downloads_last_month": 2410,
+      "downloads_last_month": 2432,
       "dependents": 3,
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -204,10 +221,11 @@
       "name": "@myst-theme/frontmatter",
       "repo": "jupyter-book/myst-theme",
       "reason": "registry links to this repo",
-      "downloads_last_month": 2490,
+      "downloads_last_month": 2534,
       "dependents": 3,
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -215,10 +233,11 @@
       "name": "@myst-theme/icons",
       "repo": "jupyter-book/myst-theme",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1379,
+      "downloads_last_month": 1372,
       "dependents": 0,
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -226,10 +245,11 @@
       "name": "@myst-theme/jupyter",
       "repo": "jupyter-book/myst-theme",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1488,
+      "downloads_last_month": 1536,
       "dependents": 0,
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -237,10 +257,11 @@
       "name": "@myst-theme/landing-pages",
       "repo": "jupyter-book/myst-theme",
       "reason": "registry links to this repo",
-      "downloads_last_month": 902,
+      "downloads_last_month": 893,
       "dependents": 0,
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -248,10 +269,11 @@
       "name": "@myst-theme/prerender",
       "repo": "jupyter-book/myst-theme",
       "reason": "registry links to this repo",
-      "downloads_last_month": 997,
+      "downloads_last_month": 1000,
       "dependents": 0,
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -259,10 +281,11 @@
       "name": "@myst-theme/providers",
       "repo": "jupyter-book/myst-theme",
       "reason": "registry links to this repo",
-      "downloads_last_month": 4194,
+      "downloads_last_month": 4274,
       "dependents": 20,
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -270,10 +293,11 @@
       "name": "@myst-theme/search",
       "repo": "jupyter-book/myst-theme",
       "reason": "registry links to this repo",
-      "downloads_last_month": 2597,
+      "downloads_last_month": 2623,
       "dependents": 24,
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -281,10 +305,11 @@
       "name": "@myst-theme/search-minisearch",
       "repo": "jupyter-book/myst-theme",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1172,
+      "downloads_last_month": 1178,
       "dependents": 5,
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -292,10 +317,11 @@
       "name": "@myst-theme/site",
       "repo": "jupyter-book/myst-theme",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1479,
+      "downloads_last_month": 1501,
       "dependents": 2,
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -303,10 +329,11 @@
       "name": "@myst-theme/styles",
       "repo": "jupyter-book/myst-theme",
       "reason": "registry links to this repo",
-      "downloads_last_month": 2155,
+      "downloads_last_month": 2203,
       "dependents": 0,
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -314,10 +341,11 @@
       "name": "myst-demo",
       "repo": "jupyter-book/myst-theme",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1470,
+      "downloads_last_month": 1471,
       "dependents": 3,
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -325,10 +353,11 @@
       "name": "myst-to-react",
       "repo": "jupyter-book/myst-theme",
       "reason": "registry links to this repo",
-      "downloads_last_month": 3549,
+      "downloads_last_month": 3642,
       "dependents": 16,
       "last_published": "2026-11-17",
       "latest_published": "2026-11-17",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -336,10 +365,11 @@
       "name": "citation-js-utils",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 12452,
+      "downloads_last_month": 14257,
       "dependents": 17,
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -351,6 +381,7 @@
       "dependents": 0,
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -358,10 +389,11 @@
       "name": "jtex",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 2084,
+      "downloads_last_month": 2119,
       "dependents": 9,
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -369,10 +401,11 @@
       "name": "markdown-it-myst",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 59942,
+      "downloads_last_month": 59823,
       "dependents": 31,
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -380,10 +413,11 @@
       "name": "myst-cli",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 3819,
+      "downloads_last_month": 3875,
       "dependents": 8,
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -391,10 +425,11 @@
       "name": "myst-cli-utils",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 57240,
+      "downloads_last_month": 59368,
       "dependents": 63,
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -402,10 +437,11 @@
       "name": "myst-common",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 86738,
+      "downloads_last_month": 88548,
       "dependents": 102,
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -413,10 +449,11 @@
       "name": "myst-config",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 5474,
+      "downloads_last_month": 5544,
       "dependents": 47,
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -424,10 +461,11 @@
       "name": "myst-directives",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 68258,
+      "downloads_last_month": 69717,
       "dependents": 39,
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -435,10 +473,11 @@
       "name": "myst-execute",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 18074,
+      "downloads_last_month": 18637,
       "dependents": 9,
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -446,10 +485,11 @@
       "name": "myst-ext-button",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 4183,
+      "downloads_last_month": 4291,
       "dependents": 16,
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -457,10 +497,11 @@
       "name": "myst-ext-card",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 4929,
+      "downloads_last_month": 5090,
       "dependents": 15,
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -468,10 +509,11 @@
       "name": "myst-ext-exercise",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 7832,
+      "downloads_last_month": 7835,
       "dependents": 15,
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -479,10 +521,11 @@
       "name": "myst-ext-grid",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 4833,
+      "downloads_last_month": 4966,
       "dependents": 15,
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -490,10 +533,11 @@
       "name": "myst-ext-icon",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1365,
+      "downloads_last_month": 1408,
       "dependents": 9,
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -501,10 +545,11 @@
       "name": "myst-ext-proof",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 16266,
+      "downloads_last_month": 17857,
       "dependents": 17,
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -512,10 +557,11 @@
       "name": "myst-ext-reactive",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1414,
+      "downloads_last_month": 1459,
       "dependents": 9,
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -523,10 +569,11 @@
       "name": "myst-ext-tabs",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 5027,
+      "downloads_last_month": 5172,
       "dependents": 15,
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -534,10 +581,11 @@
       "name": "myst-frontmatter",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 86479,
+      "downloads_last_month": 88193,
       "dependents": 105,
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -545,10 +593,11 @@
       "name": "myst-migrate",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 5387,
+      "downloads_last_month": 5526,
       "dependents": 28,
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -556,10 +605,11 @@
       "name": "myst-parser",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 60340,
+      "downloads_last_month": 60220,
       "dependents": 30,
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -567,10 +617,11 @@
       "name": "myst-roles",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 60114,
+      "downloads_last_month": 59986,
       "dependents": 33,
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -578,10 +629,11 @@
       "name": "myst-spec",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 136989,
+      "downloads_last_month": 140526,
       "dependents": 105,
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -589,10 +641,11 @@
       "name": "myst-spec-ext",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 77721,
+      "downloads_last_month": 79208,
       "dependents": 80,
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -600,10 +653,11 @@
       "name": "myst-templates",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 2142,
+      "downloads_last_month": 2154,
       "dependents": 32,
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -611,10 +665,11 @@
       "name": "myst-to-docx",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 10886,
+      "downloads_last_month": 12522,
       "dependents": 15,
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -622,10 +677,11 @@
       "name": "myst-to-html",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 73870,
+      "downloads_last_month": 75327,
       "dependents": 31,
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -633,10 +689,11 @@
       "name": "myst-to-jats",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 10567,
+      "downloads_last_month": 12187,
       "dependents": 16,
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -644,10 +701,11 @@
       "name": "myst-to-md",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 3933,
+      "downloads_last_month": 4017,
       "dependents": 14,
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -655,10 +713,11 @@
       "name": "myst-to-tex",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 11027,
+      "downloads_last_month": 12650,
       "dependents": 15,
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -666,10 +725,11 @@
       "name": "myst-to-typst",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 10823,
+      "downloads_last_month": 12440,
       "dependents": 9,
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -677,10 +737,11 @@
       "name": "myst-toc",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 83801,
+      "downloads_last_month": 85502,
       "dependents": 107,
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -688,10 +749,11 @@
       "name": "myst-transforms",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 48139,
+      "downloads_last_month": 49919,
       "dependents": 27,
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -699,10 +761,11 @@
       "name": "mystmd",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 30531,
+      "downloads_last_month": 31309,
       "dependents": 0,
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -710,10 +773,11 @@
       "name": "simple-validators",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 84010,
+      "downloads_last_month": 85701,
       "dependents": 110,
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -721,10 +785,11 @@
       "name": "tex-to-myst",
       "repo": "jupyter-book/mystmd",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1971,
+      "downloads_last_month": 2029,
       "dependents": 9,
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -736,6 +801,7 @@
       "dependents": 6,
       "last_published": "2026-12-01",
       "latest_published": "2026-12-01",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.8"
     },
@@ -744,10 +810,11 @@
       "name": "thebe",
       "repo": "jupyter-book/thebe",
       "reason": "declared here; registry links to a same-named repo (this repo's former home)",
-      "downloads_last_month": 1162,
+      "downloads_last_month": 1127,
       "dependents": 0,
       "last_published": "2025-01-28",
       "latest_published": "2025-01-28",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -755,10 +822,11 @@
       "name": "thebe-core",
       "repo": "jupyter-book/thebe",
       "reason": "declared here; registry links to a same-named repo (this repo's former home)",
-      "downloads_last_month": 18985,
+      "downloads_last_month": 19894,
       "dependents": 11,
       "last_published": "2025-01-28",
       "latest_published": "2025-01-28",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -766,10 +834,11 @@
       "name": "thebe-lite",
       "repo": "jupyter-book/thebe",
       "reason": "declared here; registry links to a same-named repo (this repo's former home)",
-      "downloads_last_month": 17898,
+      "downloads_last_month": 18406,
       "dependents": 7,
       "last_published": "2025-01-28",
       "latest_published": "2025-01-28",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -777,10 +846,11 @@
       "name": "thebe-react",
       "repo": "jupyter-book/thebe",
       "reason": "declared here; registry links to a same-named repo (this repo's former home)",
-      "downloads_last_month": 17884,
+      "downloads_last_month": 18406,
       "dependents": 8,
       "last_published": "2025-01-28",
       "latest_published": "2025-01-28",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -792,6 +862,7 @@
       "dependents": 1,
       "last_published": "2025-07-07",
       "latest_published": "2025-07-07",
+      "archived": false,
       "attested": false,
       "requires_python": null
     },
@@ -804,6 +875,7 @@
       "dependents": 1,
       "last_published": "2026-11-20",
       "latest_published": "2026-11-20",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -816,6 +888,7 @@
       "dependents": 79,
       "last_published": "2026-11-21",
       "latest_published": "2026-11-21",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.11"
     },
@@ -828,6 +901,7 @@
       "dependents": 0,
       "last_published": "2026-09-07",
       "latest_published": "2026-09-07",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -836,10 +910,11 @@
       "name": "@jupyter-server/resource-usage",
       "repo": "jupyter-server/jupyter-resource-usage",
       "reason": "registry links to this repo",
-      "downloads_last_month": 2853,
+      "downloads_last_month": 2987,
       "dependents": 0,
       "last_published": "2026-11-16",
       "latest_published": "2026-11-16",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -851,6 +926,7 @@
       "dependents": 12,
       "last_published": "2026-11-16",
       "latest_published": "2026-11-16",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.10"
     },
@@ -859,10 +935,11 @@
       "name": "@jupyterlab/scheduler",
       "repo": "jupyter-server/jupyter-scheduler",
       "reason": "registry links to this repo",
-      "downloads_last_month": 309,
+      "downloads_last_month": 325,
       "dependents": 0,
       "last_published": "2025-05-16",
       "latest_published": "2025-05-16",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -874,6 +951,7 @@
       "dependents": 5,
       "last_published": "2026-08-07",
       "latest_published": "2026-08-07",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.9"
     },
@@ -886,6 +964,7 @@
       "dependents": 0,
       "last_published": "2026-12-07",
       "latest_published": "2026-12-07",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.10"
     },
@@ -898,6 +977,7 @@
       "dependents": 5066,
       "last_published": "2026-09-15",
       "latest_published": "2026-09-15",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -910,6 +990,7 @@
       "dependents": 326,
       "last_published": "2026-10-13",
       "latest_published": "2026-10-13",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.11"
     },
@@ -922,6 +1003,7 @@
       "dependents": 22,
       "last_published": "2022-07-14",
       "latest_published": "2022-07-14",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.7"
     },
@@ -934,6 +1016,7 @@
       "dependents": 5094,
       "last_published": "2026-01-14",
       "latest_published": "2026-01-14",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -942,10 +1025,11 @@
       "name": "@jupyter/ydoc",
       "repo": "jupyter-server/jupyter_ydoc",
       "reason": "registry links to this repo",
-      "downloads_last_month": 757388,
+      "downloads_last_month": 765606,
       "dependents": 1092,
       "last_published": "2026-11-02",
       "latest_published": "2026-11-02",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -957,6 +1041,7 @@
       "dependents": 125,
       "last_published": "2026-11-02",
       "latest_published": "2026-11-02",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.11"
     },
@@ -969,6 +1054,7 @@
       "dependents": 10,
       "last_published": "2026-10-23",
       "latest_published": "2026-10-23",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -981,6 +1067,7 @@
       "dependents": 0,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -993,6 +1080,7 @@
       "dependents": 0,
       "last_published": "2026-10-23",
       "latest_published": "2026-10-23",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1005,6 +1093,7 @@
       "dependents": 6,
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.11"
     },
@@ -1017,6 +1106,7 @@
       "dependents": 2,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1029,6 +1119,7 @@
       "dependents": 4,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1041,6 +1132,7 @@
       "dependents": 0,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1053,6 +1145,7 @@
       "dependents": 7,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1065,6 +1158,7 @@
       "dependents": 2,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1077,6 +1171,7 @@
       "dependents": 4,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1089,6 +1184,7 @@
       "dependents": 0,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1101,6 +1197,7 @@
       "dependents": 0,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1113,6 +1210,7 @@
       "dependents": 4,
       "last_published": "2026-10-23",
       "latest_published": "2026-10-23",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1125,6 +1223,7 @@
       "dependents": 0,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1137,6 +1236,7 @@
       "dependents": 6,
       "last_published": "2026-10-23",
       "latest_published": "2026-10-23",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1149,6 +1249,7 @@
       "dependents": 7,
       "last_published": "2026-10-23",
       "latest_published": "2026-10-23",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1161,6 +1262,7 @@
       "dependents": 3,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1173,6 +1275,7 @@
       "dependents": 4,
       "last_published": "2026-10-23",
       "latest_published": "2026-10-23",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1185,6 +1288,7 @@
       "dependents": 3,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1197,6 +1301,7 @@
       "dependents": 0,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1209,6 +1314,7 @@
       "dependents": 1,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1221,6 +1327,7 @@
       "dependents": 4,
       "last_published": "2026-11-09",
       "latest_published": "2026-11-09",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1233,6 +1340,7 @@
       "dependents": 0,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1245,6 +1353,7 @@
       "dependents": 2,
       "last_published": "2026-10-23",
       "latest_published": "2026-10-23",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1257,6 +1366,7 @@
       "dependents": 1,
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.11"
     },
@@ -1269,6 +1379,7 @@
       "dependents": 1,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1281,6 +1392,7 @@
       "dependents": 3,
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.11"
     },
@@ -1293,6 +1405,7 @@
       "dependents": 43,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1305,6 +1418,7 @@
       "dependents": 31,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1317,6 +1431,7 @@
       "dependents": 9,
       "last_published": "2026-11-24",
       "latest_published": "2026-11-24",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.11"
     },
@@ -1329,6 +1444,7 @@
       "dependents": 5,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1341,6 +1457,7 @@
       "dependents": 10,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1353,6 +1470,7 @@
       "dependents": 15,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1365,6 +1483,7 @@
       "dependents": 11,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1377,6 +1496,7 @@
       "dependents": 10,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1389,6 +1509,7 @@
       "dependents": 7,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1401,6 +1522,7 @@
       "dependents": 9,
       "last_published": "2026-10-23",
       "latest_published": "2026-10-23",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1413,6 +1535,7 @@
       "dependents": 4,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1425,6 +1548,7 @@
       "dependents": 5,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1437,6 +1561,7 @@
       "dependents": 1,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1449,6 +1574,7 @@
       "dependents": 2,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1461,6 +1587,7 @@
       "dependents": 5,
       "last_published": "2026-10-23",
       "latest_published": "2026-10-23",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1473,6 +1600,7 @@
       "dependents": 7,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1485,6 +1613,7 @@
       "dependents": 4,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1497,6 +1626,7 @@
       "dependents": 2,
       "last_published": "2026-08-05",
       "latest_published": "2026-08-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1509,6 +1639,7 @@
       "dependents": 14,
       "last_published": "2024-03-12",
       "latest_published": "2024-03-12",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -1521,6 +1652,7 @@
       "dependents": 1,
       "last_published": "2025-10-16",
       "latest_published": "2025-10-16",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1533,6 +1665,7 @@
       "dependents": 0,
       "last_published": "2024-03-13",
       "latest_published": "2024-03-13",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -1541,10 +1674,11 @@
       "name": "ipydatagrid",
       "repo": "jupyter-widgets/ipydatagrid",
       "reason": "registry links to this repo",
-      "downloads_last_month": 457,
+      "downloads_last_month": 485,
       "dependents": 0,
       "last_published": "2024-12-17",
       "latest_published": "2024-12-17",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -1556,6 +1690,7 @@
       "dependents": 35,
       "last_published": "2024-12-17",
       "latest_published": "2024-12-17",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.9"
     },
@@ -1564,10 +1699,11 @@
       "name": "jupyter-leaflet",
       "repo": "jupyter-widgets/ipyleaflet",
       "reason": "registry links to this repo",
-      "downloads_last_month": 5427,
+      "downloads_last_month": 5504,
       "dependents": 1,
       "last_published": "2025-06-13",
       "latest_published": "2025-06-13",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -1579,6 +1715,7 @@
       "dependents": 289,
       "last_published": "2025-06-13",
       "latest_published": "2025-06-13",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -1591,6 +1728,7 @@
       "dependents": 291,
       "last_published": "2025-06-13",
       "latest_published": "2025-06-13",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -1599,10 +1737,11 @@
       "name": "@jupyter-widgets/base",
       "repo": "jupyter-widgets/ipywidgets",
       "reason": "registry links to this repo",
-      "downloads_last_month": 532457,
+      "downloads_last_month": 515065,
       "dependents": 227,
       "last_published": "2026-08-18",
       "latest_published": "2026-08-18",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -1610,10 +1749,11 @@
       "name": "@jupyter-widgets/base-manager",
       "repo": "jupyter-widgets/ipywidgets",
       "reason": "registry links to this repo",
-      "downloads_last_month": 255084,
+      "downloads_last_month": 235665,
       "dependents": 60,
       "last_published": "2026-08-18",
       "latest_published": "2026-08-18",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -1621,10 +1761,11 @@
       "name": "@jupyter-widgets/controls",
       "repo": "jupyter-widgets/ipywidgets",
       "reason": "registry links to this repo",
-      "downloads_last_month": 457726,
+      "downloads_last_month": 440477,
       "dependents": 73,
       "last_published": "2026-08-18",
       "latest_published": "2026-08-18",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -1632,10 +1773,11 @@
       "name": "@jupyter-widgets/html-manager",
       "repo": "jupyter-widgets/ipywidgets",
       "reason": "registry links to this repo",
-      "downloads_last_month": 178301,
+      "downloads_last_month": 179120,
       "dependents": 32,
       "last_published": "2026-08-18",
       "latest_published": "2026-08-18",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -1643,10 +1785,11 @@
       "name": "@jupyter-widgets/jupyterlab-manager",
       "repo": "jupyter-widgets/ipywidgets",
       "reason": "registry links to this repo",
-      "downloads_last_month": 164949,
+      "downloads_last_month": 145594,
       "dependents": 49,
       "last_published": "2026-08-18",
       "latest_published": "2026-08-18",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -1654,10 +1797,11 @@
       "name": "@jupyter-widgets/output",
       "repo": "jupyter-widgets/ipywidgets",
       "reason": "registry links to this repo",
-      "downloads_last_month": 301332,
+      "downloads_last_month": 281657,
       "dependents": 56,
       "last_published": "2026-08-18",
       "latest_published": "2026-08-18",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -1665,10 +1809,11 @@
       "name": "@jupyter-widgets/schema",
       "repo": "jupyter-widgets/ipywidgets",
       "reason": "registry links to this repo",
-      "downloads_last_month": 177937,
+      "downloads_last_month": 178440,
       "dependents": 38,
       "last_published": "2024-08-22",
       "latest_published": "2024-08-22",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -1680,6 +1825,7 @@
       "dependents": 6668,
       "last_published": "2026-08-18",
       "latest_published": "2026-08-18",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.7"
     },
@@ -1692,6 +1838,7 @@
       "dependents": 6825,
       "last_published": "2026-08-18",
       "latest_published": "2026-08-18",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.7"
     },
@@ -1704,6 +1851,7 @@
       "dependents": 6800,
       "last_published": "2026-08-18",
       "latest_published": "2026-08-18",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.7"
     },
@@ -1712,10 +1860,11 @@
       "name": "@jupyter-widgets/jupyterlab-sidecar",
       "repo": "jupyter-widgets/jupyterlab-sidecar",
       "reason": "registry links to this repo",
-      "downloads_last_month": 164,
+      "downloads_last_month": 166,
       "dependents": 0,
       "last_published": "2026-02-27",
       "latest_published": "2026-02-27",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -1727,6 +1876,7 @@
       "dependents": 28,
       "last_published": "2026-02-27",
       "latest_published": "2026-02-27",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -1735,10 +1885,11 @@
       "name": "@jupyter-widgets/midicontrols",
       "repo": "jupyter-widgets/midicontrols",
       "reason": "registry links to this repo",
-      "downloads_last_month": 64,
+      "downloads_last_month": 65,
       "dependents": 0,
       "last_published": "2019-07-12",
       "latest_published": "2019-07-12",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -1750,6 +1901,7 @@
       "dependents": 0,
       "last_published": "2019-07-12",
       "latest_published": "2019-07-12",
+      "archived": false,
       "attested": false,
       "requires_python": null
     },
@@ -1758,10 +1910,11 @@
       "name": "jupyter-threejs",
       "repo": "jupyter-widgets/pythreejs",
       "reason": "registry links to this repo",
-      "downloads_last_month": 953,
+      "downloads_last_month": 921,
       "dependents": 4,
       "last_published": "2023-02-20",
       "latest_published": "2023-02-20",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -1773,6 +1926,7 @@
       "dependents": 122,
       "last_published": "2023-02-20",
       "latest_published": "2023-02-20",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.7"
     },
@@ -1785,6 +1939,7 @@
       "dependents": 573,
       "last_published": "2025-10-22",
       "latest_published": "2025-10-22",
+      "archived": false,
       "attested": false,
       "requires_python": null
     },
@@ -1797,6 +1952,7 @@
       "dependents": 4,
       "last_published": "2026-08-14",
       "latest_published": "2026-08-14",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.6"
     },
@@ -1809,6 +1965,7 @@
       "dependents": 2,
       "last_published": "2026-07-07",
       "latest_published": "2026-07-07",
+      "archived": false,
       "attested": false,
       "requires_python": null
     },
@@ -1821,6 +1978,7 @@
       "dependents": 0,
       "last_published": "2017-01-18",
       "latest_published": "2017-01-18",
+      "archived": false,
       "attested": false,
       "requires_python": null
     },
@@ -1833,6 +1991,7 @@
       "dependents": 1884,
       "last_published": "2024-08-30",
       "latest_published": "2024-08-30",
+      "archived": false,
       "attested": false,
       "requires_python": null
     },
@@ -1845,6 +2004,7 @@
       "dependents": 80,
       "last_published": "2022-08-25",
       "latest_published": "2022-08-25",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.7"
     },
@@ -1857,6 +2017,7 @@
       "dependents": 10,
       "last_published": "2023-12-28",
       "latest_published": "2023-12-28",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -1869,6 +2030,7 @@
       "dependents": 9153,
       "last_published": "2026-08-28",
       "latest_published": "2026-08-28",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1881,6 +2043,7 @@
       "dependents": 2012,
       "last_published": "2023-03-06",
       "latest_published": "2023-03-06",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.7"
     },
@@ -1893,6 +2056,7 @@
       "dependents": 11294,
       "last_published": "2025-10-16",
       "latest_published": "2025-10-16",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -1905,6 +2069,7 @@
       "dependents": 5239,
       "last_published": "2026-04-20",
       "latest_published": "2026-04-20",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.9"
     },
@@ -1917,6 +2082,7 @@
       "dependents": 0,
       "last_published": "2024-03-12",
       "latest_published": "2024-03-12",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -1929,6 +2095,7 @@
       "dependents": 554,
       "last_published": "2025-09-16",
       "latest_published": "2025-09-16",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.9"
     },
@@ -1941,6 +2108,7 @@
       "dependents": 6412,
       "last_published": "2026-06-05",
       "latest_published": "2026-06-05",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10.0"
     },
@@ -1953,6 +2121,7 @@
       "dependents": 6171,
       "last_published": "2026-10-12",
       "latest_published": "2026-10-12",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.9"
     },
@@ -1961,10 +2130,11 @@
       "name": "nbdime",
       "repo": "jupyter/nbdime",
       "reason": "registry links to this repo",
-      "downloads_last_month": 25471,
+      "downloads_last_month": 25690,
       "dependents": 18,
       "last_published": "2026-02-10",
       "latest_published": "2026-02-10",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -1972,10 +2142,11 @@
       "name": "nbdime-jupyterlab",
       "repo": "jupyter/nbdime",
       "reason": "registry links to this repo",
-      "downloads_last_month": 12629,
+      "downloads_last_month": 12619,
       "dependents": 4,
       "last_published": "2026-02-10",
       "latest_published": "2026-02-10",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -1987,6 +2158,7 @@
       "dependents": 52,
       "last_published": "2026-02-10",
       "latest_published": "2026-02-10",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.6"
     },
@@ -1995,10 +2167,11 @@
       "name": "nbformat-schema",
       "repo": "jupyter/nbformat",
       "reason": "registry links to this repo",
-      "downloads_last_month": 181,
+      "downloads_last_month": 182,
       "dependents": 0,
       "last_published": "2024-04-04",
       "latest_published": "2024-04-04",
+      "attested": true,
       "trusted_publishing": false
     },
     {
@@ -2010,6 +2183,7 @@
       "dependents": 8402,
       "last_published": "2026-08-17",
       "latest_published": "2026-08-17",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -2018,10 +2192,11 @@
       "name": "@jupyter/nbgrader",
       "repo": "jupyter/nbgrader",
       "reason": "registry links to this repo",
-      "downloads_last_month": 75,
+      "downloads_last_month": 77,
       "dependents": 0,
       "last_published": "2026-09-30",
       "latest_published": "2026-09-30",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -2029,10 +2204,11 @@
       "name": "nbgrader",
       "repo": "jupyter/nbgrader",
       "reason": "registry links to this repo",
-      "downloads_last_month": 94,
+      "downloads_last_month": 95,
       "dependents": 0,
       "last_published": "2024-03-26",
       "latest_published": "2024-03-26",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -2044,6 +2220,7 @@
       "dependents": 17,
       "last_published": "2026-09-30",
       "latest_published": "2026-09-30",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.11"
     },
@@ -2056,6 +2233,7 @@
       "dependents": 1,
       "last_published": "2017-10-15",
       "latest_published": "2017-10-15",
+      "archived": false,
       "attested": false,
       "requires_python": null
     },
@@ -2064,10 +2242,11 @@
       "name": "@jupyter-notebook/application",
       "repo": "jupyter/notebook",
       "reason": "registry links to this repo",
-      "downloads_last_month": 7862,
+      "downloads_last_month": 7922,
       "dependents": 22,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -2075,10 +2254,11 @@
       "name": "@jupyter-notebook/application-extension",
       "repo": "jupyter/notebook",
       "reason": "registry links to this repo",
-      "downloads_last_month": 3473,
+      "downloads_last_month": 3494,
       "dependents": 0,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -2086,10 +2266,11 @@
       "name": "@jupyter-notebook/console-extension",
       "repo": "jupyter/notebook",
       "reason": "registry links to this repo",
-      "downloads_last_month": 3254,
+      "downloads_last_month": 3280,
       "dependents": 0,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -2097,10 +2278,11 @@
       "name": "@jupyter-notebook/docmanager-extension",
       "repo": "jupyter/notebook",
       "reason": "registry links to this repo",
-      "downloads_last_month": 3346,
+      "downloads_last_month": 3370,
       "dependents": 0,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -2108,10 +2290,11 @@
       "name": "@jupyter-notebook/documentsearch-extension",
       "repo": "jupyter/notebook",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1873,
+      "downloads_last_month": 1908,
       "dependents": 0,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -2119,10 +2302,11 @@
       "name": "@jupyter-notebook/help-extension",
       "repo": "jupyter/notebook",
       "reason": "registry links to this repo",
-      "downloads_last_month": 3543,
+      "downloads_last_month": 3587,
       "dependents": 0,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -2130,10 +2314,11 @@
       "name": "@jupyter-notebook/lab-extension",
       "repo": "jupyter/notebook",
       "reason": "registry links to this repo",
-      "downloads_last_month": 2016,
+      "downloads_last_month": 2025,
       "dependents": 0,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -2141,10 +2326,11 @@
       "name": "@jupyter-notebook/notebook-extension",
       "repo": "jupyter/notebook",
       "reason": "registry links to this repo",
-      "downloads_last_month": 3390,
+      "downloads_last_month": 3386,
       "dependents": 0,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -2152,10 +2338,11 @@
       "name": "@jupyter-notebook/terminal-extension",
       "repo": "jupyter/notebook",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1943,
+      "downloads_last_month": 1961,
       "dependents": 0,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -2163,10 +2350,11 @@
       "name": "@jupyter-notebook/tree",
       "repo": "jupyter/notebook",
       "reason": "registry links to this repo",
-      "downloads_last_month": 4450,
+      "downloads_last_month": 4539,
       "dependents": 6,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -2174,10 +2362,11 @@
       "name": "@jupyter-notebook/tree-extension",
       "repo": "jupyter/notebook",
       "reason": "registry links to this repo",
-      "downloads_last_month": 3310,
+      "downloads_last_month": 3321,
       "dependents": 0,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -2185,10 +2374,11 @@
       "name": "@jupyter-notebook/ui-components",
       "repo": "jupyter/notebook",
       "reason": "registry links to this repo",
-      "downloads_last_month": 3629,
+      "downloads_last_month": 3648,
       "dependents": 2,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -2200,6 +2390,7 @@
       "dependents": 3038,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.10"
     },
@@ -2212,6 +2403,7 @@
       "dependents": 4491,
       "last_published": "2024-02-14",
       "latest_published": "2024-02-14",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.7"
     },
@@ -2224,6 +2416,7 @@
       "dependents": 0,
       "last_published": "2024-03-01",
       "latest_published": "2024-03-01",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.11"
     },
@@ -2236,6 +2429,7 @@
       "dependents": 0,
       "last_published": "2020-04-27",
       "latest_published": "2020-04-27",
+      "archived": false,
       "attested": false,
       "requires_python": null
     },
@@ -2248,6 +2442,7 @@
       "dependents": 27,
       "last_published": "2020-04-10",
       "latest_published": "2020-04-10",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.5"
     },
@@ -2260,6 +2455,7 @@
       "dependents": 5277,
       "last_published": "2024-03-12",
       "latest_published": "2024-03-12",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -2272,6 +2468,7 @@
       "dependents": 145,
       "last_published": "2022-02-23",
       "latest_published": "2022-02-23",
+      "archived": false,
       "attested": false,
       "requires_python": ">= 3.5"
     },
@@ -2284,6 +2481,7 @@
       "dependents": 0,
       "last_published": "2026-10-08",
       "latest_published": "2026-10-08",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.9"
     },
@@ -2296,6 +2494,7 @@
       "dependents": 0,
       "last_published": "2026-10-12",
       "latest_published": "2026-10-12",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.10"
     },
@@ -2308,6 +2507,7 @@
       "dependents": 0,
       "last_published": "2026-11-11",
       "latest_published": "2026-11-11",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.11"
     },
@@ -2320,6 +2520,7 @@
       "dependents": 0,
       "last_published": "2026-03-10",
       "latest_published": "2026-03-10",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -2332,6 +2533,7 @@
       "dependents": 5,
       "last_published": "2024-03-19",
       "latest_published": "2024-03-19",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.6"
     },
@@ -2340,10 +2542,11 @@
       "name": "@jupyterhub/binderhub-client",
       "repo": "jupyterhub/binderhub",
       "reason": "registry links to this repo",
-      "downloads_last_month": 256,
+      "downloads_last_month": 257,
       "dependents": 1,
       "last_published": "2025-09-09",
       "latest_published": "2025-09-09",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -2351,10 +2554,11 @@
       "name": "@jupyterhub/binderhub-react-components",
       "repo": "jupyterhub/binderhub",
       "reason": "registry links to this repo",
-      "downloads_last_month": 35,
+      "downloads_last_month": 32,
       "dependents": 0,
       "last_published": "2025-09-08",
       "latest_published": "2025-09-08",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -2366,6 +2570,7 @@
       "dependents": 0,
       "last_published": "2018-11-07",
       "latest_published": "2018-11-07",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.6"
     },
@@ -2378,6 +2583,7 @@
       "dependents": 0,
       "last_published": "2026-05-01",
       "latest_published": "2026-05-01",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.10"
     },
@@ -2386,10 +2592,11 @@
       "name": "configurable-http-proxy",
       "repo": "jupyterhub/configurable-http-proxy",
       "reason": "registry links to this repo",
-      "downloads_last_month": 39160,
+      "downloads_last_month": 39914,
       "dependents": 1,
       "last_published": "2026-10-31",
       "latest_published": "2026-10-31",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -2401,6 +2608,7 @@
       "dependents": 0,
       "last_published": "2023-01-02",
       "latest_published": "2023-01-02",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -2413,6 +2621,7 @@
       "dependents": 10,
       "last_published": "2025-02-12",
       "latest_published": "2025-02-12",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.9"
     },
@@ -2425,6 +2634,7 @@
       "dependents": 71,
       "last_published": "2025-12-11",
       "latest_published": "2025-12-11",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.9"
     },
@@ -2437,6 +2647,7 @@
       "dependents": 0,
       "last_published": "2025-03-28",
       "latest_published": "2025-03-28",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.6"
     },
@@ -2449,6 +2660,7 @@
       "dependents": 0,
       "last_published": "2022-04-20",
       "latest_published": "2022-04-20",
+      "archived": false,
       "attested": false,
       "requires_python": null
     },
@@ -2461,6 +2673,7 @@
       "dependents": 0,
       "last_published": "2025-04-11",
       "latest_published": "2025-04-11",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.8"
     },
@@ -2473,6 +2686,7 @@
       "dependents": 1,
       "last_published": "2026-05-12",
       "latest_published": "2026-05-12",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -2481,10 +2695,11 @@
       "name": "@jupyterhub/jupyter-server-proxy",
       "repo": "jupyterhub/jupyter-server-proxy",
       "reason": "registry links to this repo",
-      "downloads_last_month": 392,
+      "downloads_last_month": 391,
       "dependents": 0,
       "last_published": "2026-11-11",
       "latest_published": "2026-11-11",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -2496,6 +2711,7 @@
       "dependents": 195,
       "last_published": "2026-11-11",
       "latest_published": "2026-11-11",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.10"
     },
@@ -2508,6 +2724,7 @@
       "dependents": 0,
       "last_published": "2019-01-03",
       "latest_published": "2019-01-03",
+      "archived": false,
       "attested": false,
       "requires_python": null
     },
@@ -2516,10 +2733,11 @@
       "name": "jupyterhub-deps",
       "repo": "jupyterhub/jupyterhub",
       "reason": "declared here; registry links to a same-named repo (this repo's former home)",
-      "downloads_last_month": 23,
+      "downloads_last_month": 25,
       "dependents": 0,
       "last_published": "2023-07-19",
       "latest_published": "2023-07-19",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -2531,6 +2749,7 @@
       "dependents": 157,
       "last_published": "2026-11-05",
       "latest_published": "2026-11-05",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.10"
     },
@@ -2543,6 +2762,7 @@
       "dependents": 0,
       "last_published": "2026-06-16",
       "latest_published": "2026-06-16",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.7"
     },
@@ -2555,6 +2775,7 @@
       "dependents": 0,
       "last_published": "2023-09-19",
       "latest_published": "2023-09-19",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -2567,6 +2788,7 @@
       "dependents": 0,
       "last_published": "2026-05-27",
       "latest_published": "2026-05-27",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.10"
     },
@@ -2579,6 +2801,7 @@
       "dependents": 6,
       "last_published": "2026-11-09",
       "latest_published": "2026-11-09",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -2591,6 +2814,7 @@
       "dependents": 0,
       "last_published": "2024-11-06",
       "latest_published": "2024-11-06",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.9"
     },
@@ -2603,6 +2827,7 @@
       "dependents": 0,
       "last_published": "2026-03-26",
       "latest_published": "2026-03-26",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.8"
     },
@@ -2615,6 +2840,7 @@
       "dependents": 1,
       "last_published": "2026-11-06",
       "latest_published": "2026-11-06",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.10"
     },
@@ -2627,6 +2853,7 @@
       "dependents": 6,
       "last_published": "2026-03-31",
       "latest_published": "2026-03-31",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -2639,6 +2866,7 @@
       "dependents": 0,
       "last_published": "2021-11-28",
       "latest_published": "2021-11-28",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -2651,6 +2879,7 @@
       "dependents": 0,
       "last_published": "2021-11-28",
       "latest_published": "2021-11-28",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -2663,6 +2892,7 @@
       "dependents": 0,
       "last_published": "2021-11-28",
       "latest_published": "2021-11-28",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -2675,6 +2905,7 @@
       "dependents": 18,
       "last_published": "2026-11-09",
       "latest_published": "2026-11-09",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.10"
     },
@@ -2687,6 +2918,7 @@
       "dependents": 0,
       "last_published": "2023-04-25",
       "latest_published": "2023-04-25",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -2699,6 +2931,7 @@
       "dependents": 14,
       "last_published": "2026-04-23",
       "latest_published": "2026-04-23",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -2711,6 +2944,7 @@
       "dependents": 208,
       "last_published": "2023-05-18",
       "latest_published": "2023-05-18",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -2723,6 +2957,7 @@
       "dependents": 0,
       "last_published": "2025-10-17",
       "latest_published": "2025-10-17",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.9"
     },
@@ -2735,6 +2970,7 @@
       "dependents": 4,
       "last_published": "2024-10-20",
       "latest_published": "2024-10-20",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -2747,6 +2983,7 @@
       "dependents": 0,
       "last_published": "2023-05-22",
       "latest_published": "2023-05-22",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -2759,6 +2996,7 @@
       "dependents": 1,
       "last_published": "2025-03-28",
       "latest_published": "2025-03-28",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -2771,6 +3009,7 @@
       "dependents": 0,
       "last_published": "2022-03-02",
       "latest_published": "2022-03-02",
+      "archived": false,
       "attested": false,
       "requires_python": null
     },
@@ -2779,10 +3018,11 @@
       "name": "@jupyter/eslint-plugin",
       "repo": "jupyterlab/eslint-plugin",
       "reason": "registry links to this repo",
-      "downloads_last_month": 49225,
+      "downloads_last_month": 49232,
       "dependents": 0,
       "last_published": "2026-11-27",
       "latest_published": "2026-11-27",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -2794,6 +3034,7 @@
       "dependents": 0,
       "last_published": "2022-03-01",
       "latest_published": "2022-03-01",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.6"
     },
@@ -2806,6 +3047,7 @@
       "dependents": 1,
       "last_published": "2026-09-18",
       "latest_published": "2026-09-18",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -2818,6 +3060,7 @@
       "dependents": 1,
       "last_published": "2025-07-24",
       "latest_published": "2025-07-24",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.9"
     },
@@ -2830,6 +3073,7 @@
       "dependents": 9,
       "last_published": "2026-09-03",
       "latest_published": "2026-09-03",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.9"
     },
@@ -2842,6 +3086,7 @@
       "dependents": 0,
       "last_published": "2026-10-16",
       "latest_published": "2026-10-16",
+      "archived": false,
       "attested": false,
       "requires_python": null
     },
@@ -2850,10 +3095,11 @@
       "name": "@jupyter-ai/agent-lite",
       "repo": "jupyterlab/jupyter-ai-lite",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1128,
+      "downloads_last_month": 1144,
       "dependents": 3,
       "last_published": "2026-11-23",
       "latest_published": "2026-11-23",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -2861,10 +3107,11 @@
       "name": "@jupyter-ai/jupyternaut-lite",
       "repo": "jupyterlab/jupyter-ai-lite",
       "reason": "registry links to this repo",
-      "downloads_last_month": 790,
+      "downloads_last_month": 804,
       "dependents": 0,
       "last_published": "2026-11-23",
       "latest_published": "2026-11-23",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -2876,6 +3123,7 @@
       "dependents": 5,
       "last_published": "2026-11-23",
       "latest_published": "2026-11-23",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.10"
     },
@@ -2888,6 +3136,7 @@
       "dependents": 1,
       "last_published": "2026-11-23",
       "latest_published": "2026-11-23",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.10"
     },
@@ -2900,6 +3149,7 @@
       "dependents": 2,
       "last_published": "2026-11-23",
       "latest_published": "2026-11-23",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.10"
     },
@@ -2908,10 +3158,11 @@
       "name": "@jupyter/builder",
       "repo": "jupyterlab/jupyter-builder",
       "reason": "registry links to this repo",
-      "downloads_last_month": 104598,
+      "downloads_last_month": 105843,
       "dependents": 0,
       "last_published": "2026-11-27",
       "latest_published": "2026-11-27",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -2923,6 +3174,7 @@
       "dependents": 3958,
       "last_published": "2026-11-27",
       "latest_published": "2026-11-27",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.11"
     },
@@ -2931,10 +3183,11 @@
       "name": "@jupyter/chat",
       "repo": "jupyterlab/jupyter-chat",
       "reason": "registry links to this repo",
-      "downloads_last_month": 5765,
+      "downloads_last_month": 5767,
       "dependents": 12,
       "last_published": "2026-11-27",
       "latest_published": "2026-11-27",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -2942,10 +3195,11 @@
       "name": "jupyterlab-chat",
       "repo": "jupyterlab/jupyter-chat",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1108,
+      "downloads_last_month": 1026,
       "dependents": 2,
       "last_published": "2026-11-27",
       "latest_published": "2026-11-27",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -2953,10 +3207,11 @@
       "name": "jupyterlab-chat-extension",
       "repo": "jupyterlab/jupyter-chat",
       "reason": "registry links to this repo",
-      "downloads_last_month": 982,
+      "downloads_last_month": 894,
       "dependents": 0,
       "last_published": "2026-11-27",
       "latest_published": "2026-11-27",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -2968,6 +3223,7 @@
       "dependents": 15,
       "last_published": "2026-11-27",
       "latest_published": "2026-11-27",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.11"
     },
@@ -2976,10 +3232,11 @@
       "name": "@jupyter/collaboration",
       "repo": "jupyterlab/jupyter-collaboration",
       "reason": "registry links to this repo",
-      "downloads_last_month": 19745,
+      "downloads_last_month": 20109,
       "dependents": 17,
       "last_published": "2026-11-16",
       "latest_published": "2026-09-20",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -2987,10 +3244,11 @@
       "name": "@jupyter/collaboration-extension",
       "repo": "jupyterlab/jupyter-collaboration",
       "reason": "registry links to this repo",
-      "downloads_last_month": 12432,
+      "downloads_last_month": 12462,
       "dependents": 9,
       "last_published": "2026-11-16",
       "latest_published": "2026-09-20",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -2998,10 +3256,11 @@
       "name": "@jupyter/collaborative-drive",
       "repo": "jupyterlab/jupyter-collaboration",
       "reason": "registry links to this repo",
-      "downloads_last_month": 122200,
+      "downloads_last_month": 101584,
       "dependents": 26,
       "last_published": "2026-11-16",
       "latest_published": "2026-09-20",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3009,10 +3268,11 @@
       "name": "@jupyter/docprovider",
       "repo": "jupyterlab/jupyter-collaboration",
       "reason": "registry links to this repo",
-      "downloads_last_month": 16013,
+      "downloads_last_month": 16109,
       "dependents": 15,
       "last_published": "2026-11-16",
       "latest_published": "2026-09-20",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3020,10 +3280,11 @@
       "name": "@jupyter/docprovider-extension",
       "repo": "jupyterlab/jupyter-collaboration",
       "reason": "registry links to this repo",
-      "downloads_last_month": 12111,
+      "downloads_last_month": 12125,
       "dependents": 9,
       "last_published": "2026-11-16",
       "latest_published": "2026-09-20",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3035,6 +3296,7 @@
       "dependents": 29,
       "last_published": "2026-11-16",
       "latest_published": "2026-09-20",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -3047,6 +3309,7 @@
       "dependents": 38,
       "last_published": "2026-11-16",
       "latest_published": "2026-09-20",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -3059,6 +3322,7 @@
       "dependents": 39,
       "last_published": "2026-11-16",
       "latest_published": "2026-09-20",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -3071,6 +3335,7 @@
       "dependents": 32,
       "last_published": "2026-11-16",
       "latest_published": "2026-09-20",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -3079,10 +3344,11 @@
       "name": "@jupyterlab/fasta-extension",
       "repo": "jupyterlab/jupyter-renderers",
       "reason": "registry links to this repo",
-      "downloads_last_month": 127,
+      "downloads_last_month": 129,
       "dependents": 0,
       "last_published": "2023-08-01",
       "latest_published": "2023-08-01",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -3090,10 +3356,11 @@
       "name": "@jupyterlab/geojson-extension",
       "repo": "jupyterlab/jupyter-renderers",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1588,
+      "downloads_last_month": 1671,
       "dependents": 0,
       "last_published": "2023-08-01",
       "latest_published": "2023-08-01",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -3101,10 +3368,11 @@
       "name": "@jupyterlab/katex-extension",
       "repo": "jupyterlab/jupyter-renderers",
       "reason": "registry links to this repo",
-      "downloads_last_month": 162,
+      "downloads_last_month": 165,
       "dependents": 0,
       "last_published": "2023-08-01",
       "latest_published": "2023-08-01",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -3112,10 +3380,11 @@
       "name": "@jupyterlab/mathjax2-extension",
       "repo": "jupyterlab/jupyter-renderers",
       "reason": "registry links to this repo",
-      "downloads_last_month": 12979,
+      "downloads_last_month": 13130,
       "dependents": 4,
       "last_published": "2024-08-26",
       "latest_published": "2023-08-01",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -3123,10 +3392,11 @@
       "name": "@jupyterlab/vega3-extension",
       "repo": "jupyterlab/jupyter-renderers",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1074,
+      "downloads_last_month": 1146,
       "dependents": 0,
       "last_published": "2023-08-01",
       "latest_published": "2023-08-01",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -3138,6 +3408,7 @@
       "dependents": 1,
       "last_published": "2023-05-23",
       "latest_published": "2023-05-23",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -3150,6 +3421,7 @@
       "dependents": 2,
       "last_published": "2023-05-23",
       "latest_published": "2023-05-23",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -3162,6 +3434,7 @@
       "dependents": 2,
       "last_published": "2023-05-23",
       "latest_published": "2023-05-23",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -3174,6 +3447,7 @@
       "dependents": 0,
       "last_published": "2023-05-23",
       "latest_published": "2023-05-23",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -3186,6 +3460,7 @@
       "dependents": 0,
       "last_published": "2023-05-23",
       "latest_published": "2023-05-23",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -3194,10 +3469,11 @@
       "name": "@jupyterlab/application",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 441186,
+      "downloads_last_month": 426332,
       "dependents": 703,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3205,10 +3481,11 @@
       "name": "@jupyterlab/application-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 192879,
+      "downloads_last_month": 173287,
       "dependents": 18,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3216,10 +3493,11 @@
       "name": "@jupyterlab/apputils",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 647694,
+      "downloads_last_month": 633144,
       "dependents": 768,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3227,10 +3505,11 @@
       "name": "@jupyterlab/apputils-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 194027,
+      "downloads_last_month": 174542,
       "dependents": 20,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3238,10 +3517,11 @@
       "name": "@jupyterlab/attachments",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 359890,
+      "downloads_last_month": 343763,
       "dependents": 339,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3249,10 +3529,11 @@
       "name": "@jupyterlab/audio-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 43799,
+      "downloads_last_month": 44351,
       "dependents": 1,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3260,10 +3541,11 @@
       "name": "@jupyterlab/buildutils",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 78868,
+      "downloads_last_month": 79539,
       "dependents": 1,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3271,10 +3553,11 @@
       "name": "@jupyterlab/cell-toolbar",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 198649,
+      "downloads_last_month": 179232,
       "dependents": 23,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3282,10 +3565,11 @@
       "name": "@jupyterlab/cell-toolbar-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 188052,
+      "downloads_last_month": 168427,
       "dependents": 16,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3293,10 +3577,11 @@
       "name": "@jupyterlab/cells",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 373438,
+      "downloads_last_month": 357287,
       "dependents": 336,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3304,10 +3589,11 @@
       "name": "@jupyterlab/celltags-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 61230,
+      "downloads_last_month": 61889,
       "dependents": 1,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3315,10 +3601,11 @@
       "name": "@jupyterlab/codeeditor",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 502767,
+      "downloads_last_month": 487810,
       "dependents": 738,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3326,10 +3613,11 @@
       "name": "@jupyterlab/codemirror",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 458015,
+      "downloads_last_month": 442107,
       "dependents": 389,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3337,10 +3625,11 @@
       "name": "@jupyterlab/codemirror-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 194005,
+      "downloads_last_month": 174458,
       "dependents": 20,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3348,10 +3637,11 @@
       "name": "@jupyterlab/completer",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 212720,
+      "downloads_last_month": 193615,
       "dependents": 60,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3359,10 +3649,11 @@
       "name": "@jupyterlab/completer-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 191855,
+      "downloads_last_month": 172278,
       "dependents": 17,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3370,10 +3661,11 @@
       "name": "@jupyterlab/console",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 256310,
+      "downloads_last_month": 237417,
       "dependents": 97,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3381,10 +3673,11 @@
       "name": "@jupyterlab/console-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 84454,
+      "downloads_last_month": 85489,
       "dependents": 18,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3392,10 +3685,11 @@
       "name": "@jupyterlab/core-meta",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 119905,
+      "downloads_last_month": 121342,
       "dependents": 2,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3403,10 +3697,11 @@
       "name": "@jupyterlab/coreutils",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 957501,
+      "downloads_last_month": 948342,
       "dependents": 1098,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3414,10 +3709,11 @@
       "name": "@jupyterlab/csvviewer",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 189186,
+      "downloads_last_month": 169410,
       "dependents": 20,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3425,10 +3721,11 @@
       "name": "@jupyterlab/csvviewer-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 188334,
+      "downloads_last_month": 168606,
       "dependents": 16,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3436,10 +3733,11 @@
       "name": "@jupyterlab/debugger",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 81963,
+      "downloads_last_month": 82971,
       "dependents": 7,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3447,10 +3745,11 @@
       "name": "@jupyterlab/debugger-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 61578,
+      "downloads_last_month": 62186,
       "dependents": 1,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3458,10 +3757,11 @@
       "name": "@jupyterlab/docmanager",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 391421,
+      "downloads_last_month": 376010,
       "dependents": 416,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3469,10 +3769,11 @@
       "name": "@jupyterlab/docmanager-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 196129,
+      "downloads_last_month": 176653,
       "dependents": 26,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3480,10 +3781,11 @@
       "name": "@jupyterlab/docregistry",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 456873,
+      "downloads_last_month": 442271,
       "dependents": 725,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3491,10 +3793,11 @@
       "name": "@jupyterlab/documentsearch",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 356127,
+      "downloads_last_month": 340509,
       "dependents": 396,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3502,10 +3805,11 @@
       "name": "@jupyterlab/documentsearch-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 189843,
+      "downloads_last_month": 170253,
       "dependents": 16,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3513,10 +3817,11 @@
       "name": "@jupyterlab/extensionmanager",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 62867,
+      "downloads_last_month": 63477,
       "dependents": 8,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3524,10 +3829,11 @@
       "name": "@jupyterlab/extensionmanager-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 59935,
+      "downloads_last_month": 60535,
       "dependents": 1,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3535,10 +3841,11 @@
       "name": "@jupyterlab/filebrowser",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 385862,
+      "downloads_last_month": 370524,
       "dependents": 399,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3546,10 +3853,11 @@
       "name": "@jupyterlab/filebrowser-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 190389,
+      "downloads_last_month": 170710,
       "dependents": 18,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3557,10 +3865,11 @@
       "name": "@jupyterlab/fileeditor",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 228678,
+      "downloads_last_month": 209952,
       "dependents": 100,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3568,10 +3877,11 @@
       "name": "@jupyterlab/fileeditor-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 189993,
+      "downloads_last_month": 170303,
       "dependents": 16,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3579,10 +3889,11 @@
       "name": "@jupyterlab/galata",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 25348,
+      "downloads_last_month": 25806,
       "dependents": 1,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3590,10 +3901,11 @@
       "name": "@jupyterlab/help-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 62604,
+      "downloads_last_month": 63152,
       "dependents": 1,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3601,10 +3913,11 @@
       "name": "@jupyterlab/htmlviewer",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 167202,
+      "downloads_last_month": 147040,
       "dependents": 4,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3612,10 +3925,11 @@
       "name": "@jupyterlab/htmlviewer-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 166973,
+      "downloads_last_month": 146811,
       "dependents": 1,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3623,10 +3937,11 @@
       "name": "@jupyterlab/hub-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 59414,
+      "downloads_last_month": 60016,
       "dependents": 2,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3634,10 +3949,11 @@
       "name": "@jupyterlab/imageviewer",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 168496,
+      "downloads_last_month": 148307,
       "dependents": 6,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3645,10 +3961,11 @@
       "name": "@jupyterlab/imageviewer-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 168441,
+      "downloads_last_month": 148294,
       "dependents": 2,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3656,10 +3973,11 @@
       "name": "@jupyterlab/inspector",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 171523,
+      "downloads_last_month": 151459,
       "dependents": 6,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3667,10 +3985,11 @@
       "name": "@jupyterlab/inspector-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 165275,
+      "downloads_last_month": 145125,
       "dependents": 1,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3678,10 +3997,11 @@
       "name": "@jupyterlab/javascript-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 217685,
+      "downloads_last_month": 198933,
       "dependents": 32,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3689,10 +4009,11 @@
       "name": "@jupyterlab/json-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 213525,
+      "downloads_last_month": 194649,
       "dependents": 34,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3700,10 +4021,11 @@
       "name": "@jupyterlab/launcher",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 236892,
+      "downloads_last_month": 217468,
       "dependents": 109,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3711,10 +4033,11 @@
       "name": "@jupyterlab/launcher-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 80347,
+      "downloads_last_month": 81394,
       "dependents": 17,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3722,10 +4045,11 @@
       "name": "@jupyterlab/logconsole",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 234559,
+      "downloads_last_month": 216037,
       "dependents": 100,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3733,10 +4057,11 @@
       "name": "@jupyterlab/logconsole-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 165645,
+      "downloads_last_month": 145481,
       "dependents": 1,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3744,10 +4069,11 @@
       "name": "@jupyterlab/lsp",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 317604,
+      "downloads_last_month": 301390,
       "dependents": 340,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3755,10 +4081,11 @@
       "name": "@jupyterlab/lsp-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 178891,
+      "downloads_last_month": 159288,
       "dependents": 16,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3766,10 +4093,11 @@
       "name": "@jupyterlab/mainmenu",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 266120,
+      "downloads_last_month": 247726,
       "dependents": 178,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3777,10 +4105,11 @@
       "name": "@jupyterlab/mainmenu-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 191675,
+      "downloads_last_month": 172106,
       "dependents": 17,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3788,10 +4117,11 @@
       "name": "@jupyterlab/markdownviewer",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 194604,
+      "downloads_last_month": 175035,
       "dependents": 41,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3799,10 +4129,11 @@
       "name": "@jupyterlab/markdownviewer-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 191906,
+      "downloads_last_month": 172336,
       "dependents": 19,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3810,10 +4141,11 @@
       "name": "@jupyterlab/markedparser-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 278923,
+      "downloads_last_month": 262444,
       "dependents": 318,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3821,10 +4153,11 @@
       "name": "@jupyterlab/mathjax-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 188795,
+      "downloads_last_month": 169472,
       "dependents": 20,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3832,10 +4165,11 @@
       "name": "@jupyterlab/mermaid",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 277264,
+      "downloads_last_month": 260784,
       "dependents": 325,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3843,10 +4177,11 @@
       "name": "@jupyterlab/mermaid-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 154577,
+      "downloads_last_month": 134389,
       "dependents": 1,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3854,10 +4189,11 @@
       "name": "@jupyterlab/metadataform",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 182702,
+      "downloads_last_month": 163108,
       "dependents": 21,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3865,10 +4201,11 @@
       "name": "@jupyterlab/metadataform-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 51569,
+      "downloads_last_month": 52144,
       "dependents": 1,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3876,10 +4213,11 @@
       "name": "@jupyterlab/metapackage",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 12716,
+      "downloads_last_month": 12724,
       "dependents": 0,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3887,10 +4225,11 @@
       "name": "@jupyterlab/nbconvert-css",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 34673,
+      "downloads_last_month": 35162,
       "dependents": 18,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3898,10 +4237,11 @@
       "name": "@jupyterlab/nbformat",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1087752,
+      "downloads_last_month": 1078930,
       "dependents": 1124,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3909,10 +4249,11 @@
       "name": "@jupyterlab/notebook",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 367665,
+      "downloads_last_month": 351473,
       "dependents": 311,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3920,10 +4261,11 @@
       "name": "@jupyterlab/notebook-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 196675,
+      "downloads_last_month": 177116,
       "dependents": 19,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3931,10 +4273,11 @@
       "name": "@jupyterlab/observables",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 651275,
+      "downloads_last_month": 638590,
       "dependents": 791,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3942,10 +4285,11 @@
       "name": "@jupyterlab/outputarea",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 503439,
+      "downloads_last_month": 487009,
       "dependents": 354,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3953,10 +4297,11 @@
       "name": "@jupyterlab/pdf-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 167124,
+      "downloads_last_month": 147035,
       "dependents": 1,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3964,10 +4309,11 @@
       "name": "@jupyterlab/pluginmanager",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 159856,
+      "downloads_last_month": 139782,
       "dependents": 16,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3975,10 +4321,11 @@
       "name": "@jupyterlab/pluginmanager-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 47553,
+      "downloads_last_month": 48106,
       "dependents": 1,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3986,10 +4333,11 @@
       "name": "@jupyterlab/property-inspector",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 192378,
+      "downloads_last_month": 172816,
       "dependents": 22,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -3997,10 +4345,11 @@
       "name": "@jupyterlab/rendermime",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 649387,
+      "downloads_last_month": 633786,
       "dependents": 748,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4008,10 +4357,11 @@
       "name": "@jupyterlab/rendermime-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 191069,
+      "downloads_last_month": 172076,
       "dependents": 20,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4019,10 +4369,11 @@
       "name": "@jupyterlab/rendermime-interfaces",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 586986,
+      "downloads_last_month": 572074,
       "dependents": 1150,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4030,10 +4381,11 @@
       "name": "@jupyterlab/running",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 194247,
+      "downloads_last_month": 174689,
       "dependents": 26,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4041,10 +4393,11 @@
       "name": "@jupyterlab/running-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 168889,
+      "downloads_last_month": 148809,
       "dependents": 2,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4052,10 +4405,11 @@
       "name": "@jupyterlab/services",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1040696,
+      "downloads_last_month": 1035166,
       "dependents": 1086,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4063,10 +4417,11 @@
       "name": "@jupyterlab/services-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 152164,
+      "downloads_last_month": 131962,
       "dependents": 2,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4074,10 +4429,11 @@
       "name": "@jupyterlab/settingeditor",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 171336,
+      "downloads_last_month": 151277,
       "dependents": 4,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4085,10 +4441,11 @@
       "name": "@jupyterlab/settingeditor-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 170776,
+      "downloads_last_month": 150736,
       "dependents": 2,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4096,10 +4453,11 @@
       "name": "@jupyterlab/settingregistry",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 878235,
+      "downloads_last_month": 867298,
       "dependents": 1106,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4107,10 +4465,11 @@
       "name": "@jupyterlab/shortcuts-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 187625,
+      "downloads_last_month": 167840,
       "dependents": 10,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4118,10 +4477,11 @@
       "name": "@jupyterlab/statedb",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 876980,
+      "downloads_last_month": 865867,
       "dependents": 1109,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4129,10 +4489,11 @@
       "name": "@jupyterlab/statusbar",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 593867,
+      "downloads_last_month": 579125,
       "dependents": 771,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4140,10 +4501,11 @@
       "name": "@jupyterlab/statusbar-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 82719,
+      "downloads_last_month": 83874,
       "dependents": 17,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4151,10 +4513,11 @@
       "name": "@jupyterlab/template",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 3471,
+      "downloads_last_month": 3464,
       "dependents": 0,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4162,10 +4525,11 @@
       "name": "@jupyterlab/terminal",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 91119,
+      "downloads_last_month": 92398,
       "dependents": 72,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4173,10 +4537,11 @@
       "name": "@jupyterlab/terminal-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 61790,
+      "downloads_last_month": 62383,
       "dependents": 2,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4184,10 +4549,11 @@
       "name": "@jupyterlab/testutils",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 71849,
+      "downloads_last_month": 73099,
       "dependents": 13,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4195,10 +4561,11 @@
       "name": "@jupyterlab/theme-dark-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 104170,
+      "downloads_last_month": 105529,
       "dependents": 22,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4206,10 +4573,11 @@
       "name": "@jupyterlab/theme-dark-high-contrast-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 47926,
+      "downloads_last_month": 48489,
       "dependents": 1,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4217,10 +4585,11 @@
       "name": "@jupyterlab/theme-light-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 232460,
+      "downloads_last_month": 213683,
       "dependents": 38,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4228,10 +4597,11 @@
       "name": "@jupyterlab/toc",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 338254,
+      "downloads_last_month": 322396,
       "dependents": 360,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4239,10 +4609,11 @@
       "name": "@jupyterlab/toc-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 189151,
+      "downloads_last_month": 169583,
       "dependents": 16,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4250,10 +4621,11 @@
       "name": "@jupyterlab/tooltip",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 172131,
+      "downloads_last_month": 151994,
       "dependents": 4,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4261,10 +4633,11 @@
       "name": "@jupyterlab/tooltip-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 169662,
+      "downloads_last_month": 149533,
       "dependents": 1,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4272,10 +4645,11 @@
       "name": "@jupyterlab/translation",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 582380,
+      "downloads_last_month": 567813,
       "dependents": 783,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4283,10 +4657,11 @@
       "name": "@jupyterlab/translation-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 189390,
+      "downloads_last_month": 169813,
       "dependents": 18,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4294,10 +4669,11 @@
       "name": "@jupyterlab/ui-components",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 607801,
+      "downloads_last_month": 593964,
       "dependents": 778,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4305,10 +4681,11 @@
       "name": "@jupyterlab/ui-components-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 190808,
+      "downloads_last_month": 171245,
       "dependents": 17,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4316,10 +4693,11 @@
       "name": "@jupyterlab/vega5-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 168442,
+      "downloads_last_month": 148433,
       "dependents": 4,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4327,10 +4705,11 @@
       "name": "@jupyterlab/video-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 43715,
+      "downloads_last_month": 44274,
       "dependents": 1,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4338,10 +4717,11 @@
       "name": "@jupyterlab/workspaces",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 178095,
+      "downloads_last_month": 158604,
       "dependents": 22,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4349,10 +4729,11 @@
       "name": "@jupyterlab/workspaces-extension",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 151196,
+      "downloads_last_month": 131018,
       "dependents": 1,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4360,10 +4741,11 @@
       "name": "jupyterlab",
       "repo": "jupyterlab/jupyterlab",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1015,
+      "downloads_last_month": 1036,
       "dependents": 1,
       "last_published": "2017-03-13",
       "latest_published": "2017-03-13",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -4375,6 +4757,7 @@
       "dependents": 3937,
       "last_published": "2026-12-03",
       "latest_published": "2026-12-03",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.10"
     },
@@ -4383,10 +4766,11 @@
       "name": "@jupyterlab/commenting-extension",
       "repo": "jupyterlab/jupyterlab-commenting",
       "reason": "registry links to this repo",
-      "downloads_last_month": 51,
+      "downloads_last_month": 49,
       "dependents": 0,
       "last_published": "2020-05-01",
       "latest_published": "2020-05-01",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -4394,10 +4778,11 @@
       "name": "jupyterlab-commenting",
       "repo": "jupyterlab/jupyterlab-commenting",
       "reason": "registry links to this repo",
-      "downloads_last_month": 15,
+      "downloads_last_month": 17,
       "dependents": 0,
       "last_published": "2019-07-03",
       "latest_published": "2019-07-03",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -4405,10 +4790,11 @@
       "name": "@jupyterlab/git",
       "repo": "jupyterlab/jupyterlab-git",
       "reason": "registry links to this repo",
-      "downloads_last_month": 5261,
+      "downloads_last_month": 5328,
       "dependents": 1,
       "last_published": "2026-10-07",
       "latest_published": "2026-10-07",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4420,6 +4806,7 @@
       "dependents": 19,
       "last_published": "2026-10-07",
       "latest_published": "2026-10-07",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -4432,6 +4819,7 @@
       "dependents": 21,
       "last_published": "2026-10-07",
       "latest_published": "2026-10-07",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -4440,10 +4828,11 @@
       "name": "@jupyterlab/github",
       "repo": "jupyterlab/jupyterlab-github",
       "reason": "registry links to this repo",
-      "downloads_last_month": 306,
+      "downloads_last_month": 311,
       "dependents": 0,
       "last_published": "2023-08-02",
       "latest_published": "2023-08-02",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -4455,6 +4844,7 @@
       "dependents": 0,
       "last_published": "2023-08-03",
       "latest_published": "2023-08-03",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -4463,10 +4853,11 @@
       "name": "@jupyterlab/hdf5",
       "repo": "jupyterlab/jupyterlab-hdf5",
       "reason": "registry links to this repo",
-      "downloads_last_month": 142,
+      "downloads_last_month": 127,
       "dependents": 0,
       "last_published": "2023-03-08",
       "latest_published": "2023-03-08",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -4478,6 +4869,7 @@
       "dependents": 1,
       "last_published": "2023-03-08",
       "latest_published": "2023-03-08",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.6"
     },
@@ -4490,6 +4882,7 @@
       "dependents": 0,
       "last_published": "2025-12-17",
       "latest_published": "2025-12-17",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4501,6 +4894,7 @@
       "dependents": 1,
       "last_published": "2025-12-17",
       "latest_published": "2025-12-17",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -4513,6 +4907,7 @@
       "dependents": 0,
       "last_published": "2024-05-15",
       "latest_published": "2024-05-15",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.7"
     },
@@ -4525,6 +4920,7 @@
       "dependents": 0,
       "last_published": "2023-01-13",
       "latest_published": "2023-01-13",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.7"
     },
@@ -4533,10 +4929,11 @@
       "name": "jupyterlab_pygments",
       "repo": "jupyterlab/jupyterlab_pygments",
       "reason": "registry links to this repo",
-      "downloads_last_month": 30,
+      "downloads_last_month": 32,
       "dependents": 0,
       "last_published": "2022-04-14",
       "latest_published": "2022-04-14",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -4548,6 +4945,7 @@
       "dependents": 6307,
       "last_published": "2023-11-23",
       "latest_published": "2023-11-23",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -4558,9 +4956,10 @@
       "reason": "registry links to this repo",
       "downloads_last_month": 30024291,
       "dependents": 4367,
-      "last_published": "2026-09-15",
-      "latest_published": "2026-09-15",
-      "attested": false,
+      "last_published": "2026-12-08",
+      "latest_published": "2026-12-08",
+      "archived": false,
+      "attested": true,
       "requires_python": ">=3.10"
     },
     {
@@ -4572,6 +4971,7 @@
       "dependents": 0,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4584,6 +4984,7 @@
       "dependents": 0,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4596,6 +4997,7 @@
       "dependents": 0,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4608,6 +5010,7 @@
       "dependents": 0,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4620,6 +5023,7 @@
       "dependents": 1,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4632,6 +5036,7 @@
       "dependents": 0,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4644,6 +5049,7 @@
       "dependents": 1,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4656,6 +5062,7 @@
       "dependents": 0,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4668,6 +5075,7 @@
       "dependents": 0,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4680,6 +5088,7 @@
       "dependents": 2,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4692,6 +5101,7 @@
       "dependents": 0,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4704,6 +5114,7 @@
       "dependents": 0,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4716,6 +5127,7 @@
       "dependents": 0,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4728,6 +5140,7 @@
       "dependents": 0,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4740,6 +5153,7 @@
       "dependents": 0,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4752,6 +5166,7 @@
       "dependents": 0,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4764,6 +5179,7 @@
       "dependents": 0,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4776,6 +5192,7 @@
       "dependents": 0,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4788,6 +5205,7 @@
       "dependents": 0,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4800,6 +5218,7 @@
       "dependents": 0,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4812,6 +5231,7 @@
       "dependents": 0,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4824,6 +5244,7 @@
       "dependents": 0,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4836,6 +5257,7 @@
       "dependents": 0,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4848,6 +5270,7 @@
       "dependents": 0,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4860,6 +5283,7 @@
       "dependents": 0,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4872,6 +5296,7 @@
       "dependents": 0,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4884,6 +5309,7 @@
       "dependents": 0,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4896,6 +5322,7 @@
       "dependents": 4,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4908,6 +5335,7 @@
       "dependents": 0,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4920,6 +5348,7 @@
       "dependents": 1,
       "last_published": "2026-04-13",
       "latest_published": "2026-04-13",
+      "archived": false,
       "attested": true,
       "requires_python": null
     },
@@ -4928,10 +5357,11 @@
       "name": "@lumino/algorithm",
       "repo": "jupyterlab/lumino",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1238062,
+      "downloads_last_month": 1213642,
       "dependents": 1505,
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4939,10 +5369,11 @@
       "name": "@lumino/application",
       "repo": "jupyterlab/lumino",
       "reason": "registry links to this repo",
-      "downloads_last_month": 459038,
+      "downloads_last_month": 444455,
       "dependents": 727,
       "last_published": "2026-11-26",
       "latest_published": "2026-11-26",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4950,10 +5381,11 @@
       "name": "@lumino/buildutils",
       "repo": "jupyterlab/lumino",
       "reason": "registry links to this repo",
-      "downloads_last_month": 121,
+      "downloads_last_month": 120,
       "dependents": 0,
       "last_published": "2025-11-13",
       "latest_published": "2025-11-13",
+      "attested": true,
       "trusted_publishing": false
     },
     {
@@ -4961,10 +5393,11 @@
       "name": "@lumino/collections",
       "repo": "jupyterlab/lumino",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1016356,
+      "downloads_last_month": 988756,
       "dependents": 1397,
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4972,10 +5405,11 @@
       "name": "@lumino/commands",
       "repo": "jupyterlab/lumino",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1166826,
+      "downloads_last_month": 1140882,
       "dependents": 1461,
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4983,10 +5417,11 @@
       "name": "@lumino/coreutils",
       "repo": "jupyterlab/lumino",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1292052,
+      "downloads_last_month": 1266511,
       "dependents": 1498,
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -4994,10 +5429,11 @@
       "name": "@lumino/datagrid",
       "repo": "jupyterlab/lumino",
       "reason": "registry links to this repo",
-      "downloads_last_month": 239224,
+      "downloads_last_month": 220171,
       "dependents": 38,
       "last_published": "2026-11-26",
       "latest_published": "2026-11-26",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5005,10 +5441,11 @@
       "name": "@lumino/default-theme",
       "repo": "jupyterlab/lumino",
       "reason": "registry links to this repo",
-      "downloads_last_month": 39633,
+      "downloads_last_month": 40652,
       "dependents": 19,
       "last_published": "2026-11-26",
       "latest_published": "2026-11-26",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5016,10 +5453,11 @@
       "name": "@lumino/disposable",
       "repo": "jupyterlab/lumino",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1159865,
+      "downloads_last_month": 1132456,
       "dependents": 1475,
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5027,10 +5465,11 @@
       "name": "@lumino/domutils",
       "repo": "jupyterlab/lumino",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1162687,
+      "downloads_last_month": 1135771,
       "dependents": 1462,
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5038,10 +5477,11 @@
       "name": "@lumino/dragdrop",
       "repo": "jupyterlab/lumino",
       "reason": "registry links to this repo",
-      "downloads_last_month": 978901,
+      "downloads_last_month": 950067,
       "dependents": 1372,
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5049,10 +5489,11 @@
       "name": "@lumino/keyboard",
       "repo": "jupyterlab/lumino",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1147121,
+      "downloads_last_month": 1119681,
       "dependents": 1462,
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5060,10 +5501,11 @@
       "name": "@lumino/messaging",
       "repo": "jupyterlab/lumino",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1021398,
+      "downloads_last_month": 993902,
       "dependents": 1396,
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5071,10 +5513,11 @@
       "name": "@lumino/polling",
       "repo": "jupyterlab/lumino",
       "reason": "registry links to this repo",
-      "downloads_last_month": 856121,
+      "downloads_last_month": 843792,
       "dependents": 1107,
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5082,10 +5525,11 @@
       "name": "@lumino/properties",
       "repo": "jupyterlab/lumino",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1146456,
+      "downloads_last_month": 1119091,
       "dependents": 1462,
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5093,10 +5537,11 @@
       "name": "@lumino/signaling",
       "repo": "jupyterlab/lumino",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1183813,
+      "downloads_last_month": 1156937,
       "dependents": 1476,
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5104,10 +5549,11 @@
       "name": "@lumino/virtualdom",
       "repo": "jupyterlab/lumino",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1171556,
+      "downloads_last_month": 1145675,
       "dependents": 1462,
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5115,10 +5561,11 @@
       "name": "@lumino/widgets",
       "repo": "jupyterlab/lumino",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1013282,
+      "downloads_last_month": 985010,
       "dependents": 1047,
       "last_published": "2026-11-26",
       "latest_published": "2026-11-26",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5126,10 +5573,11 @@
       "name": "@jupyterlab/plugin-playground",
       "repo": "jupyterlab/plugin-playground",
       "reason": "registry links to this repo",
-      "downloads_last_month": 54,
+      "downloads_last_month": 53,
       "dependents": 0,
       "last_published": "2026-05-06",
       "latest_published": "2026-05-06",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5141,6 +5589,7 @@
       "dependents": 0,
       "last_published": "2026-05-06",
       "latest_published": "2026-05-06",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.9"
     },
@@ -5149,10 +5598,11 @@
       "name": "@jupyterlab/pullrequests",
       "repo": "jupyterlab/pull-requests",
       "reason": "registry links to this repo",
-      "downloads_last_month": 65,
+      "downloads_last_month": 67,
       "dependents": 0,
       "last_published": "2021-09-16",
       "latest_published": "2021-09-16",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -5164,6 +5614,7 @@
       "dependents": 1,
       "last_published": "2024-04-10",
       "latest_published": "2020-07-29",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -5172,10 +5623,11 @@
       "name": "@jupyterlab/ui-profiler",
       "repo": "jupyterlab/ui-profiler",
       "reason": "registry links to this repo",
-      "downloads_last_month": 134,
+      "downloads_last_month": 137,
       "dependents": 0,
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5187,6 +5639,7 @@
       "dependents": 0,
       "last_published": "2026-07-03",
       "latest_published": "2026-07-03",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.9"
     },
@@ -5195,10 +5648,11 @@
       "name": "@jupyterlite/cockle",
       "repo": "jupyterlite/cockle",
       "reason": "registry links to this repo",
-      "downloads_last_month": 3139,
+      "downloads_last_month": 3138,
       "dependents": 3,
       "last_published": "2026-11-19",
       "latest_published": "2026-11-19",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5206,10 +5660,11 @@
       "name": "@jupyterlite/echo-kernel",
       "repo": "jupyterlite/echo-kernel",
       "reason": "registry links to this repo",
-      "downloads_last_month": 66,
+      "downloads_last_month": 68,
       "dependents": 0,
       "last_published": "2025-11-26",
       "latest_published": "2025-11-26",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5221,6 +5676,7 @@
       "dependents": 0,
       "last_published": "2025-11-26",
       "latest_published": "2025-11-26",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.9"
     },
@@ -5229,10 +5685,11 @@
       "name": "@jupyterlite/javascript-kernel",
       "repo": "jupyterlite/javascript-kernel",
       "reason": "registry links to this repo",
-      "downloads_last_month": 2607,
+      "downloads_last_month": 2641,
       "dependents": 3,
       "last_published": "2026-07-14",
       "latest_published": "2024-03-26",
+      "attested": true,
       "trusted_publishing": false
     },
     {
@@ -5240,10 +5697,11 @@
       "name": "@jupyterlite/javascript-kernel-extension",
       "repo": "jupyterlite/javascript-kernel",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1103,
+      "downloads_last_month": 1175,
       "dependents": 2,
       "last_published": "2026-07-14",
       "latest_published": "2024-03-26",
+      "attested": true,
       "trusted_publishing": false
     },
     {
@@ -5255,6 +5713,7 @@
       "dependents": 4,
       "last_published": "2026-07-14",
       "latest_published": "2024-03-26",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -5263,10 +5722,11 @@
       "name": "@jupyterlite/webrtc-docprovider",
       "repo": "jupyterlite/jupyterlab-webrtc-docprovider",
       "reason": "registry links to this repo",
-      "downloads_last_month": 41,
+      "downloads_last_month": 43,
       "dependents": 0,
       "last_published": "2022-04-23",
       "latest_published": "2022-04-23",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -5278,6 +5738,7 @@
       "dependents": 0,
       "last_published": "2022-04-22",
       "latest_published": "2022-04-22",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.7"
     },
@@ -5286,10 +5747,11 @@
       "name": "@jupyterlite/application",
       "repo": "jupyterlite/jupyterlite",
       "reason": "registry links to this repo",
-      "downloads_last_month": 4532,
+      "downloads_last_month": 4594,
       "dependents": 14,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5297,10 +5759,11 @@
       "name": "@jupyterlite/application-extension",
       "repo": "jupyterlite/jupyterlite",
       "reason": "registry links to this repo",
-      "downloads_last_month": 2752,
+      "downloads_last_month": 2721,
       "dependents": 4,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5308,10 +5771,11 @@
       "name": "@jupyterlite/apputils",
       "repo": "jupyterlite/jupyterlite",
       "reason": "registry links to this repo",
-      "downloads_last_month": 3576,
+      "downloads_last_month": 3594,
       "dependents": 12,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5319,10 +5783,11 @@
       "name": "@jupyterlite/apputils-extension",
       "repo": "jupyterlite/jupyterlite",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1903,
+      "downloads_last_month": 1891,
       "dependents": 1,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5330,10 +5795,11 @@
       "name": "@jupyterlite/contents",
       "repo": "jupyterlite/jupyterlite",
       "reason": "registry links to this repo",
-      "downloads_last_month": 27465,
+      "downloads_last_month": 28379,
       "dependents": 5,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5341,10 +5807,11 @@
       "name": "@jupyterlite/kernel",
       "repo": "jupyterlite/jupyterlite",
       "reason": "registry links to this repo",
-      "downloads_last_month": 26998,
+      "downloads_last_month": 27820,
       "dependents": 5,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5352,10 +5819,11 @@
       "name": "@jupyterlite/localforage",
       "repo": "jupyterlite/jupyterlite",
       "reason": "registry links to this repo",
-      "downloads_last_month": 31702,
+      "downloads_last_month": 32667,
       "dependents": 27,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5363,10 +5831,11 @@
       "name": "@jupyterlite/notebook-application-extension",
       "repo": "jupyterlite/jupyterlite",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1600,
+      "downloads_last_month": 1621,
       "dependents": 0,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5374,10 +5843,11 @@
       "name": "@jupyterlite/repl-extension",
       "repo": "jupyterlite/jupyterlite",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1761,
+      "downloads_last_month": 1784,
       "dependents": 0,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5385,10 +5855,11 @@
       "name": "@jupyterlite/server",
       "repo": "jupyterlite/jupyterlite",
       "reason": "registry links to this repo",
-      "downloads_last_month": 26804,
+      "downloads_last_month": 27641,
       "dependents": 5,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5396,10 +5867,11 @@
       "name": "@jupyterlite/services",
       "repo": "jupyterlite/jupyterlite",
       "reason": "registry links to this repo",
-      "downloads_last_month": 6576,
+      "downloads_last_month": 6672,
       "dependents": 26,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5407,10 +5879,11 @@
       "name": "@jupyterlite/services-extension",
       "repo": "jupyterlite/jupyterlite",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1858,
+      "downloads_last_month": 1907,
       "dependents": 1,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5418,10 +5891,11 @@
       "name": "@jupyterlite/session",
       "repo": "jupyterlite/jupyterlite",
       "reason": "registry links to this repo",
-      "downloads_last_month": 26565,
+      "downloads_last_month": 27356,
       "dependents": 0,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5429,10 +5903,11 @@
       "name": "@jupyterlite/settings",
       "repo": "jupyterlite/jupyterlite",
       "reason": "registry links to this repo",
-      "downloads_last_month": 26270,
+      "downloads_last_month": 27071,
       "dependents": 0,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5440,10 +5915,11 @@
       "name": "@jupyterlite/types",
       "repo": "jupyterlite/jupyterlite",
       "reason": "registry links to this repo",
-      "downloads_last_month": 3956,
+      "downloads_last_month": 3991,
       "dependents": 13,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5451,10 +5927,11 @@
       "name": "@jupyterlite/ui-components",
       "repo": "jupyterlite/jupyterlite",
       "reason": "registry links to this repo",
-      "downloads_last_month": 2823,
+      "downloads_last_month": 3014,
       "dependents": 6,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5466,6 +5943,7 @@
       "dependents": 8,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.10"
     },
@@ -5478,6 +5956,7 @@
       "dependents": 21,
       "last_published": "2026-12-04",
       "latest_published": "2026-12-04",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.10"
     },
@@ -5490,6 +5969,7 @@
       "dependents": 0,
       "last_published": "2026-08-11",
       "latest_published": "2026-08-11",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -5498,10 +5978,11 @@
       "name": "@jupyterlite/litegitpuller",
       "repo": "jupyterlite/litegitpuller",
       "reason": "registry links to this repo",
-      "downloads_last_month": 46,
+      "downloads_last_month": 48,
       "dependents": 0,
       "last_published": "2026-09-15",
       "latest_published": "2026-09-15",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5513,6 +5994,7 @@
       "dependents": 0,
       "last_published": "2026-09-15",
       "latest_published": "2026-09-15",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -5521,10 +6003,11 @@
       "name": "@jupyterlite/p5-kernel",
       "repo": "jupyterlite/p5-kernel",
       "reason": "registry links to this repo",
-      "downloads_last_month": 86,
+      "downloads_last_month": 88,
       "dependents": 1,
       "last_published": "2026-03-09",
       "latest_published": "2025-12-02",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5532,10 +6015,11 @@
       "name": "@jupyterlite/p5-kernel-extension",
       "repo": "jupyterlite/p5-kernel",
       "reason": "registry links to this repo",
-      "downloads_last_month": 84,
+      "downloads_last_month": 86,
       "dependents": 0,
       "last_published": "2026-03-09",
       "latest_published": "2025-12-02",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5547,6 +6031,7 @@
       "dependents": 1,
       "last_published": "2026-03-09",
       "latest_published": "2025-12-02",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -5555,10 +6040,11 @@
       "name": "@jupyterlite/pyodide-kernel",
       "repo": "jupyterlite/pyodide-kernel",
       "reason": "registry links to this repo",
-      "downloads_last_month": 24489,
+      "downloads_last_month": 25208,
       "dependents": 1,
-      "last_published": "2026-11-10",
-      "latest_published": "2026-11-05",
+      "last_published": "2026-12-08",
+      "latest_published": "2026-12-08",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5566,10 +6052,11 @@
       "name": "@jupyterlite/pyodide-kernel-extension",
       "repo": "jupyterlite/pyodide-kernel",
       "reason": "registry links to this repo",
-      "downloads_last_month": 23421,
+      "downloads_last_month": 24104,
       "dependents": 0,
-      "last_published": "2026-11-10",
-      "latest_published": "2026-11-05",
+      "last_published": "2026-12-08",
+      "latest_published": "2026-12-08",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5579,10 +6066,11 @@
       "reason": "registry links to this repo",
       "downloads_last_month": 57307,
       "dependents": 8,
-      "last_published": "2026-11-10",
-      "latest_published": "2026-11-05",
+      "last_published": "2026-12-08",
+      "latest_published": "2026-12-08",
+      "archived": false,
       "attested": true,
-      "requires_python": ">=3.10"
+      "requires_python": ">=3.11"
     },
     {
       "system": "PYPI",
@@ -5593,6 +6081,7 @@
       "dependents": 0,
       "last_published": "2022-11-02",
       "latest_published": "2022-11-02",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.6"
     },
@@ -5601,10 +6090,11 @@
       "name": "@jupyterlite/terminal",
       "repo": "jupyterlite/terminal",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1287,
+      "downloads_last_month": 1264,
       "dependents": 1,
       "last_published": "2026-11-20",
       "latest_published": "2026-11-20",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5616,6 +6106,7 @@
       "dependents": 1,
       "last_published": "2026-11-20",
       "latest_published": "2026-11-20",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.11"
     },
@@ -5624,10 +6115,11 @@
       "name": "@jupyterlite/xeus",
       "repo": "jupyterlite/xeus",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1335,
+      "downloads_last_month": 1324,
       "dependents": 2,
-      "last_published": "2026-12-02",
-      "latest_published": "2026-12-02",
+      "last_published": "2026-12-08",
+      "latest_published": "2026-12-08",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5635,10 +6127,11 @@
       "name": "@jupyterlite/xeus-core",
       "repo": "jupyterlite/xeus",
       "reason": "registry links to this repo",
-      "downloads_last_month": 2107,
+      "downloads_last_month": 2078,
       "dependents": 3,
-      "last_published": "2026-12-02",
-      "latest_published": "2026-12-02",
+      "last_published": "2026-12-08",
+      "latest_published": "2026-12-08",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5646,10 +6139,11 @@
       "name": "@jupyterlite/xeus-extension",
       "repo": "jupyterlite/xeus",
       "reason": "registry links to this repo",
-      "downloads_last_month": 1189,
+      "downloads_last_month": 1185,
       "dependents": 0,
-      "last_published": "2026-12-02",
-      "latest_published": "2026-12-02",
+      "last_published": "2026-12-08",
+      "latest_published": "2026-12-08",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5659,8 +6153,9 @@
       "reason": "registry links to this repo",
       "downloads_last_month": 3372,
       "dependents": 2,
-      "last_published": "2026-12-02",
-      "latest_published": "2026-12-02",
+      "last_published": "2026-12-08",
+      "latest_published": "2026-12-08",
+      "archived": false,
       "attested": true,
       "requires_python": ">=3.10"
     },
@@ -5673,6 +6168,7 @@
       "dependents": 0,
       "last_published": "2021-03-31",
       "latest_published": "2021-03-31",
+      "archived": false,
       "attested": false,
       "requires_python": "~=3.7"
     },
@@ -5685,6 +6181,7 @@
       "dependents": 0,
       "last_published": "2025-12-30",
       "latest_published": "2025-12-30",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -5697,6 +6194,7 @@
       "dependents": 1,
       "last_published": "2025-12-30",
       "latest_published": "2025-12-30",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -5709,6 +6207,7 @@
       "dependents": 0,
       "last_published": "2026-09-04",
       "latest_published": "2026-09-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5716,10 +6215,11 @@
       "name": "@voila-dashboards/voila",
       "repo": "voila-dashboards/voila",
       "reason": "registry links to this repo",
-      "downloads_last_month": 685,
+      "downloads_last_month": 707,
       "dependents": 2,
       "last_published": "2026-09-04",
       "latest_published": "2026-09-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5727,10 +6227,11 @@
       "name": "@voila-dashboards/widgets-manager7",
       "repo": "voila-dashboards/voila",
       "reason": "registry links to this repo",
-      "downloads_last_month": 79,
+      "downloads_last_month": 68,
       "dependents": 0,
       "last_published": "2026-09-04",
       "latest_published": "2026-09-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5738,10 +6239,11 @@
       "name": "@voila-dashboards/widgets-manager8",
       "repo": "voila-dashboards/voila",
       "reason": "registry links to this repo",
-      "downloads_last_month": 518,
+      "downloads_last_month": 540,
       "dependents": 3,
       "last_published": "2026-09-04",
       "latest_published": "2026-09-04",
+      "attested": true,
       "trusted_publishing": true
     },
     {
@@ -5753,6 +6255,7 @@
       "dependents": 60,
       "last_published": "2026-09-04",
       "latest_published": "2026-09-04",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.10"
     },
@@ -5761,10 +6264,11 @@
       "name": "@voila-dashboards/jupyterlab-gridstack",
       "repo": "voila-dashboards/voila-gridstack",
       "reason": "registry links to this repo",
-      "downloads_last_month": 102,
+      "downloads_last_month": 97,
       "dependents": 0,
       "last_published": "2024-02-06",
       "latest_published": "2024-02-06",
+      "attested": true,
       "trusted_publishing": false
     },
     {
@@ -5776,6 +6280,7 @@
       "dependents": 3,
       "last_published": "2024-02-06",
       "latest_published": "2024-02-06",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -5788,6 +6293,7 @@
       "dependents": 1,
       "last_published": "2023-03-07",
       "latest_published": "2023-03-07",
+      "archived": false,
       "attested": false,
       "requires_python": null
     },
@@ -5796,10 +6302,11 @@
       "name": "voila_topbar",
       "repo": "voila-dashboards/voila-topbar",
       "reason": "registry links to this repo",
-      "downloads_last_month": 19,
+      "downloads_last_month": 20,
       "dependents": 0,
       "last_published": "2023-08-22",
       "latest_published": "2023-08-22",
+      "attested": false,
       "trusted_publishing": false
     },
     {
@@ -5811,6 +6318,7 @@
       "dependents": 3,
       "last_published": "2023-08-22",
       "latest_published": "2023-08-22",
+      "archived": false,
       "attested": false,
       "requires_python": ">=3.8"
     },
@@ -5823,6 +6331,7 @@
       "dependents": 2,
       "last_published": "2022-11-11",
       "latest_published": "2022-11-11",
+      "archived": false,
       "attested": false,
       "requires_python": null
     }
@@ -6382,6 +6891,104 @@
       "system": "PYPI",
       "name": "xeus-python",
       "repo": "jupyter-xeus/xeus-python"
+    }
+  ],
+  "archived_repos": [
+    {
+      "system": "PYPI",
+      "name": "disp",
+      "repo": "ipython/disp",
+      "downloads_last_month": 72,
+      "dependents": 0,
+      "last_published": "2017-06-09",
+      "latest_published": "2017-06-09",
+      "archived": false,
+      "attested": false,
+      "requires_python": null
+    },
+    {
+      "system": "PYPI",
+      "name": "rlipython",
+      "repo": "ipython/rlipython",
+      "downloads_last_month": 685,
+      "dependents": 1,
+      "last_published": "2017-05-31",
+      "latest_published": "2017-05-31",
+      "archived": true,
+      "attested": false,
+      "requires_python": null
+    },
+    {
+      "system": "PYPI",
+      "name": "tmpnb",
+      "repo": "jupyter/tmpnb",
+      "downloads_last_month": null,
+      "dependents": null,
+      "last_published": null,
+      "latest_published": null,
+      "archived": false,
+      "attested": false,
+      "requires_python": null
+    },
+    {
+      "system": "PYPI",
+      "name": "alabaster_jupyterhub",
+      "repo": "jupyterhub/alabaster-jupyterhub",
+      "downloads_last_month": 353,
+      "dependents": 0,
+      "last_published": "2019-06-09",
+      "latest_published": "2019-06-09",
+      "archived": true,
+      "attested": false,
+      "requires_python": null
+    },
+    {
+      "system": "PYPI",
+      "name": "nullauthenticator",
+      "repo": "jupyterhub/nullauthenticator",
+      "downloads_last_month": 607,
+      "dependents": 0,
+      "last_published": "2017-08-30",
+      "latest_published": "2017-08-30",
+      "archived": true,
+      "attested": false,
+      "requires_python": ">=3.4"
+    },
+    {
+      "system": "PYPI",
+      "name": "jupyterlab-telemetry",
+      "repo": "jupyterlab/jupyterlab-telemetry",
+      "downloads_last_month": 30,
+      "dependents": 0,
+      "last_published": "2022-03-24",
+      "latest_published": "2022-03-24",
+      "archived": false,
+      "attested": false,
+      "requires_python": ">=3.7"
+    },
+    {
+      "system": "PYPI",
+      "name": "retrolab",
+      "repo": "jupyterlab/retrolab",
+      "downloads_last_month": 518,
+      "dependents": 0,
+      "last_published": "2022-05-04",
+      "latest_published": "2022-05-04",
+      "archived": true,
+      "attested": false,
+      "requires_python": ">=3.7"
+    },
+    {
+      "system": "PYPI",
+      "name": "voila-reveal",
+      "repo": "voila-dashboards/voila-reveal",
+      "downloads_last_month": 34,
+      "dependents": 0,
+      "last_published": "2021-05-13",
+      "latest_published": "2021-05-13",
+      "archived": false,
+      "attested": false,
+      "requires_python": null
     }
   ]
 }
