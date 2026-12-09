@@ -1177,9 +1177,9 @@
       "n/a": 280
     },
     "pypi-attestations": {
-      "done": 36,
+      "done": 35,
       "partial": 1,
-      "missing": 100,
+      "missing": 101,
       "n/a": 292
     },
     "npm-trusted-publishing": {
@@ -1201,9 +1201,9 @@
       "n/a": 0
     },
     "pull-request-target": {
-      "done": 239,
+      "done": 240,
       "partial": 2,
-      "missing": 34,
+      "missing": 33,
       "n/a": 154
     }
   }

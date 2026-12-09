@@ -63,3 +63,8 @@ def test_npm_bulk_downloads_asks_128_names_at_a_time(monkeypatch):
     counts = packages.npm_bulk_downloads(names)
     assert asked == [128, 1]
     assert counts["p0"] == 5 and counts["p3"] is None and counts["p128"] == 7
+
+
+def test_each_download_count_is_fetched_again_once_a_week():
+    previous = {"accepted": [{"system": "PYPI", "name": "traitlets", "downloads_last_month": 5}]}
+    assert sum(bool(packages.reused_downloads(previous, day)) for day in range(7)) == 6

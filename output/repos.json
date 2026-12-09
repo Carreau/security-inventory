@@ -1893,7 +1893,7 @@
       "description": "Jupyter Interactive Notebook",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "failure"
+      "ci": "pending"
     },
     {
       "full_name": "jupyter/notebook_shim",
@@ -3189,7 +3189,7 @@
       "description": "An open source extension that connects AI agents to computational notebooks in JupyterLab.",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "success"
+      "ci": null
     },
     {
       "full_name": "jupyterlab/jupyter-ai-lite",
@@ -3261,7 +3261,7 @@
       "description": "JupyterLab computational environment.",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "success"
+      "ci": "pending"
     },
     {
       "full_name": "jupyterlab/jupyterlab-commenting",

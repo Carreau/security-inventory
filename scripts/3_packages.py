@@ -9,12 +9,16 @@ Downloads: pypistats.org (last 30 days) and api.npmjs.org (last month).
 Dependents and last published date: deps.dev (see deps_dev).
 How the latest release was published, and the Python versions it allows: PyPI and npm (see publishing).
 
-Usage: python scripts/3_packages.py    Output: output/packages.json
+Usage: python scripts/3_packages.py [--all-downloads]    Output: output/packages.json
+--all-downloads fetches every download count, instead of reusing most of the last run's.
 """
 
+import argparse
 import re
 import time
+import zlib
 from concurrent.futures import ThreadPoolExecutor
+from datetime import date
 from pathlib import PurePosixPath
 
 from common import OUTPUT, Progress, fetch_json, github_repos_in, load_json, pep503, quote, retries, save_json
@@ -90,6 +94,16 @@ def downloads(system: str, name: str) -> int | None:
     return body["downloads"] if body else None
 
 
+def reused_downloads(previous: dict, day: int) -> dict:
+    """The download counts of the last run to keep, by (system, name). They are monthly totals and the slowest thing to
+    fetch, as both sites limit how often we ask, so each day only a seventh of them is fetched again."""
+    return {
+        (p["system"], p["name"]): p["downloads_last_month"]
+        for p in previous.get("accepted", []) + previous.get("archived_repos", [])
+        if p["downloads_last_month"] is not None and zlib.crc32(p["name"].encode()) % 7 != day % 7
+    }
+
+
 def npm_bulk_downloads(names: list[str]) -> dict[str, int | None]:
     """Last month's downloads of unscoped npm packages, up to 128 per request. npm takes no scoped names in bulk."""
     counts = {}
@@ -132,7 +146,7 @@ def deps_dev(system: str, name: str) -> dict:
 
 def publishing(system: str, name: str) -> dict:
     """Whether the latest release has attestations (on PyPI on every file, on npm as provenance), for npm whether it
-    used trusted publishing, and for PyPI its Requires-Python and whether the project is archived."""
+    used trusted publishing and is deprecated, and for PyPI its Requires-Python and whether the project is archived."""
     if system == "PYPI":
         body = fetch_json(f"https://pypi.org/pypi/{quote(name)}/json")
         version, files = body["info"]["version"], [file["filename"] for file in body["urls"]]
@@ -149,6 +163,7 @@ def publishing(system: str, name: str) -> dict:
     body = fetch_json(f"https://registry.npmjs.org/{quote(name)}/latest", delay=0.1)
     return {
         "attested": bool((body.get("dist") or {}).get("attestations")),
+        "deprecated": bool(body.get("deprecated")),  # npm's "archived", set version by version
         "trusted_publishing": bool((body.get("_npmUser") or {}).get("trustedPublisher")),
     }
 
@@ -195,21 +210,24 @@ def pick_publishers(candidates: dict, entries: dict, repos: dict, jupyter_orgs: 
     return accepted, rejected
 
 
-def archived_repo_packages(full_names: list[str]) -> list[dict]:
-    """The PyPI packages of archived repos. Those aren't cloned, so a package is found only if it has the repo's name
-    and links back to it."""
+def archived_repo_packages(full_names: list[str], reused: dict) -> list[dict]:
+    """The PyPI and npm packages of archived repos. Those aren't cloned, so a package is found only if it has the repo's
+    name and links back to it."""
     found = []
     for full_name in full_names:
-        entry = registry_entry("PYPI", full_name.split("/")[1].lower())
-        if entry and full_name.lower() in entry["links"]:
-            name = entry["name"]
-            package = {
-                "system": "PYPI",
-                "name": name,
-                "repo": full_name,
-                "downloads_last_month": downloads("PYPI", name),
-            }
-            found.append(package | deps_dev("PYPI", name) | publishing("PYPI", name))
+        for system in ("PYPI", "NPM"):
+            entry = registry_entry(system, full_name.split("/")[1].lower())
+            if entry and full_name.lower() in entry["links"]:
+                name = entry["name"]
+                package = {
+                    "system": system,
+                    "name": name,
+                    "repo": full_name,
+                    "downloads_last_month": reused[system, name]
+                    if (system, name) in reused
+                    else downloads(system, name),
+                }
+                found.append(package | deps_dev(system, name) | publishing(system, name))
     return found
 
 
@@ -221,6 +239,9 @@ def took(what: str, since: float) -> float:
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--all-downloads", action="store_true", help="reuse no download count from the last run")
+    args = parser.parse_args()
     start = time.perf_counter()
     inventory = load_json(OUTPUT / "repos.json")
     repos = {repo["full_name"]: repo for repo in inventory["repos"]}
@@ -241,13 +262,17 @@ def main():
         known = list(pool.map(describe, packages))
     start = took(f"deps.dev and publishing of {len(packages)} packages", start)
 
+    path = OUTPUT / "packages.json"
+    previous = load_json(path) if path.exists() and not args.all_downloads else {}
+    reused = reused_downloads(previous, date.today().toordinal())
     counted = Progress("downloads", len(packages))
 
     def count_downloads(system):
         since = time.perf_counter()
         mine = [package for package in packages if package["system"] == system]
-        unscoped = [package["name"] for package in mine if system == "NPM" and not package["name"].startswith("@")]
-        bulk = npm_bulk_downloads(unscoped)
+        unscoped = [p["name"] for p in mine if system == "NPM" and not p["name"].startswith("@")]
+        known_counts = {name: count for (of, name), count in reused.items() if of == system}
+        bulk = known_counts | npm_bulk_downloads([name for name in unscoped if name not in known_counts])
         for package in mine:
             name = package["name"]
             package["downloads_last_month"] = bulk[name] if name in bulk else downloads(system, name)
@@ -261,7 +286,7 @@ def main():
     for package, deps in zip(packages, known):
         package.update(deps)
 
-    archived = archived_repo_packages([repo["full_name"] for repo in inventory["archived_repos"]])
+    archived = archived_repo_packages([repo["full_name"] for repo in inventory["archived_repos"]], reused)
     save_json(OUTPUT / "packages.json", {"accepted": packages, "rejected": rejected, "archived_repos": archived})
     n_repos = len({p["repo"] for p in packages})
     print(f"{len(packages)} packages from {n_repos} repos; {len(rejected)} candidates rejected")

@@ -47,6 +47,7 @@ def test_attestation_count_counts_one_registry_without_archived_packages():
         {"system": "PYPI", "attested": False},
         {"system": "PYPI", "attested": True, "archived": True},
         {"system": "NPM", "trusted_publishing": True},
+        {"system": "NPM", "trusted_publishing": True, "deprecated": True},
     ]
     assert topics.attestation_count([{"packages": packages}], "PYPI") == {"attested": 1, "packages": 2}
     assert topics.attestation_count([{"packages": packages}], "NPM") == {"attested": 1, "packages": 1}
