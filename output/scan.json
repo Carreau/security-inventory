@@ -1,11 +1,11 @@
 {
   "binder-examples/.github": {
-    "head": "5e53dc746262e25542518f21dd27899a081defe7",
-    "last_commit": "2019-09-24",
-    "n_files": 2,
+    "head": "7d53cda5a114ed920df323ad1555a220170395f5",
+    "last_commit": "2026-12-09",
+    "n_files": 3,
     "file_types": {
       "other": 1,
-      "docs": 1
+      "docs": 2
     },
     "packages": [],
     "workflows": {
@@ -21,7 +21,12 @@
     "build_requires": [],
     "mentions": {},
     "readme": null,
-    "security_policy": null
+    "security_policy": {
+      "path": "SECURITY.md",
+      "emails": [
+        "security@jupyter.org"
+      ]
+    }
   },
   "binder-examples/appmode": {
     "head": "ef9cb16bf8002bde4a2dc39c8c40ed7ebbeab971",
@@ -8055,8 +8060,8 @@
     "security_policy": null
   },
   "jupyter/jupyter_core": {
-    "head": "fb3b5c270e4d1d3c90d19ce7474d9a0410113a09",
-    "last_commit": "2026-12-04",
+    "head": "4a74d771a213c08e45edc604d49201ded8917dd5",
+    "last_commit": "2026-12-09",
     "n_files": 65,
     "file_types": {
       "other": 8,
@@ -8093,14 +8098,15 @@
       "tested_python": "3.15"
     },
     "uses": [
-      "actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
-      "actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349",
-      "actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1",
-      "github/codeql-action@33d7b85da1a04171e211befe2c739303b9a4c066",
+      "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+      "actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc",
+      "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+      "astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951",
+      "github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934",
       "jupyter-server/jupyter_releaser@5c607487b0b2e92907dc1a7eed0ac97aa0a9c482",
-      "jupyterlab/maintainer-tools@b9d5c28489f8b460cef48868f303b97c20f8fe1b",
+      "jupyterlab/maintainer-tools@7fdff066fd26a47fabe44e7f91fcc5f659e0b792",
       "re-actors/alls-green@b5b5b37504aa4183270bd3d855c52a67f212be35",
-      "zizmorcore/zizmor-action@45d7276c9ca790aabd705e31ca99c6185c3e76dd"
+      "zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1"
     ],
     "images": [],
     "build_requires": [
@@ -9450,7 +9456,7 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "7fcf44287541cf31406a954455ccafaaa28c2f00",
+    "head": "233b78ecaa2f7fce9329e5a3f50556defcf0fbcb",
     "last_commit": "2026-12-09",
     "n_files": 73,
     "file_types": {
@@ -9687,8 +9693,8 @@
     "security_policy": null
   },
   "jupyter/terminado": {
-    "head": "7a851918a821d62e890ed7abbfd1b824f0a3fae5",
-    "last_commit": "2026-11-30",
+    "head": "45eae567bcfbd4618e252fb6bdf9a9d29ed4c435",
+    "last_commit": "2026-12-09",
     "n_files": 46,
     "file_types": {
       "other": 5,
@@ -9727,8 +9733,8 @@
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
       "actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510",
-      "jupyter-server/jupyter_releaser@ae340ad3f2f83e1a2f50b988050bf453b932e69a",
-      "jupyterlab/maintainer-tools@b9d5c28489f8b460cef48868f303b97c20f8fe1b",
+      "jupyter-server/jupyter_releaser@775577b212f5ee64df550745ae3d80a2d2691379",
+      "jupyterlab/maintainer-tools@671111fac0b243881046be79ceaec7f7072f7089",
       "re-actors/alls-green@b5b5b37504aa4183270bd3d855c52a67f212be35",
       "zizmorcore/zizmor-action@85b2b9fb8e3325e7a23d7d0a9d7ba5ae0f999e3e"
     ],
@@ -14862,8 +14868,8 @@
     "security_policy": null
   },
   "jupyterhub/zero-to-jupyterhub-k8s": {
-    "head": "b12eace400e26e1e7f0121cee41af52e19864306",
-    "last_commit": "2026-12-08",
+    "head": "c6ae8babed3b446220d116f4a200e2eb9219e7b9",
+    "last_commit": "2026-12-09",
     "n_files": 213,
     "file_types": {
       "other": 24,
@@ -16646,7 +16652,7 @@
     "security_policy": null
   },
   "jupyterlab/jupyterlab": {
-    "head": "8921a232c36f0796929891e093838373cc1ec2df",
+    "head": "fac1c86176f2b0ce999bfec2c3f259a433aac2b6",
     "last_commit": "2026-12-09",
     "n_files": 3157,
     "file_types": {
@@ -19348,8 +19354,8 @@
     }
   },
   "jupyterlite/cockle": {
-    "head": "1f8f6b28aef8e0162a09598be1479b95d522ad93",
-    "last_commit": "2026-12-08",
+    "head": "13c388684e8cfbf22ff942e78ba5c9e5bb18aa46",
+    "last_commit": "2026-12-09",
     "n_files": 292,
     "file_types": {
       "config": 27,
@@ -20310,11 +20316,11 @@
     "security_policy": null
   },
   "jupyterlite/terminal": {
-    "head": "f535f420967065e82ed676a73916b8255f127ac2",
-    "last_commit": "2026-12-08",
-    "n_files": 92,
+    "head": "0555d614c40f40c4f5ce2a6a05e1819589f000fa",
+    "last_commit": "2026-12-09",
+    "n_files": 91,
     "file_types": {
-      "config": 28,
+      "config": 27,
       "other": 4,
       "docs": 9,
       "code": 32,
@@ -20338,11 +20344,10 @@
       }
     ],
     "workflows": {
-      "count": 8,
+      "count": 7,
       "triggers": [
         "issue_comment",
         "pull_request",
-        "pull_request_target",
         "push",
         "schedule",
         "workflow_dispatch"
@@ -20356,11 +20361,8 @@
         "jupyter_releaser",
         "website"
       ],
-      "pull_request_target": {
-        ".github/workflows/rtd-preview.yml": false
-      },
-      "tested_python": "3.15",
-      "disabled": []
+      "pull_request_target": {},
+      "tested_python": "3.15"
     },
     "uses": [
       "actions/cache@v6",
@@ -20368,7 +20370,6 @@
       "actions/create-github-app-token@v3",
       "actions/deploy-pages@v5",
       "actions/download-artifact@v8",
-      "actions/github-script@v9",
       "actions/setup-python@v7",
       "actions/upload-artifact@v7",
       "actions/upload-pages-artifact@v5",

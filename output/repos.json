@@ -1695,7 +1695,7 @@
       "description": "Project Jupyter's home on the World Wide Web",
       "is_fork": false,
       "owner": "Executive Council",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "jupyter/jupyter_client",
@@ -1893,7 +1893,7 @@
       "description": "Jupyter Interactive Notebook",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "pending"
+      "ci": "success"
     },
     {
       "full_name": "jupyter/notebook_shim",
@@ -1965,7 +1965,7 @@
       "description": "Jupyter GitHub inventory tools for public security purposes",
       "is_fork": false,
       "owner": "Jupyter Security",
-      "ci": null
+      "ci": "success"
     },
     {
       "full_name": "jupyter/software-steering-council-team-compass",
@@ -3081,7 +3081,7 @@
       "description": "Helm Chart & Documentation for deploying JupyterHub on Kubernetes",
       "is_fork": false,
       "owner": "JupyterHub and Binder",
-      "ci": "failure"
+      "ci": "success"
     },
     {
       "full_name": "jupyterlab/.github",
@@ -3261,7 +3261,7 @@
       "description": "JupyterLab computational environment.",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "pending"
+      "ci": "success"
     },
     {
       "full_name": "jupyterlab/jupyterlab-commenting",
