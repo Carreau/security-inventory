@@ -131,8 +131,8 @@ def npm_bulk_downloads(names: list[str]) -> dict[str, int | None]:
     return counts
 
 
-# conda-forge splits these PyPI packages in two: the one with the PyPI name depends on this one, which most installs get
-# through other packages. Their downloads count for the PyPI package.
+# conda-forge splits these PyPI packages in two: the one with the PyPI name depends on this one, so every install gets
+# it, and most come through other packages. Only its downloads count for the PyPI package.
 CONDA_FORGE_PARTS = {"nbconvert-core": "nbconvert", "jupyterhub-base": "jupyterhub"}
 
 
@@ -140,8 +140,9 @@ def conda_forge_downloads(today: date) -> tuple[str | None, dict]:
     """conda-forge downloads in the latest month of Anaconda's public dataset, the files condastats reads.
 
     Returns the month and {normalized name: (conda name, downloads)}. Names are normalized like PyPI's, so that
-    jupyter_core on conda-forge matches jupyter-core on PyPI; when several conda names match, including those of
-    CONDA_FORGE_PARTS, their downloads add up and the most downloaded names the package. Anaconda publishes a month in the first weeks of the next.
+    jupyter_core on conda-forge matches jupyter-core on PyPI; when several conda names match, their downloads add up
+    and the most downloaded names the package. The packages of CONDA_FORGE_PARTS count instead of their PyPI names.
+    Anaconda publishes a month in the first weeks of the next.
     """
     month = today.replace(day=1)
     for _ in range(3):
@@ -156,6 +157,8 @@ def conda_forge_downloads(today: date) -> tuple[str | None, dict]:
     totals = table.group_by("pkg_name").aggregate([("counts", "sum")]).sort_by([("counts_sum", "descending")])
     found = {}
     for row in totals.to_pylist():
+        if pep503(row["pkg_name"]) in CONDA_FORGE_PARTS.values():
+            continue  # counted through its part, which every install gets too
         key = CONDA_FORGE_PARTS.get(pep503(row["pkg_name"]), pep503(row["pkg_name"]))
         name, total = found.get(key, (row["pkg_name"], 0))
         found[key] = (name, total + row["counts_sum"])

@@ -71,7 +71,8 @@ repository page shows how it does. The topics for now:
 - conda-forge downloads come from [Anaconda's public download counts](https://github.com/anaconda/anaconda-package-data),
   the data condastats reads. They are for the latest month Anaconda has published, often the month before last. A
   conda-forge package matches the PyPI package with the same name, ignoring case, `-`, `_` and `.`. `nbconvert` and
-  `jupyterhub` also count `nbconvert-core` and `jupyterhub-base`, which they depend on, so their installs count twice.
+  `jupyterhub` count `nbconvert-core` and `jupyterhub-base` instead, which they depend on and most installs get through
+  other packages.
   A package with no conda-forge downloads that month shows none.
 - A package is found only through a repository of this inventory.
 - Images: ghcr.io is not covered, Quay has no pull counts, and one tag is recorded per image: `latest`, or the newest.

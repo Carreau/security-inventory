@@ -70,7 +70,7 @@ def test_each_download_count_is_fetched_again_once_a_week():
     assert sum(bool(packages.reused_downloads(previous, day)) for day in range(7)) == 6
 
 
-def test_conda_forge_downloads_reads_the_latest_month_and_adds_up_the_names_of_a_package(tmp_path, monkeypatch):
+def test_conda_forge_downloads_reads_the_latest_month_and_finds_the_names_of_a_package(tmp_path, monkeypatch):
     import pyarrow as pa
     import pyarrow.parquet as pq
 
@@ -92,4 +92,4 @@ def test_conda_forge_downloads_reads_the_latest_month_and_adds_up_the_names_of_a
     monkeypatch.setattr(packages, "fetch_file", fetch_file)
     month, counts = packages.conda_forge_downloads(packages.date(2026, 12, 9))
     assert asked == ["2026-11.parquet", "2026-10.parquet"]
-    assert (month, counts) == ("2026-10", {"jupyter-core": ("jupyter_core", 7), "nbconvert": ("nbconvert-core", 4)})
+    assert (month, counts) == ("2026-10", {"jupyter-core": ("jupyter_core", 7), "nbconvert": ("nbconvert-core", 3)})
