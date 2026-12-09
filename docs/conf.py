@@ -2,6 +2,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
+sys.path.insert(0, str(Path(__file__).parents[1] / "scripts"))  # for what insights shares with the pipeline
 import insights  # noqa: E402
 
 project = "Jupyter Security Inventory"

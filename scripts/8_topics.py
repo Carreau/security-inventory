@@ -13,7 +13,7 @@ import json
 from collections import Counter
 from dataclasses import asdict
 
-from common import OUTPUT, load_json, save_json
+from common import OUTPUT, load_json, pypi_publishing, save_json
 from topics import (
     STATUSES,
     npm_trusted_publishing,
@@ -72,16 +72,27 @@ def policy_coverage(names: list[str], scan: dict) -> dict:
 
 
 def attestation_count(repos: list[dict], system: str) -> dict:
-    """The topic's history counts repos; this counts packages, leaving out the archived and deprecated ones."""
-    packages = [
-        p
+    """The topic's history counts repos; this counts packages, leaving out the archived and deprecated ones.
+
+    It also splits them: PyPI's by those not attested whose workflows publish with a token (the easy ones to fix),
+    npm's by those attested with trusted publishing. Before step 3 recorded npm's attestations, trusted publishing
+    from a public repo meant provenance."""
+    counted = [
+        (repo, package)
         for repo in repos
-        for p in repo.get("packages", [])
-        if p["system"] == system and not (p.get("archived") or p.get("deprecated"))
+        for package in repo.get("packages", [])
+        if package["system"] == system and not (package.get("archived") or package.get("deprecated"))
     ]
-    # before step 3 recorded npm's: trusted publishing from a public repo adds provenance
-    attested = sum(bool(p.get("attested", p.get("trusted_publishing"))) for p in packages)
-    return {"attested": attested, "packages": len(packages)}
+    attested = [bool(p.get("attested", p.get("trusted_publishing"))) for _, p in counted]
+    result = {"attested": sum(attested), "packages": len(counted)}
+    if system == "PYPI":
+        result["token"] = sum(
+            not done and pypi_publishing(repo["content"]["workflows"]) == "token"
+            for (repo, _), done in zip(counted, attested)
+        )
+    else:
+        result["trusted"] = sum(done and bool(p.get("trusted_publishing")) for (_, p), done in zip(counted, attested))
+    return result
 
 
 def main():
