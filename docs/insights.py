@@ -19,12 +19,14 @@ import html
 import json
 import re
 import shutil
+import sys
 from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
 from urllib.parse import quote, urlencode
 
-from common import pypi_publishing
+sys.path.insert(0, str(Path(__file__).parents[1] / "scripts"))  # for what the docs share with the pipeline
+from common import pypi_publishing  # noqa: E402
 
 DOCS = Path(__file__).parent
 OUTPUT = DOCS.parent / "output"
