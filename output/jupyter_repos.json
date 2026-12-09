@@ -1,5 +1,6 @@
 {
   "fetched_on": "2026-12-09",
+  "conda_forge_month": null,
   "repos": [
     {
       "full_name": "binder-examples/.github",
