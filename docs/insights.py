@@ -727,6 +727,7 @@ def pypi_packages(repo: dict) -> list[dict]:
             "downloads": p["downloads_last_month"],
             "archived": p.get("archived", False),
             "attested": p.get("attested"),
+            "conda_downloads": p.get("conda_forge_downloads"),
             "oldest_python": p.get("oldest_python"),
             "repo_oldest_python": p.get("repo_oldest_python"),
         }
@@ -819,6 +820,7 @@ def topic_json(data: Data, topic: dict) -> dict:
         ],
         "history": [dict(zip(history.header, row)) for row in history.rows],
         "organizations": organizations(data),
+        "conda_month": data.conda_month,
         "coverage": [{"date": day, **counted} for day, counted in data.coverage.items()],
         "attestations": [{"date": day, **counted} for day, counted in data.attestations.items()],
     }

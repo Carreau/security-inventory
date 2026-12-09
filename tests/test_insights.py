@@ -237,6 +237,7 @@ def test_the_json_of_a_topic_has_what_jupyter_org_reads():
     }
     assert topic["history"][0].keys() >= {"date", "in scope", "done", "partial", "missing", "not applicable"}
     assert "not_applicable" in topic
+    assert "conda_month" in topic
     assert topic["organizations"][0].keys() >= {"name", "repos", "dot_github", "security_policy", "own"}
 
 
