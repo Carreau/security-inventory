@@ -1,5 +1,5 @@
 {
-  "fetched_on": "2026-12-08",
+  "fetched_on": "2026-12-09",
   "orgs": [
     "binder-examples",
     "binderhub-ci-repos",
@@ -1965,7 +1965,7 @@
       "description": "Jupyter GitHub inventory tools for public security purposes",
       "is_fork": false,
       "owner": "Jupyter Security",
-      "ci": "success"
+      "ci": null
     },
     {
       "full_name": "jupyter/software-steering-council-team-compass",
@@ -2730,7 +2730,7 @@
       "description": "Multi-user server for Jupyter notebooks",
       "is_fork": false,
       "owner": "JupyterHub and Binder",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "jupyterhub/jupyterhub-container-images",
@@ -2946,7 +2946,7 @@
       "description": "OAuth + JupyterHub Authenticator = OAuthenticator",
       "is_fork": false,
       "owner": "JupyterHub and Binder",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "jupyterhub/pamela",

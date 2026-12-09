@@ -2990,13 +2990,13 @@
     "security_policy": null
   },
   "jupyter-book/myst-theme": {
-    "head": "9837e5a84fe884094e0c298ac24f421808f08037",
-    "last_commit": "2026-12-07",
-    "n_files": 480,
+    "head": "833f72913ebc26198f4d5f01a43d99ed40cc13ad",
+    "last_commit": "2026-12-08",
+    "n_files": 485,
     "file_types": {
-      "docs": 80,
+      "docs": 83,
       "config": 70,
-      "code": 274,
+      "code": 276,
       "other": 18,
       "media": 4,
       "data": 2,
@@ -3167,11 +3167,11 @@
     "security_policy": null
   },
   "jupyter-book/mystmd": {
-    "head": "c5cd9dfb996c54f30bf64338ba7d0f3f373da9af",
-    "last_commit": "2026-12-01",
-    "n_files": 1803,
+    "head": "171a7ff3aad0f7ae78b635f64b779edf15639c88",
+    "last_commit": "2026-12-08",
+    "n_files": 1804,
     "file_types": {
-      "docs": 473,
+      "docs": 474,
       "config": 451,
       "other": 77,
       "code": 696,
@@ -9450,7 +9450,7 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "26f8cb4c256737f8d1094f48db826cce64074cb5",
+    "head": "17498f407aec949fc36b8d70a7b8c8ad5ac17950",
     "last_commit": "2026-12-08",
     "n_files": 73,
     "file_types": {
@@ -11795,11 +11795,11 @@
     "security_policy": null
   },
   "jupyterhub/.github": {
-    "head": "f12ab68d0ac7e98a97c6d25cf73b4c8738a18b33",
-    "last_commit": "2026-12-03",
-    "n_files": 11,
+    "head": "fea9da33ed88773e44ac288fbabdc6f7250aa5ce",
+    "last_commit": "2026-12-08",
+    "n_files": 12,
     "file_types": {
-      "docs": 6,
+      "docs": 7,
       "config": 3,
       "media": 2
     },
@@ -11817,7 +11817,10 @@
     "build_requires": [],
     "mentions": {},
     "readme": "# .github\n\nCommunity health files for the @JupyterHub organization.\n\nFor more information, please see this article on [creating a default community health file](https://help.github.com/en/articles/creating-a-default-community-health-file-for-your-organization).\n",
-    "security_policy": null
+    "security_policy": {
+      "path": "SECURITY.md",
+      "emails": []
+    }
   },
   "jupyterhub/action-get-quayio-tags": {
     "head": "e74b6facf42391be49cb1a36f18eaf37118b4c23",
@@ -12972,8 +12975,8 @@
     "security_policy": null
   },
   "jupyterhub/jupyterhub": {
-    "head": "a8baf1bed11af907a4bcaef30b02988d1610a1d1",
-    "last_commit": "2026-12-04",
+    "head": "30c40d4f50aee2b1a878b31d77b6585f6fb959ca",
+    "last_commit": "2026-12-08",
     "n_files": 429,
     "file_types": {
       "other": 18,
@@ -13531,8 +13534,8 @@
     "security_policy": null
   },
   "jupyterhub/kubespawner": {
-    "head": "4a5772bf658bc362f704fe58d8f980ce90a132a6",
-    "last_commit": "2026-11-09",
+    "head": "bcbfe6f3320e72f0ca6e05bb236df18b682f03b2",
+    "last_commit": "2026-12-08",
     "n_files": 68,
     "file_types": {
       "other": 6,
@@ -13817,8 +13820,8 @@
     "security_policy": null
   },
   "jupyterhub/nativeauthenticator": {
-    "head": "f899019b2811c5da7ae8fc2df13912e9e3f749ba",
-    "last_commit": "2026-11-06",
+    "head": "fc417bbdb6440d3bc7ac7f221cddc36f1ff207f9",
+    "last_commit": "2026-12-08",
     "n_files": 53,
     "file_types": {
       "other": 6,
@@ -14076,8 +14079,8 @@
     "security_policy": null
   },
   "jupyterhub/oauthenticator": {
-    "head": "7569d8b0a5f0b66de626a5aa7d5b9c3bb53a1124",
-    "last_commit": "2026-11-23",
+    "head": "4fc5ac1d5594fdf63f8066a72889ffa58c83e960",
+    "last_commit": "2026-12-08",
     "n_files": 97,
     "file_types": {
       "other": 9,
@@ -14859,14 +14862,14 @@
     "security_policy": null
   },
   "jupyterhub/zero-to-jupyterhub-k8s": {
-    "head": "8c708078bff35bcf276dbb5f676c6e4adb8917a9",
-    "last_commit": "2026-11-30",
-    "n_files": 211,
+    "head": "b12eace400e26e1e7f0121cee41af52e19864306",
+    "last_commit": "2026-12-08",
+    "n_files": 213,
     "file_types": {
       "other": 24,
-      "docs": 66,
+      "docs": 67,
       "config": 69,
-      "code": 18,
+      "code": 19,
       "web": 1,
       "media": 33
     },
@@ -16643,7 +16646,7 @@
     "security_policy": null
   },
   "jupyterlab/jupyterlab": {
-    "head": "09c846f73eae1391ba039ce1ea2976192ae366e6",
+    "head": "69fe073de375658902f343bcfdf7528a234aff61",
     "last_commit": "2026-12-08",
     "n_files": 3157,
     "file_types": {
@@ -18323,8 +18326,8 @@
     "security_policy": null
   },
   "jupyterlab/language-packs": {
-    "head": "79f37e1d931ea20182c2953864f893e0699afa1e",
-    "last_commit": "2026-12-07",
+    "head": "43163f5e8bf1c8459608e14ce33987ac5024335e",
+    "last_commit": "2026-12-08",
     "n_files": 832,
     "file_types": {
       "docs": 101,
@@ -20116,11 +20119,11 @@
     "security_policy": null
   },
   "jupyterlite/pyodide-kernel": {
-    "head": "c04d01c1add4eedf343af30058787621573ed081",
-    "last_commit": "2026-12-08",
-    "n_files": 124,
+    "head": "f62fdbbc4f0795ccc9a8005048bfd36c9ff628aa",
+    "last_commit": "2026-12-09",
+    "n_files": 123,
     "file_types": {
-      "config": 34,
+      "config": 33,
       "other": 11,
       "docs": 16,
       "web": 5,
@@ -20187,10 +20190,9 @@
       }
     ],
     "workflows": {
-      "count": 6,
+      "count": 5,
       "triggers": [
         "pull_request",
-        "pull_request_target",
         "push",
         "workflow_dispatch"
       ],
@@ -20202,17 +20204,13 @@
         "npm",
         "jupyter_releaser"
       ],
-      "pull_request_target": {
-        ".github/workflows/rtd-preview.yml": false
-      },
-      "tested_python": "3.11",
-      "disabled": []
+      "pull_request_target": {},
+      "tested_python": "3.11"
     },
     "uses": [
       "actions/checkout@v7",
       "actions/create-github-app-token@v3",
       "actions/download-artifact@v8",
-      "actions/github-script@v9",
       "actions/setup-python@v7",
       "actions/upload-artifact@v7",
       "jupyter-server/jupyter_releaser@v2",
