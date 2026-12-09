@@ -154,3 +154,11 @@ def prose_ratio(file_types: dict) -> float | None:
     if prose + code == 0:
         return None
     return round(prose / (prose + code), 3)
+
+
+def pypi_publishing(workflows: dict) -> str | None:
+    """How a repo's workflows seem to publish to PyPI, which says what it takes to get attestations."""
+    if any("PYPI" in secret or "TWINE" in secret for secret in map(str.upper, workflows.get("secrets", []))):
+        return "token"
+    publishes = workflows.get("publishes", [])
+    return "workflow" if "pypi" in publishes else "releaser" if "jupyter_releaser" in publishes else None
