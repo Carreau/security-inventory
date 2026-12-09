@@ -5,7 +5,8 @@ The PyPI/npm entry must confirm a candidate (see `reason`). Forks are skipped. I
 repos qualify, the one the registry links to wins, then the one declaring it in the
 shallowest folder (deeper copies are usually stubs or vendored).
 
-Downloads: pypistats.org (last 30 days) and api.npmjs.org (last month).
+Downloads: pypistats.org (last 30 days) and api.npmjs.org (last month). conda-forge downloads of the PyPI packages: the
+latest month of Anaconda's public download counts (see conda_forge_downloads).
 Dependents and last published date: deps.dev (see deps_dev).
 How the latest release was published, and the Python versions it allows: PyPI and npm (see publishing).
 
@@ -18,10 +19,23 @@ import re
 import time
 import zlib
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date
+from datetime import date, timedelta
 from pathlib import PurePosixPath
 
-from common import OUTPUT, Progress, fetch_json, github_repos_in, load_json, pep503, quote, retries, save_json
+import pyarrow.compute as pc
+import pyarrow.parquet as pq
+from common import (
+    OUTPUT,
+    Progress,
+    fetch_file,
+    fetch_json,
+    github_repos_in,
+    load_json,
+    pep503,
+    quote,
+    retries,
+    save_json,
+)
 
 
 def registry_entry(system: str, name: str) -> dict | None:
@@ -115,6 +129,32 @@ def npm_bulk_downloads(names: list[str]) -> dict[str, int | None]:
             body = {batch[0]: body}
         counts |= {name: (body.get(name) or {}).get("downloads") for name in batch}  # null: no such package
     return counts
+
+
+def conda_forge_downloads(today: date) -> tuple[str | None, dict]:
+    """conda-forge downloads in the latest month of Anaconda's public dataset, the files condastats reads.
+
+    Returns the month and {normalized name: (conda name, downloads)}. Names are normalized like PyPI's, so that
+    jupyter_core on conda-forge matches jupyter-core on PyPI; when several conda names match, their downloads add up
+    and the most downloaded names the package. Anaconda publishes a month in the first weeks of the next.
+    """
+    month = today.replace(day=1)
+    for _ in range(3):
+        month = (month - timedelta(days=1)).replace(day=1)
+        path = fetch_file(f"https://anaconda-package-data.s3.amazonaws.com/conda/monthly/{month:%Y/%Y-%m}.parquet")
+        if path:
+            break
+    else:
+        return None, {}
+    table = pq.read_table(path, columns=["data_source", "pkg_name", "counts"])
+    table = table.filter(pc.equal(table["data_source"], "conda-forge"))
+    totals = table.group_by("pkg_name").aggregate([("counts", "sum")]).sort_by([("counts_sum", "descending")])
+    found = {}
+    for row in totals.to_pylist():
+        key = pep503(row["pkg_name"])
+        name, total = found.get(key, (row["pkg_name"], 0))
+        found[key] = (name, total + row["counts_sum"])
+    return f"{month:%Y-%m}", found
 
 
 def deps_dev(system: str, name: str) -> dict:
@@ -287,7 +327,13 @@ def main():
         package.update(deps)
 
     archived = archived_repo_packages([repo["full_name"] for repo in inventory["archived_repos"]], reused)
-    save_json(OUTPUT / "packages.json", {"accepted": packages, "rejected": rejected, "archived_repos": archived})
+    month, conda = conda_forge_downloads(date.today())
+    for package in packages + archived:
+        if package["system"] == "PYPI":
+            name, count = conda.get(pep503(package["name"]), (None, None))
+            package |= {"conda_forge_name": name, "conda_forge_downloads": count}
+    found = {"accepted": packages, "rejected": rejected, "archived_repos": archived, "conda_forge_month": month}
+    save_json(OUTPUT / "packages.json", found)
     n_repos = len({p["repo"] for p in packages})
     print(f"{len(packages)} packages from {n_repos} repos; {len(rejected)} candidates rejected")
 

@@ -38,6 +38,7 @@ def make_data(*repos):
     """A Data with just these repos, instead of everything in output/."""
     data = insights.Data.__new__(insights.Data)
     data.repos = {repo["full_name"]: repo for repo in repos}
+    data.conda_month = "2026-10"
     return data
 
 
@@ -81,8 +82,13 @@ def test_published_lists_one_registry_most_downloaded_first():
 
 def test_package_table_has_the_values_and_the_links_of_a_package():
     data = make_data(make_repo("jupyterhub/jupyterhub", [("PYPI", "jupyterhub", 1234, 56)], "runs multi-user servers"))
+    data.repos["jupyterhub/jupyterhub"]["packages"][0] |= {
+        "conda_forge_name": "jupyterhub",
+        "conda_forge_downloads": 78,
+    }
     table = insights.package_table(data, "PYPI", ["jupyterhub/jupyterhub"])
-    assert table.rows == [["jupyterhub", "jupyterhub", "jupyterhub/jupyterhub", 1234, 56, "2026-10-20", None, None]]
+    assert table.header[6] == "conda-forge downloads in 2026-10"
+    assert table.rows == [["jupyterhub", "jupyterhub", "jupyterhub/jupyterhub", 1234, 56, "2026-10-20", 78, None, None]]
     assert table.cells == [
         [
             "[jupyterhub](https://pypi.org/project/jupyterhub/)",
@@ -91,6 +97,7 @@ def test_package_table_has_the_values_and_the_links_of_a_package():
             "[1,234](https://pypistats.org/packages/jupyterhub)",
             "56",
             "[2026-10-20]{.date}",
+            "[78](https://anaconda.org/conda-forge/jupyterhub)",
             "",
             "",
         ]

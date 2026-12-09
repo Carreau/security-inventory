@@ -68,3 +68,22 @@ def test_npm_bulk_downloads_asks_128_names_at_a_time(monkeypatch):
 def test_each_download_count_is_fetched_again_once_a_week():
     previous = {"accepted": [{"system": "PYPI", "name": "traitlets", "downloads_last_month": 5}]}
     assert sum(bool(packages.reused_downloads(previous, day)) for day in range(7)) == 6
+
+
+def test_conda_forge_downloads_reads_the_latest_month_and_adds_up_names_that_normalize_alike(tmp_path, monkeypatch):
+    import pyarrow as pa
+    import pyarrow.parquet as pq
+
+    path = tmp_path / "2026-10.parquet"
+    rows = [("conda-forge", "jupyter_core", 5), ("conda-forge", "jupyter-core", 2), ("anaconda", "jupyter_core", 100)]
+    pq.write_table(pa.table(dict(zip(["data_source", "pkg_name", "counts"], zip(*rows)))), path)
+    asked = []
+
+    def fetch_file(url):
+        asked.append(url.rsplit("/", 1)[1])
+        return path if url.endswith("2026-10.parquet") else None  # November isn't published yet
+
+    monkeypatch.setattr(packages, "fetch_file", fetch_file)
+    month, counts = packages.conda_forge_downloads(packages.date(2026, 12, 9))
+    assert asked == ["2026-11.parquet", "2026-10.parquet"]
+    assert (month, counts) == ("2026-10", {"jupyter-core": ("jupyter_core", 7)})

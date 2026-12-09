@@ -3,7 +3,7 @@
 Two parts: a **pipeline** of eight Python scripts that writes data files, and a **site** that reads them.
 
 ```
-GitHub, PyPI, npm, pypistats.org, deps.dev, Docker Hub, Quay, an LLM
+GitHub, PyPI, npm, pypistats.org, deps.dev, Anaconda, Docker Hub, Quay, an LLM
         │
         ▼
 scripts/1..8  ──►  output/*.json, *.csv, *.txt  ──►  docs/insights.py  ──►  Sphinx site
@@ -24,7 +24,7 @@ scripts/1..8  ──►  output/*.json, *.csv, *.txt  ──►  docs/insights.p
 |---|---|---|---|
 | 1 | `1_inventory.py` | `ORGS`, GitHub | `repos.json` |
 | 2 | `2_scan_repos.py` | `repos.json`, GitHub clones and API | `scan.json` |
-| 3 | `3_packages.py` | `repos.json`, `scan.json`, PyPI, npm, pypistats, deps.dev | `packages.json` |
+| 3 | `3_packages.py` | `repos.json`, `scan.json`, PyPI, npm, pypistats, deps.dev, Anaconda | `packages.json` |
 | 4 | `4_images.py` | `NAMESPACES`, `repos.json`, `scan.json`, Docker Hub, Quay | `images.json`, `images.txt` |
 | 5 | `5_classify.py` | `repos.json`, `scan.json`, `packages.json`, clones, LLM | `classification.json` |
 | 6 | `6_build_dataset.py` | steps 1 to 5 | `jupyter_repos.json` |
@@ -64,11 +64,11 @@ All in `output/`. Repos are named `org/repo`.
 |---|---|
 | `repos.json` | `fetched_on`, `orgs`, and `repos`: full_name, org, name, description, is_fork, owner. |
 | `scan.json` | `{repo: facts from step 2}`. |
-| `packages.json` | `accepted`: system (PYPI or NPM), name, repo, reason, downloads_last_month, dependents, last_published, and for the latest release (the default version): latest_published, and `attested` and `requires_python` (PyPI) or `trusted_publishing` (npm). `rejected`: candidates that were not confirmed. |
+| `packages.json` | `accepted`: system (PYPI or NPM), name, repo, reason, downloads_last_month, dependents, last_published, and for the latest release (the default version): latest_published, and `attested` and `requires_python` (PyPI) or `trusted_publishing` (npm). PyPI packages also have `conda_forge_name` and `conda_forge_downloads`, for `conda_forge_month`. `rejected`: candidates that were not confirmed. |
 | `images.json` | `images`: registry, namespace, name, tag, last_published, pulls (all time), reference, repo, reason. |
 | `images.txt` | One image reference per line. |
 | `classification.json` | `{repo: kind, security_boundary, deploys_live_service, rationale, model}`. Written by an LLM. |
-| `jupyter_repos.json` | The repo from step 1, plus its packages, images, content, `used_by` and classification. |
+| `jupyter_repos.json` | The repo from step 1, plus its packages, images, content, `used_by` and classification. Also `conda_forge_month`. |
 | `repos.csv` | The columns of the repo tables. |
 | `topics.json` | `topics`: id, title, question, how it is detected, what each status means. `results`: a row per topic and repo with its status, reason, how it is done (`via`) and the files that show it (`evidence`). |
 | `topics_history.json` | `{day: {topic: {status: number of repos}}}`, for each day the inventory was fetched. |

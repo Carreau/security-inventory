@@ -101,7 +101,11 @@ def main():
             archived.append(
                 {**repo, "packages": [{key: value for key, value in p.items() if key != "repo"} for p in mine]}
             )
-    dataset = {"fetched_on": inventory["fetched_on"], "repos": records}
+    dataset = {
+        "fetched_on": inventory["fetched_on"],
+        "conda_forge_month": found.get("conda_forge_month"),
+        "repos": records,
+    }
     if archived:
         dataset["archived_repos"] = archived
     save_json(OUTPUT / "jupyter_repos.json", dataset)

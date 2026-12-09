@@ -21,7 +21,7 @@ Eight scripts run in order (they depend on each other):
 |---|---|---|
 | 1. Inventory | Lists the public, non-archived repositories of each organization, with the CI status of their default branch. Archived ones are only listed for their PyPI packages | GitHub |
 | 2. Scan | Clones each repository and reads its workflows, actions, package manifests, chartpress files, pre-commit config, README and SECURITY.md | GitHub |
-| 3. Packages | Matches PyPI and npm packages to repositories, with downloads, dependents, the date of the last release, how the latest release was published and the Python versions it allows | PyPI, npm, pypistats.org, deps.dev |
+| 3. Packages | Matches PyPI and npm packages to repositories, with downloads, dependents, the date of the last release, how the latest release was published and the Python versions it allows. Also the conda-forge downloads of the PyPI packages | PyPI, npm, pypistats.org, deps.dev, Anaconda's download counts |
 | 4. Images | Lists the images published on Docker Hub and Quay and matches them to repositories. Also writes `output/images.txt`, one image per line | Docker Hub, Quay |
 | 5. Labels | Decides each repository's kind, the live service it deploys and whether it's a security boundary, and why | LLM |
 | 6. Merge | Puts it all together and works out which repositories run each other's code | |
@@ -68,6 +68,11 @@ repository page shows how it does. The topics for now:
 
 - **Repository type, and security boundary come from a language model**
 - Download counts include CI.
+- conda-forge downloads come from [Anaconda's public download counts](https://github.com/anaconda/anaconda-package-data),
+  the data condastats reads. They are for the latest month Anaconda has published, often the month before last. A
+  conda-forge package matches the PyPI package with the same name, ignoring case, `-`, `_` and `.`. Packages split in
+  two on conda-forge, like `nbconvert` and `nbconvert-core`, show the downloads of the one with the PyPI name only. A
+  package with no conda-forge downloads that month shows none.
 - A package is found only through a repository of this inventory.
 - Images: ghcr.io is not covered, Quay has no pull counts, and one tag is recorded per image: `latest`, or the newest.
   The namespaces are listed by hand in `scripts/4_images.py`. Many older images match no repository.

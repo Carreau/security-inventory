@@ -131,6 +131,21 @@ def download_json(url: str, delay: float):
     return json.loads(response.data or b"null")
 
 
+def fetch_file(url: str) -> Path | None:
+    """Download a file that never changes once published, and keep it in .cache/http/. None if it does not exist yet
+    (404), which is not cached."""
+    path = CACHE / (hashlib.sha256(url.encode()).hexdigest() + Path(url).suffix)
+    if not path.exists():
+        response = HTTP.request("GET", url)
+        if response.status == 404:
+            return None
+        if response.status >= 400:
+            raise urllib3.exceptions.HTTPError(f"HTTP {response.status} from {url}")
+        CACHE.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(response.data)
+    return path
+
+
 def quote(text: str) -> str:
     """Escape text for use inside a URL path: 'a/b' -> 'a%2Fb'."""
     return urllib.parse.quote(text, safe="")

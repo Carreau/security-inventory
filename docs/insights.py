@@ -44,7 +44,10 @@ TOPICS_NOTE = (
     "Each topic checks one practice in every repository. Open a topic to see which repositories still need work."
 )
 NO_ROWS = "Nothing to list."  # a csv-table without rows is an error
-DOWNLOADS_NOTE = "Downloads are for the last month and include CI."
+DOWNLOADS_NOTE = (
+    "Downloads are for the last month and include CI. The conda-forge downloads of PyPI packages are for the latest"
+    " month Anaconda has published."
+)
 IMAGES_NOTE = (
     "Only Docker Hub has pull counts; they are all-time and include CI."
     " The tag is `latest`, or the newest tag if there is no `latest`."
@@ -321,6 +324,7 @@ class Data:
         dataset = load("jupyter_repos.json")
         self.repos = {repo["full_name"]: repo for repo in dataset["repos"]}
         self.archived = dataset.get("archived_repos", [])
+        self.conda_month = dataset.get("conda_forge_month")  # the month of the conda-forge downloads
         # not before step 8 has written them
         self.coverage, self.attestations = (
             load(name) if (OUTPUT / name).exists() else {}
@@ -426,21 +430,28 @@ def published(data: Data, system: str) -> list[tuple[str, dict]]:
 
 
 def package_table(data: Data, system: str, names) -> Table:
-    """The packages of one registry that these repos publish."""
+    """The packages of one registry that these repos publish. PyPI packages also show their conda-forge downloads."""
     found = [(name, p) for name, p in published(data, system) if name in names]
+    pypi = system == "PYPI"
     rows = [
         [p["name"], data.repos[name]["org"], name, p["downloads_last_month"], p["dependents"], p["last_published"]]
-        + ([p.get("requires_python"), p.get("repo_requires_python")] if system == "PYPI" else [])
+        + ([p.get("conda_forge_downloads"), p.get("requires_python"), p.get("repo_requires_python")] if pypi else [])
         for name, p in found
     ]
-    header = PACKAGE_HEADER + (["Requires-Python on PyPI", "Requires-Python in repo"] if system == "PYPI" else [])
-    return Table(header, rows, [package_cells(system, row) for row in rows])
+    conda = f"conda-forge downloads in {data.conda_month}" if data.conda_month else "conda-forge downloads"
+    header = PACKAGE_HEADER + ([conda, "Requires-Python on PyPI", "Requires-Python in repo"] if pypi else [])
+    cells = [package_cells(system, row, p.get("conda_forge_name")) for row, (_, p) in zip(rows, found)]
+    return Table(header, rows, cells)
 
 
-def package_cells(system: str, row: list) -> list:
-    """A row of a package table with links to the package, its organization and its repo."""
-    name, org, repo, downloads, dependents, last_published, *requires_python = row
+def package_cells(system: str, row: list, conda_name: str | None = None) -> list:
+    """A row of a package table with links to the package, its organization, its repo and its conda-forge page."""
+    name, org, repo, downloads, dependents, last_published, *pypi = row
     key = f"{system}:{name}"
+    if pypi:
+        conda, *requires_python = pypi
+        url = f"https://anaconda.org/conda-forge/{quote(conda_name, safe='')}" if conda_name else ""
+        pypi = [f"[{n(conda)}]({url})" if url else "", *(plain(value) for value in requires_python)]
     return [
         f"[{plain(name)}]({registry_url(key)})",
         org_link(org),
@@ -448,7 +459,7 @@ def package_cells(system: str, row: list) -> list:
         stats(key, n(downloads)),
         n(dependents),
         date(last_published),
-        *(plain(value) for value in requires_python),
+        *pypi,
     ]
 
 
