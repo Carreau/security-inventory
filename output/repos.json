@@ -1,5 +1,5 @@
 {
-  "fetched_on": "2026-12-09",
+  "fetched_on": "2026-12-10",
   "orgs": [
     "binder-examples",
     "binderhub-ci-repos",
@@ -1965,7 +1965,7 @@
       "description": "Jupyter GitHub inventory tools for public security purposes",
       "is_fork": false,
       "owner": "Jupyter Security",
-      "ci": "success"
+      "ci": null
     },
     {
       "full_name": "jupyter/software-steering-council-team-compass",
@@ -2730,7 +2730,7 @@
       "description": "Multi-user server for Jupyter notebooks",
       "is_fork": false,
       "owner": "JupyterHub and Binder",
-      "ci": "failure"
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/jupyterhub-container-images",
@@ -3216,7 +3216,7 @@
       "description": "An extension to add a chat panel to JupyterLab",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "failure"
+      "ci": "success"
     },
     {
       "full_name": "jupyterlab/jupyter-collaboration",
@@ -3630,7 +3630,7 @@
       "description": "A terminal for JupyterLite.",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "jupyterlite/wasm_lua",

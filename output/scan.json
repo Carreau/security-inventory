@@ -1935,8 +1935,8 @@
     "security_policy": null
   },
   "ipython/traitlets": {
-    "head": "a576f243ec6c7be0ac3d00b3ba294408a84b068e",
-    "last_commit": "2026-10-20",
+    "head": "1df570e9b4d3432a33f42698f62f924bab0eaff3",
+    "last_commit": "2026-12-09",
     "n_files": 94,
     "file_types": {
       "other": 6,
@@ -1975,11 +1975,11 @@
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
-      "actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510",
+      "actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc",
       "codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5",
-      "jupyter-server/jupyter_releaser@70e58c50c736ad496cca11fe4f2446033b68b027",
-      "jupyterlab/maintainer-tools@21b1cac622018fd37ec13a1c8081da814e10d94e",
-      "zizmorcore/zizmor-action@85b2b9fb8e3325e7a23d7d0a9d7ba5ae0f999e3e"
+      "jupyter-server/jupyter_releaser@775577b212f5ee64df550745ae3d80a2d2691379",
+      "jupyterlab/maintainer-tools@671111fac0b243881046be79ceaec7f7072f7089",
+      "zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1"
     ],
     "images": [],
     "build_requires": [
@@ -4476,14 +4476,14 @@
     "security_policy": null
   },
   "jupyter-server/jupyter_server": {
-    "head": "c4c5a51d2cf77d31a266376582ee05c4d661ad4b",
-    "last_commit": "2026-11-18",
-    "n_files": 342,
+    "head": "cb852587633d5539e753ce9aa1e86e055e4f50bb",
+    "last_commit": "2026-12-09",
+    "n_files": 343,
     "file_types": {
       "other": 14,
       "config": 29,
       "docs": 61,
-      "code": 203,
+      "code": 204,
       "media": 15,
       "web": 20
     },
@@ -6224,14 +6224,14 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus": {
-    "head": "b0504f4c21762a7673a6575151dbf9d1f14f70d1",
-    "last_commit": "2026-11-17",
-    "n_files": 107,
+    "head": "b09ca2942dfd65aea98afba3277f49266611f4d5",
+    "last_commit": "2026-12-09",
+    "n_files": 108,
     "file_types": {
       "other": 6,
       "config": 8,
       "docs": 13,
-      "code": 65,
+      "code": 66,
       "web": 1,
       "media": 14
     },
@@ -6724,8 +6724,8 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-r": {
-    "head": "34dbe84a62359f63e79953e2f9e5d12ed44fec72",
-    "last_commit": "2026-12-08",
+    "head": "8b3f18f6e25e70d6957eeca98268635387261966",
+    "last_commit": "2026-12-09",
     "n_files": 92,
     "file_types": {
       "docs": 12,
@@ -7659,11 +7659,11 @@
     "security_policy": null
   },
   "jupyter/governance": {
-    "head": "e2ba5352344f3b336d3dc43ed0bfe8ebab8533df",
-    "last_commit": "2026-10-30",
-    "n_files": 64,
+    "head": "77c9227e0c88d8cfdb4787556aaf083d2cd3f9ea",
+    "last_commit": "2026-12-09",
+    "n_files": 63,
     "file_types": {
-      "docs": 46,
+      "docs": 45,
       "config": 9,
       "other": 2,
       "code": 3,
@@ -7853,16 +7853,16 @@
     "security_policy": null
   },
   "jupyter/jupyter-sphinx": {
-    "head": "254f2905e921ac2fe48a39b35d2e95bacb06c645",
-    "last_commit": "2026-11-30",
-    "n_files": 72,
+    "head": "c11da440123ddaf39e572b54564b4232518130a2",
+    "last_commit": "2026-12-09",
+    "n_files": 73,
     "file_types": {
       "config": 8,
       "other": 2,
       "docs": 8,
       "web": 40,
       "media": 1,
-      "code": 13
+      "code": 14
     },
     "packages": [
       {
@@ -8535,8 +8535,8 @@
     "security_policy": null
   },
   "jupyter/nbconvert": {
-    "head": "3793bf8574408dc6c38266b8c9a80be015285386",
-    "last_commit": "2026-11-30",
+    "head": "f4401dc963d8073b207b12029decbe9815b22b41",
+    "last_commit": "2026-12-09",
     "n_files": 276,
     "file_types": {
       "other": 10,
@@ -9456,7 +9456,7 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "233b78ecaa2f7fce9329e5a3f50556defcf0fbcb",
+    "head": "f9d7eec1628cfadb7bfffaacaf56d675cd729605",
     "last_commit": "2026-12-09",
     "n_files": 73,
     "file_types": {
@@ -9693,7 +9693,7 @@
     "security_policy": null
   },
   "jupyter/terminado": {
-    "head": "45eae567bcfbd4618e252fb6bdf9a9d29ed4c435",
+    "head": "52477ea40e834a800c234d8754a2b3c8aecb052d",
     "last_commit": "2026-12-09",
     "n_files": 46,
     "file_types": {
@@ -12981,8 +12981,8 @@
     "security_policy": null
   },
   "jupyterhub/jupyterhub": {
-    "head": "30c40d4f50aee2b1a878b31d77b6585f6fb959ca",
-    "last_commit": "2026-12-08",
+    "head": "5dac529d0c5e547284cb896a0065fe7f41567adc",
+    "last_commit": "2026-12-09",
     "n_files": 429,
     "file_types": {
       "other": 18,
@@ -14085,8 +14085,8 @@
     "security_policy": null
   },
   "jupyterhub/oauthenticator": {
-    "head": "4fc5ac1d5594fdf63f8066a72889ffa58c83e960",
-    "last_commit": "2026-12-08",
+    "head": "7d0b14dd3b591d5c684dc2765481fe5b26236cc8",
+    "last_commit": "2026-12-09",
     "n_files": 97,
     "file_types": {
       "other": 9,
@@ -16234,8 +16234,8 @@
     "security_policy": null
   },
   "jupyterlab/jupyter-chat": {
-    "head": "8c102fd6da81d108e09da80f4ed89245d54c0b95",
-    "last_commit": "2026-12-07",
+    "head": "103d7d4c2a1dd5784d2cb3a1f324b7f261876318",
+    "last_commit": "2026-12-09",
     "n_files": 275,
     "file_types": {
       "config": 37,
@@ -17705,8 +17705,8 @@
     "security_policy": null
   },
   "jupyterlab/jupyterlab-git": {
-    "head": "ecdd22b658ddffd187eeb2a599386ad44492b1a5",
-    "last_commit": "2026-11-12",
+    "head": "20bbcb1c47d7fd6c43b0827ca1751f1d53aa078f",
+    "last_commit": "2026-12-09",
     "n_files": 258,
     "file_types": {
       "other": 10,
@@ -19354,16 +19354,16 @@
     }
   },
   "jupyterlite/cockle": {
-    "head": "13c388684e8cfbf22ff942e78ba5c9e5bb18aa46",
+    "head": "91c8f2a729036141697a04c102a245d084398763",
     "last_commit": "2026-12-09",
-    "n_files": 292,
+    "n_files": 294,
     "file_types": {
       "config": 27,
       "other": 7,
       "docs": 8,
       "media": 3,
       "web": 4,
-      "code": 243
+      "code": 245
     },
     "packages": [
       {
@@ -19412,7 +19412,7 @@
     "images": [],
     "build_requires": [],
     "mentions": {},
-    "readme": "# cockle\n\n[![codecov](https://codecov.io/gh/jupyterlite/cockle/graph/badge.svg)](https://codecov.io/gh/jupyterlite/cockle)\n\nIn-browser bash-like shell implemented in a combination of TypeScript and WebAssembly.\n\nUsed in the [JupyterLite terminal extension](https://github.com/jupyterlite/terminal).\n\nTry it out outside of JupyterLite on GitHub Pages at https://jupyterlite.github.io/cockle.\n\n<img alt=\"Demo\" src=\"demo.png\" width=\"800px\">\n\nCommands of the following types are supported:\n\n1. Built-in TypeScript commands such as `history`. The source code for these is within this repo.\n2. WebAssembly commands, from C/C++ source code, compiled into `.js` and `.wasm` files.\n   These are usually built by [Emscripten-forge](https://emscripten-forge.org/) although they can be\n   manually built, and are added to a deployment during the deployment build process.\n3. JavaScript commands that are loaded and run in the same as WebAssembly commands except they have\n   a `.js` file and no `.wasm` file. There is an example of creating a JavaScript command from\n   TypeScript source code for use in the Jupyterlite terminal in the\n   [terminal-javascript-command](https://github.com/ianthomas23/terminal-javascript-command) repo.\n4. External commands which are TypeScript commands that run in the main browser UI thread rather\n   than the WebWorker that the `cockle` shell runs in. These are registered when a `cockle` `Shell`\n   is constructed. There is an example of an external command which is packaged as a JupyterLite\n   extension in the\n   [terminal-external-command](https://github.com/ianthomas23/terminal-external-command) repo.\n\n[Emscripten-forge](https://emscripten-forge.org/) packages containing WebAssembly commands that are\ncurrently supported and tested are as follows. Each package contains a single commmand with the same\nname as the package unless otherwise specified:\n\n- `awk`\n- `coreutils`: multiple core commands including `cat`, `cp`, `echo`, `ls`, `mkdir`, `mv`, `rm`, `touch`, `uname`, and `wc`\n- `findutils`: `find` command\n- [`git2cpp`](https://git2cpp.readthedocs.io/): a `git` implementation\n- `grep`\n- `less`\n- `lua`\n- `nano`\n- `ripgrep`: `rg` command\n- `sed`\n- `tree`\n- `vim`\n\n## Version compatibility\n\nThe filesystem used in `cockle` is built using a specific version of Emscripten, and for maximum\ncompatibility the WebAssembly commands used in `cockle` should be built using the same version of\nEmscripten. WebAssembly commands built on Emscripten-forge are hosted on diff",
+    "readme": "# cockle\n\n[![codecov](https://codecov.io/gh/jupyterlite/cockle/graph/badge.svg)](https://codecov.io/gh/jupyterlite/cockle)\n\nIn-browser bash-like shell implemented in a combination of TypeScript and WebAssembly.\n\nUsed in the [JupyterLite terminal extension](https://github.com/jupyterlite/terminal).\n\nTry it out outside of JupyterLite on GitHub Pages at https://jupyterlite.github.io/cockle.\n\n<img alt=\"Demo\" src=\"demo.png\" width=\"800px\">\n\nCommands of the following types are supported:\n\n1. Built-in TypeScript commands such as `history`. The source code for these is within this repo.\n2. WebAssembly commands, from C/C++ source code, compiled into `.js` and `.wasm` files.\n   These are usually built by [Emscripten-forge](https://emscripten-forge.org/) although they can be\n   manually built, and are added to a deployment during the deployment build process.\n3. JavaScript commands that are loaded and run in the same as WebAssembly commands except they have\n   a `.js` file and no `.wasm` file. There is an example of creating a JavaScript command from\n   TypeScript source code for use in the Jupyterlite terminal in the\n   [terminal-javascript-command](https://github.com/ianthomas23/terminal-javascript-command) repo.\n4. External commands which are TypeScript commands that run in the main browser UI thread rather\n   than the WebWorker that the `cockle` shell runs in. These are registered when a `cockle` `Shell`\n   is constructed. There is an example of an external command which is packaged as a JupyterLite\n   extension in the\n   [terminal-external-command](https://github.com/ianthomas23/terminal-external-command) repo.\n\n[Emscripten-forge](https://emscripten-forge.org/) packages containing WebAssembly commands that are\ncurrently supported and tested are as follows. Each package contains a single commmand with the same\nname as the package unless otherwise specified:\n\n- `awk`\n- `coreutils`: multiple core commands including `cat`, `cp`, `echo`, `ls`, `mkdir`, `mv`, `rm`, `touch`, `uname`, and `wc`\n- `findutils`: `find` command\n- [`git2cpp`](https://git2cpp.readthedocs.io/): a `git` implementation\n- `grep`\n- `jq`\n- `less`\n- `lua`\n- `nano`\n- `ripgrep`: `rg` command\n- `sed`\n- `tree`\n- `vim`\n\n## Version compatibility\n\nThe filesystem used in `cockle` is built using a specific version of Emscripten, and for maximum\ncompatibility the WebAssembly commands used in `cockle` should be built using the same version of\nEmscripten. WebAssembly commands built on Emscripten-forge are hosted ",
     "security_policy": null
   },
   "jupyterlite/demo": {
@@ -19663,8 +19663,8 @@
     "security_policy": null
   },
   "jupyterlite/jupyterlite": {
-    "head": "81e173aef77a6a6c17d979c76fbae23400e3437d",
-    "last_commit": "2026-12-08",
+    "head": "9be94805e8252f1b11935206ce0f567a78bcbda0",
+    "last_commit": "2026-12-09",
     "n_files": 510,
     "file_types": {
       "config": 93,
@@ -20316,7 +20316,7 @@
     "security_policy": null
   },
   "jupyterlite/terminal": {
-    "head": "0555d614c40f40c4f5ce2a6a05e1819589f000fa",
+    "head": "95e055d0024d6101d0fb35b8b21420b0836d30a7",
     "last_commit": "2026-12-09",
     "n_files": 91,
     "file_types": {
