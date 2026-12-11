@@ -1445,8 +1445,8 @@
     "security_policy": null
   },
   "ipython/ipykernel": {
-    "head": "7940a0972ab7c1521eb652e5cd8ea36d31d144d4",
-    "last_commit": "2026-11-09",
+    "head": "8767fb999eed794e65cb0992cf2eeb44790a6316",
+    "last_commit": "2026-12-10",
     "n_files": 114,
     "file_types": {
       "other": 6,
@@ -1485,12 +1485,12 @@
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
-      "actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510",
-      "actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97",
-      "jupyter-server/jupyter_releaser@70e58c50c736ad496cca11fe4f2446033b68b027",
-      "jupyterlab/maintainer-tools@925e40fa6066f4533e0c40803bd4b6d0d2f4a781",
-      "scientific-python/upload-nightly-action@16fa02eacee1655195143de09f03676e60ef2bf5",
-      "zizmorcore/zizmor-action@85b2b9fb8e3325e7a23d7d0a9d7ba5ae0f999e3e"
+      "actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc",
+      "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+      "jupyter-server/jupyter_releaser@0af753d500ad508b30928ae9db05290c15579dc0",
+      "jupyterlab/maintainer-tools@671111fac0b243881046be79ceaec7f7072f7089",
+      "scientific-python/upload-nightly-action@5a74a2a4ec19d7ab8b5317c1cdd356c150d92cd0",
+      "zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1"
     ],
     "images": [],
     "build_requires": [
@@ -3867,11 +3867,11 @@
     "security_policy": null
   },
   "jupyter-governance/funding-proposals": {
-    "head": "715db3aa12593c85250c319c6eda791e0b3c2365",
-    "last_commit": "2026-12-04",
-    "n_files": 68,
+    "head": "3a7533ac1b4633f577da36f2287f5a2d9bdbc52a",
+    "last_commit": "2026-12-10",
+    "n_files": 69,
     "file_types": {
-      "docs": 44,
+      "docs": 45,
       "config": 19,
       "other": 1,
       "media": 3,
@@ -6083,14 +6083,14 @@
     "security_policy": null
   },
   "jupyter-xeus/cpp-terminal": {
-    "head": "9f8a542ccd43f21946763318175461a76208af44",
-    "last_commit": "2026-12-02",
-    "n_files": 144,
+    "head": "84a246dbcc651c45f2197ae2a1788a8ca5be8e45",
+    "last_commit": "2026-12-10",
+    "n_files": 145,
     "file_types": {
       "other": 9,
       "config": 15,
       "docs": 11,
-      "code": 106,
+      "code": 107,
       "media": 3
     },
     "packages": [],
@@ -6224,14 +6224,14 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus": {
-    "head": "b09ca2942dfd65aea98afba3277f49266611f4d5",
-    "last_commit": "2026-12-09",
-    "n_files": 108,
+    "head": "d13b424d5aba3405756d860662b7427b15079b04",
+    "last_commit": "2026-12-10",
+    "n_files": 110,
     "file_types": {
       "other": 6,
       "config": 8,
       "docs": 13,
-      "code": 66,
+      "code": 68,
       "web": 1,
       "media": 14
     },
@@ -6423,14 +6423,14 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-lite": {
-    "head": "d70c6cf9f2d6883b0669990886533b2fbb86a9dd",
-    "last_commit": "2026-11-17",
-    "n_files": 25,
+    "head": "f76efebf4fc969b3251f0ef51f07664be1332856",
+    "last_commit": "2026-12-10",
+    "n_files": 29,
     "file_types": {
       "config": 6,
       "other": 3,
       "docs": 3,
-      "code": 11,
+      "code": 15,
       "media": 2
     },
     "packages": [],
@@ -6619,14 +6619,14 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-python-shell": {
-    "head": "154993acb4aa49d34453dc5495de232c5fa52846",
-    "last_commit": "2026-08-14",
-    "n_files": 11,
+    "head": "1e310157d1659ad37a61db9b8990271b5e1c2f3a",
+    "last_commit": "2026-12-10",
+    "n_files": 12,
     "file_types": {
       "config": 2,
       "other": 2,
       "docs": 1,
-      "code": 6
+      "code": 7
     },
     "packages": [
       {
@@ -6724,17 +6724,17 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-r": {
-    "head": "8b3f18f6e25e70d6957eeca98268635387261966",
-    "last_commit": "2026-12-09",
-    "n_files": 92,
+    "head": "ed72d0723369746930b76f61d7a7352f1f10bcdd",
+    "last_commit": "2026-12-10",
+    "n_files": 164,
     "file_types": {
-      "docs": 12,
+      "docs": 16,
       "config": 13,
       "other": 23,
       "media": 8,
-      "code": 34,
+      "code": 101,
       "web": 1,
-      "notebook": 1
+      "notebook": 2
     },
     "packages": [],
     "workflows": {
@@ -6756,13 +6756,14 @@
       "actions/checkout@v6",
       "actions/deploy-pages@v5",
       "actions/upload-pages-artifact@v5",
-      "mamba-org/setup-micromamba@v3",
+      "posit-dev/setup-air@v1",
+      "prefix-dev/setup-pixi@v0.11.3",
       "r-lib/actions@v2"
     ],
     "images": [],
     "build_requires": [],
     "mentions": {},
-    "readme": "# ![xeus-r](docs/source/xeus-logo.svg)\n\n[![Build Status](https://github.com/jupyter-xeus/xeus-r/actions/workflows/main.yml/badge.svg)](https://github.com/jupyter-xeus/xeus-r/actions/workflows/main.yml)\n[![Documentation Status](http://readthedocs.org/projects/xeus-r/badge/?version=latest)](https://xeus-r.readthedocs.io/en/latest/?badge=latest)\n[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/jupyter-xeus/xeus-r/main?urlpath=/lab/tree/notebooks/xeus-r.ipynb)\n[![lite-badge](https://jupyterlite.rtfd.io/en/latest/_static/badge.svg)](https://jupyter-xeus.github.io/xeus-r/)\n[![R-CMD-check](https://github.com/jupyter-xeus/xeus-r/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/jupyter-xeus/xeus-r/actions/workflows/R-CMD-check.yaml)\n[![Zulip](https://img.shields.io/badge/social_chat-zulip-blue.svg)](https://jupyter.zulipchat.com/#narrow/channel/539737-Jupyter-Kernels)\n\n`xeus-r` is a Jupyter kernel for the R programming language.\n\n## Installation\n\nxeus-r has been packaged for the mamba package manager on the Linux, Windows, and OS X platforms.\n\n### Installation with mamba or conda\n\nThe safest usage is to create an environment named `xeus-r`\n\n```bash\nmamba create -n xeus-r\nmamba activate xeus-r\n```\n\nThen you can install in this environment `xeus-r` and its dependencies\n\n```\nmamba install xeus-r -c conda-forge\n```\n\n### Installing from source\n\nXeus-r can be built from sources. We recommend using mamba to create a development environment with all the required dependencies:\n\n```bash\nmamba env create -f environment-dev.yml\nmamba activate xeus-r\n```\n\nThen you can compile and install `xeus-r`\n\n```bash\ncmake -S . -B build \\\n    -DCMAKE_PREFIX_PATH=\"$CONDA_PREFIX\" \\\n    -DCMAKE_INSTALL_PREFIX=\"$CONDA_PREFIX\" \\\n    -DCMAKE_INSTALL_LIBDIR=lib\n\ncmake --build build --parallel\ncmake --install build\n```\n\n## Trying it online\n\nTo try out xeus-r interactively in your web browser, just click on the Binder link.\n\n[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/jupyter-xeus/xeus-r/main?urlpath=/lab/tree/notebooks/xeus-r.ipynb)\n\nTo use a WebAssembly build of xeus-r in JupyterLite, follow the link.\n\n[![lite-badge](https://jupyterlite.rtfd.io/en/latest/_static/badge.svg)](https://jupyter-xeus.github.io/xeus-r/)\n\n## Documentation\n\nTo get started with using `xeus-r`, check out the full documentation\n\nhttp://xeus-r.readthedocs.io\n\n## Contributing\n\nSee [CONTRIBUTING.md](./CONTRIBUTING.md) to know how to contribute and set u",
+    "readme": "# ![xeus-r](docs/source/xeus-logo.svg)\n\n[![Build Status](https://github.com/jupyter-xeus/xeus-r/actions/workflows/main.yml/badge.svg)](https://github.com/jupyter-xeus/xeus-r/actions/workflows/main.yml)\n[![Documentation Status](http://readthedocs.org/projects/xeus-r/badge/?version=latest)](https://xeus-r.readthedocs.io/en/latest/?badge=latest)\n[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/jupyter-xeus/xeus-r/main?urlpath=/lab/tree/notebooks/xeus-r.ipynb)\n[![lite-badge](https://jupyterlite.rtfd.io/en/latest/_static/badge.svg)](https://jupyter-xeus.github.io/xeus-r/)\n[![R-CMD-check](https://github.com/jupyter-xeus/xeus-r/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/jupyter-xeus/xeus-r/actions/workflows/R-CMD-check.yaml)\n[![Zulip](https://img.shields.io/badge/social_chat-zulip-blue.svg)](https://jupyter.zulipchat.com/#narrow/channel/539737-Jupyter-Kernels)\n\n`xeus-r` is a Jupyter kernel for the R programming language.\n\n## Install with Pixi\n\n[Install Pixi](https://pixi.sh/latest/installation/), then run these commands\nfrom the directory where you want to keep your notebooks:\n\n```bash\npixi init --channel conda-forge xeus-r-notebooks\ncd xeus-r-notebooks\npixi add xeus-r jupyterlab\npixi run jupyter lab\n```\n\n## Install with mamba\n\nxeus-r is packaged on conda-forge for Linux, macOS and Windows. Create an\nenvironment with xeus-r and JupyterLab, then start JupyterLab:\n\n```bash\nmamba create -n xeus-r -c conda-forge xeus-r jupyterlab\nmamba activate xeus-r\njupyter lab\n```\n\n`conda` accepts the same commands.\n\n## Use xeus-r\n\nCreate a notebook and select the xr kernel, which is listed with your R\nversion, for example **R 4.5 (xr)**. To try xeus-r without a\nlocal install, open [JupyterLite](https://jupyter-xeus.github.io/xeus-r/)\nor use the Binder badge above.\n\n## Develop with Pixi\n\nRun these commands from the root of your xeus-r checkout, on Linux or\nmacOS. Pixi installs the environments each command needs from\n`pixi.lock` the first time.\n\n| Command | What it does |\n| --- | --- |\n| `pixi run build` | Build the kernel and install it in the Pixi environment. |\n| `pixi run test` | Run all the native tests: C++, kernel and hera. |\n| `pixi run lab` | Open the [manual-testing notebook](notebooks/manual-testing.ipynb) in JupyterLab with the kernel you built. |\n| `pixi run validate` | Test hera, then build and test the native and WebAssembly kernels. Add `--native`, `--wasm` or `--hera` to check one of them. |\n| `pixi run format` | F",
     "security_policy": null
   },
   "jupyter-xeus/xeus-sql": {
@@ -6844,14 +6845,14 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-zmq": {
-    "head": "435f5d40f28419a40f96592e3f3ade4f10bde3d7",
-    "last_commit": "2026-11-17",
-    "n_files": 116,
+    "head": "d1e96c4282793592e5bf1f9a068bdad60b44bd71",
+    "last_commit": "2026-12-10",
+    "n_files": 114,
     "file_types": {
       "config": 9,
       "other": 5,
       "docs": 9,
-      "code": 88,
+      "code": 86,
       "web": 1,
       "media": 4
     },
@@ -8535,14 +8536,14 @@
     "security_policy": null
   },
   "jupyter/nbconvert": {
-    "head": "f4401dc963d8073b207b12029decbe9815b22b41",
-    "last_commit": "2026-12-09",
-    "n_files": 276,
+    "head": "560623b9f40eb1588b5138f650ef3dee32245292",
+    "last_commit": "2026-12-10",
+    "n_files": 284,
     "file_types": {
       "other": 10,
       "docs": 33,
-      "config": 21,
-      "code": 144,
+      "config": 22,
+      "code": 151,
       "media": 7,
       "web": 37,
       "notebook": 24
@@ -9011,8 +9012,8 @@
     "security_policy": null
   },
   "jupyter/notebook": {
-    "head": "36ba494220be97415778c0c5dc4b2a45c543aed8",
-    "last_commit": "2026-12-09",
+    "head": "1992b5c1f41f00c188bd306ad97a88ad87ee605d",
+    "last_commit": "2026-12-10",
     "n_files": 387,
     "file_types": {
       "config": 88,
@@ -9456,8 +9457,8 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "f9d7eec1628cfadb7bfffaacaf56d675cd729605",
-    "last_commit": "2026-12-09",
+    "head": "05c8daa2a81bfdfeb6dc1801fba0a0ef944d9c02",
+    "last_commit": "2026-12-10",
     "n_files": 73,
     "file_types": {
       "config": 17,
@@ -9799,8 +9800,8 @@
     "security_policy": null
   },
   "jupyter/try-jupyter": {
-    "head": "23452953b9190cd59971ab00658fc0a76b42f089",
-    "last_commit": "2026-12-08",
+    "head": "9649b3d6a1270c2d4269acf61f666341c3ea125d",
+    "last_commit": "2026-12-10",
     "n_files": 40,
     "file_types": {
       "other": 4,
@@ -11224,14 +11225,14 @@
     "security_policy": null
   },
   "jupyterhealth/jupyterhealth-exchange": {
-    "head": "58f5012749339150114a3fb386e41dc1f27823de",
-    "last_commit": "2026-12-07",
-    "n_files": 958,
+    "head": "00c29c2ad646c48a7b5f77309748b773ad2a3f32",
+    "last_commit": "2026-12-10",
+    "n_files": 960,
     "file_types": {
       "other": 13,
       "config": 540,
       "docs": 13,
-      "code": 316,
+      "code": 318,
       "web": 62,
       "media": 14
     },
@@ -11282,10 +11283,10 @@
       "actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3",
       "actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
       "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
-      "astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2",
+      "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
       "codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5",
       "docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc",
-      "docker/login-action@783ae9cac559640a24c9212dfa6cd9e998252f9a",
+      "docker/login-action@d0b8297dd55199249f38268efae35fcb03f75aab",
       "docker/metadata-action@1ec73021df0717d8bef7700a897c064453280439",
       "docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069",
       "docker/setup-qemu-action@99012661954931238ded8c8b007157a8430204e1",
@@ -11829,8 +11830,8 @@
     }
   },
   "jupyterhub/action-get-quayio-tags": {
-    "head": "e74b6facf42391be49cb1a36f18eaf37118b4c23",
-    "last_commit": "2026-12-03",
+    "head": "1b3acac53e57b1eb0a6f902477c915f4feaed5b9",
+    "last_commit": "2026-12-10",
     "n_files": 30,
     "file_types": {
       "other": 6,
@@ -11853,7 +11854,7 @@
     },
     "uses": [
       "actions/checkout@v7.0.1",
-      "actions/setup-node@v7.1.0",
+      "actions/setup-node@v7.2.0",
       "github/codeql-action@v4.39.5",
       "stefanzweifel/git-auto-commit-action@d0b01107b5db882071f96de5dd4b54961ea93f4c",
       "super-linter/super-linter@2da136927bd4a73596db63044b504547c62cb854"
@@ -11906,14 +11907,14 @@
     "security_policy": null
   },
   "jupyterhub/action-k8s-await-workloads": {
-    "head": "f2f60c4ab11cea683b3ac272a1476d0a6643c03b",
-    "last_commit": "2026-01-12",
-    "n_files": 38,
+    "head": "546fe1cbe51a2ae8e61d513394d7b5dc8e73de65",
+    "last_commit": "2026-12-10",
+    "n_files": 40,
     "file_types": {
       "other": 6,
-      "config": 16,
+      "config": 17,
       "docs": 5,
-      "code": 11
+      "code": 12
     },
     "packages": [],
     "workflows": {
@@ -13540,8 +13541,8 @@
     "security_policy": null
   },
   "jupyterhub/kubespawner": {
-    "head": "bcbfe6f3320e72f0ca6e05bb236df18b682f03b2",
-    "last_commit": "2026-12-08",
+    "head": "0d450952fa07cd9fb2db749d4568fab401883681",
+    "last_commit": "2026-12-10",
     "n_files": 68,
     "file_types": {
       "other": 6,
@@ -14296,8 +14297,8 @@
     "security_policy": null
   },
   "jupyterhub/repo2docker": {
-    "head": "6d928bce54d755b05b5e5bf7363444ba783319f4",
-    "last_commit": "2026-11-19",
+    "head": "89bdda4182b5072af410d873e87e9bb628f23b9d",
+    "last_commit": "2026-12-10",
     "n_files": 383,
     "file_types": {
       "config": 73,
@@ -14767,8 +14768,8 @@
     "security_policy": null
   },
   "jupyterhub/traefik-proxy": {
-    "head": "d17479605b873158226cccaebefe377531979182",
-    "last_commit": "2026-08-27",
+    "head": "4518b4e2d671a77ee8a8834d4ea55407a3b88005",
+    "last_commit": "2026-12-10",
     "n_files": 98,
     "file_types": {
       "other": 8,
@@ -15977,15 +15978,15 @@
     "security_policy": null
   },
   "jupyterlab/jupyter-ai": {
-    "head": "a6972d58b6d9edf9aab02babee8c24be13272898",
-    "last_commit": "2026-12-09",
-    "n_files": 210,
+    "head": "c2402c9ae95bad20b6f8477c998353c6d7e83e81",
+    "last_commit": "2026-12-10",
+    "n_files": 211,
     "file_types": {
       "other": 22,
       "docs": 48,
       "config": 17,
       "code": 26,
-      "media": 93,
+      "media": 94,
       "web": 4
     },
     "packages": [
@@ -16053,12 +16054,12 @@
         ".github/workflows/check-release.yml"
       ]
     },
-    "readme": "<p align=\"center\">\n  <img src=\"docs/source/_static/jupyter_logo.png\" alt=\"Jupyter logo\" width=\"120\">\n</p>\n\n<h1 align=\"center\">Jupyter AI</h1>\n\n<p align=\"center\"><i>An open source extension that connects AI agents to computational notebooks in JupyterLab.</i></p>\n\nJupyter AI brings agentic AI to JupyterLab. It provides a native chat UI where you can collaborate with frontier AI agents — including Claude, Codex, GitHub Copilot, Gemini, Goose, Kiro, Mistral Vibe, and OpenCode — all integrated through the [Agent Client Protocol (ACP)](https://agentclientprotocol.com). Agents are automatically detected when their dependencies are installed, so getting started is as simple as installing Jupyter AI and the agent of your choice.\n\nAgents in Jupyter AI can read and write files, run terminal commands, and interact with notebooks through a built-in [Jupyter MCP server](https://github.com/jupyter-ai-contrib/jupyter-server-mcp). A permission system gives you guardrails over agent actions — agents request approval before writing files or executing commands. You can also create multiple concurrent chats, drag and drop files or notebook cells as context, and collaborate in real time with other users connected to the same server.\n\nJupyter AI is designed to be flexible and extensible. You can add custom [MCP servers](https://modelcontextprotocol.io) to give agents access to domain-specific tools, resources, and prompts. Developers can build and register their own AI personas using the entry points API. By building on open standards like ACP and MCP, Jupyter AI avoids vendor lock-in and gives you access to the full ecosystem of compatible agents and tools.\n\n## Packages\n\nThis repository contains two packages, released together:\n\n- [`jupyter-ai`](python/jupyter-ai): the agent chat for JupyterLab. It includes `jupyter-ai-core`.\n- [`jupyter-ai-core`](python/jupyter-ai-core): JupyterLab with the extensions that let a coding agent in your terminal work in it.\n\n## Quick Links\n\n- [Getting Started](https://jupyter-ai.readthedocs.io/en/stable/getting-started.html) — installation, agent setup, and first chat\n- [User Guide](https://jupyter-ai.readthedocs.io/en/stable/users/index.html) — chat features, notebook tools, and custom MCP servers\n- [Contributor Guide](https://jupyter-ai.readthedocs.io/en/stable/contributors/index.html) — how to contribute to Jupyter AI\n- [Developer Guide](https://jupyter-ai.readthedocs.io/en/stable/developers/index.html) — building custom agents and MCP servers",
+    "readme": "<p align=\"center\">\n  <img src=\"docs/source/_static/jupyter_logo.png\" alt=\"Jupyter logo\" width=\"120\">\n</p>\n\n<h1 align=\"center\">Jupyter AI</h1>\n\n<p align=\"center\"><i>An open source extension that connects AI agents to computational notebooks in JupyterLab.</i></p>\n\nJupyter AI brings agentic AI to JupyterLab. It provides a native chat UI where you can collaborate with frontier AI agents — including Claude, Codex, GitHub Copilot, Gemini, Goose, Kiro, Mistral Vibe, OpenCode, and Pi — all integrated through the [Agent Client Protocol (ACP)](https://agentclientprotocol.com). Agents are automatically detected when their dependencies are installed, so getting started is as simple as installing Jupyter AI and the agent of your choice.\n\nAgents in Jupyter AI can read and write files, run terminal commands, and interact with notebooks through a built-in [Jupyter MCP server](https://github.com/jupyter-ai-contrib/jupyter-server-mcp). A permission system gives you guardrails over agent actions — agents request approval before writing files or executing commands. You can also create multiple concurrent chats, drag and drop files or notebook cells as context, and collaborate in real time with other users connected to the same server.\n\nJupyter AI is designed to be flexible and extensible. You can add custom [MCP servers](https://modelcontextprotocol.io) to give agents access to domain-specific tools, resources, and prompts. Developers can build and register their own AI personas using the entry points API. By building on open standards like ACP and MCP, Jupyter AI avoids vendor lock-in and gives you access to the full ecosystem of compatible agents and tools.\n\n## Packages\n\nThis repository contains two packages, released together:\n\n- [`jupyter-ai`](python/jupyter-ai): the agent chat for JupyterLab. It includes `jupyter-ai-core`.\n- [`jupyter-ai-core`](python/jupyter-ai-core): JupyterLab with the extensions that let a coding agent in your terminal work in it.\n\n## Quick Links\n\n- [Getting Started](https://jupyter-ai.readthedocs.io/en/stable/getting-started.html) — installation, agent setup, and first chat\n- [User Guide](https://jupyter-ai.readthedocs.io/en/stable/users/index.html) — chat features, notebook tools, and custom MCP servers\n- [Contributor Guide](https://jupyter-ai.readthedocs.io/en/stable/contributors/index.html) — how to contribute to Jupyter AI\n- [Developer Guide](https://jupyter-ai.readthedocs.io/en/stable/developers/index.html) — building custom agents and MCP ser",
     "security_policy": null
   },
   "jupyterlab/jupyter-ai-lite": {
-    "head": "9083c159a9506232d690f2538b7312d9a620e83d",
-    "last_commit": "2026-12-07",
+    "head": "502e14c7af5cb489bd24fc97f7badd26b0fe6914",
+    "last_commit": "2026-12-10",
     "n_files": 158,
     "file_types": {
       "config": 35,
@@ -16331,8 +16332,8 @@
     "security_policy": null
   },
   "jupyterlab/jupyter-collaboration": {
-    "head": "806a99da398b8ffd1dd82f9654c89aa1cd4070a6",
-    "last_commit": "2026-11-27",
+    "head": "b5ea9288a060c08f57164bb2300b0da07fb66b24",
+    "last_commit": "2026-12-10",
     "n_files": 211,
     "file_types": {
       "other": 14,
@@ -16652,11 +16653,11 @@
     "security_policy": null
   },
   "jupyterlab/jupyterlab": {
-    "head": "fac1c86176f2b0ce999bfec2c3f259a433aac2b6",
-    "last_commit": "2026-12-09",
-    "n_files": 3157,
+    "head": "41543c91171f64b2181b6c5a1fab2cdeac4a0c7d",
+    "last_commit": "2026-12-10",
+    "n_files": 3158,
     "file_types": {
-      "config": 607,
+      "config": 608,
       "other": 24,
       "docs": 186,
       "code": 1426,
@@ -17472,7 +17473,7 @@
       }
     ],
     "workflows": {
-      "count": 30,
+      "count": 31,
       "triggers": [
         "issue_comment",
         "pull_request",
@@ -19354,8 +19355,8 @@
     }
   },
   "jupyterlite/cockle": {
-    "head": "91c8f2a729036141697a04c102a245d084398763",
-    "last_commit": "2026-12-09",
+    "head": "a641d71801ed21ca3afd197b0c49aac758cf0ff5",
+    "last_commit": "2026-12-10",
     "n_files": 294,
     "file_types": {
       "config": 27,
@@ -19663,8 +19664,8 @@
     "security_policy": null
   },
   "jupyterlite/jupyterlite": {
-    "head": "9be94805e8252f1b11935206ce0f567a78bcbda0",
-    "last_commit": "2026-12-09",
+    "head": "d7aa9d1a26fafde5dbc250e8465b257418fee91d",
+    "last_commit": "2026-12-10",
     "n_files": 510,
     "file_types": {
       "config": 93,
@@ -20316,8 +20317,8 @@
     "security_policy": null
   },
   "jupyterlite/terminal": {
-    "head": "95e055d0024d6101d0fb35b8b21420b0836d30a7",
-    "last_commit": "2026-12-09",
+    "head": "6469c8fd782bfdd0727203722fbc940236971e39",
+    "last_commit": "2026-12-10",
     "n_files": 91,
     "file_types": {
       "config": 27,
@@ -20416,8 +20417,8 @@
     "security_policy": null
   },
   "jupyterlite/xeus": {
-    "head": "7a228f2077321b80079ecdd9f3369566a09d474f",
-    "last_commit": "2026-12-08",
+    "head": "d9ac18e7980cdd2fc083cc6eb8528e64890be433",
+    "last_commit": "2026-12-10",
     "n_files": 105,
     "file_types": {
       "config": 49,

@@ -1,5 +1,5 @@
 {
-  "fetched_on": "2026-12-10",
+  "fetched_on": "2026-12-11",
   "orgs": [
     "binder-examples",
     "binderhub-ci-repos",
@@ -930,7 +930,7 @@
       "description": "Funding proposals for the Jupyter Foundation",
       "is_fork": false,
       "owner": "Executive Council",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "jupyter-governance/jupyter-foundation-governing-board",
@@ -1263,7 +1263,7 @@
       "description": "C++ library for writing multiplatform terminal applications",
       "is_fork": false,
       "owner": "Jupyter Kernels",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "jupyter-xeus/jupyter-xeus.github.io",
@@ -1821,7 +1821,7 @@
       "description": "Jupyter Notebook Conversion",
       "is_fork": false,
       "owner": "Software Steering Council",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "jupyter/nbconvert-examples",
@@ -2541,7 +2541,7 @@
       "description": "A Github Action to await k8s workloads to become Ready",
       "is_fork": false,
       "owner": "JupyterHub and Binder",
-      "ci": null
+      "ci": "failure"
     },
     {
       "full_name": "jupyterhub/action-k8s-namespace-report",
@@ -3189,7 +3189,7 @@
       "description": "An open source extension that connects AI agents to computational notebooks in JupyterLab.",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": null
+      "ci": "success"
     },
     {
       "full_name": "jupyterlab/jupyter-ai-lite",
@@ -3225,7 +3225,7 @@
       "description": "A Jupyter Server Extension Providing Support for Y Documents",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "failure"
+      "ci": "success"
     },
     {
       "full_name": "jupyterlab/jupyter-renderers",
@@ -3558,7 +3558,7 @@
       "description": "Wasm powered Jupyter running in the browser 💡",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "failure"
+      "ci": "success"
     },
     {
       "full_name": "jupyterlite/jupyterlite-lsp",
@@ -3630,7 +3630,7 @@
       "description": "A terminal for JupyterLite.",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "failure"
+      "ci": "success"
     },
     {
       "full_name": "jupyterlite/wasm_lua",

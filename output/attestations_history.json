@@ -808,5 +808,15 @@
       "attested": 246,
       "packages": 279
     }
+  },
+  "2026-12-11": {
+    "pypi": {
+      "attested": 72,
+      "packages": 227
+    },
+    "npm": {
+      "attested": 246,
+      "packages": 279
+    }
   }
 }
