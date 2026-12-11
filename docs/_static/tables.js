@@ -52,10 +52,9 @@ function moveDownload(api) {
 }
 
 /* Adds a dropdown next to the search box of the tables that have a filter-by-... class. It filters the table's
-   column of that name. Each is put first in turn, so they show in reverse order: owner, organization, status.
-   The page's URL can pick values, like ?owner=Jupyter%20Book&status=missing, which the counts link with. */
+   column of that name. Each is put first in turn, so they show in reverse order: owner, organization.
+   The page's URL can pick values, like ?owner=Jupyter%20Book. */
 const FILTERS = [
-  ["filter-by-status", "status", "All statuses", "status"],
   ["filter-by-org", "organization", "All organizations", "org"],
   ["filter-by-owner", "owner", "All owners", "owner"],
 ];

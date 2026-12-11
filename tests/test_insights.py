@@ -153,65 +153,12 @@ def test_sections_list_the_images_without_a_subheading():
     assert ":class: sphinx-datatable filter-by-org" in body  # the images have an organization column here
 
 
-def test_topic_repo_table_lists_the_most_downloaded_first_and_leaves_out_what_does_not_apply():
-    data = make_data(
-        make_repo("o/done", [("PYPI", "a", 9, 0)]),
-        make_repo("o/missing", [("PYPI", "b", 5, 0)]),
-        make_repo("o/other", [("PYPI", "c", 1, 0)]),
-    )
-    answers = {"o/done": "done", "o/missing": "missing", "o/other": "n/a"}
-    data.results = {
-        "t": {name: {"status": s, "via": [], "reason": "", "evidence": ["a b.yml"]} for name, s in answers.items()}
-    }
-    for repo in data.repos.values():
-        repo |= {
-            "content": {"commit": "c0ffee"},
-            "top_package": "PYPI:x",
-            "max_downloads_last_month": repo["packages"][0]["downloads_last_month"],
-            "used_by": {"ci": [], "build": []},
-        }
-    table = insights.topic_repo_table(data, {"id": "t"})
-    assert [row[0] for row in table.rows] == ["o/done", "o/missing"]
-    assert "blob/c0ffee/a%20b.yml" in table.cells[0][-1]
-
-
 def test_a_topic_is_finished_only_when_every_applicable_repo_is_done():
     assert insights.progress(Counter({"done": 199, "missing": 1})) == 99  # not rounded up to 100
     assert insights.progress(Counter({"done": 3, "n/a": 5})) == 100
     assert insights.progress(Counter({"n/a": 5})) == 100  # nothing to do
     assert "topic-finished" in insights.progress_cell(Counter({"done": 3}))
     assert "topic-finished" not in insights.progress_cell(Counter({"done": 199, "partial": 1}))
-
-
-def test_the_topics_and_counts_of_an_owner_page_link_to_their_repos_on_the_topic_page():
-    data = make_data(make_repo("o/r", []))
-    data.topics = [{"id": "t", "title": "T & co", "question": "Q?"}]
-    data.results = {"t": {"o/r": {"status": "done"}}}
-    topic, _, _, _, done, partial, *_ = insights.topic_summary(data, ["o/r"], {"owner": "Jupyter Book"}).cells[0]
-    assert topic == '<a href="../topics/t.html?owner=Jupyter%20Book#repositories">T &amp; co</a>'
-    assert done == '<a href="../topics/t.html?owner=Jupyter%20Book&amp;status=done#repositories">1</a>'
-    assert partial == "0"  # nothing to list
-
-
-def test_the_owner_table_links_the_repos_without_an_owner_to_the_filter_on_their_owner_column():
-    data = make_data(make_repo("o/r", []))
-    data.results = {"t": {"o/r": {"status": "missing"}}}
-    owner, _, applies, *_ = insights.topic_group_table(data, {"id": "t"}, "owner").cells[0]
-    # tables.js filters on the text of the owner column of the repository table.
-    assert owner == insights.owner_link(None) == "no owner"
-    assert applies == '<a href="?owner=no%20owner#repositories">1</a>'
-
-
-def test_a_topic_can_link_each_organization_of_its_table_by_organization():
-    data = make_data(make_repo("o/r", []))
-    data.results = {"t": {"o/r": {"status": "missing"}}}
-    topic = {"id": "t", "org_link": ["settings", "https://github.com/organizations/{org}/settings"]}
-    table = insights.topic_group_table(data, topic, "organization")
-    assert (table.header[-1], table.cells[0][-1]) == (
-        "settings",
-        "[settings](https://github.com/organizations/o/settings)",
-    )
-    assert "settings" not in insights.topic_group_table(data, {"id": "t"}, "organization").header
 
 
 def test_the_json_of_a_topic_has_what_jupyter_org_reads():
@@ -237,3 +184,9 @@ def test_pypi_publishing_puts_a_token_before_the_tool_that_publishes():
     assert insights.pypi_publishing({"secrets": ["pypi_password"], "publishes": ["pypi"]}) == "token"
     assert insights.pypi_publishing({"secrets": ["NPM_TOKEN"], "publishes": ["jupyter_releaser"]}) == "releaser"
     assert insights.pypi_publishing({}) is None
+
+
+def test_a_topic_page_links_to_its_tab_on_jupyter_org():
+    data = insights.Data()
+    page = insights.topic_page(data, {**data.topics[0], "id": "npm-trusted-publishing", "org_link": None})
+    assert "https://jupyter.org/security/status#npm-attestations" in page

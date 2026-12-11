@@ -25,6 +25,8 @@ from pathlib import Path
 from urllib.parse import quote, urlencode
 
 DOCS = Path(__file__).parent
+STATUS_PAGE = "https://jupyter.org/security/status"  # jupyter.org's page of the results, a tab per topic
+TABS = {"npm-trusted-publishing": "npm-attestations"}  # the tabs that have another name than their topic
 OUTPUT = DOCS.parent / "output"
 GENERATED = DOCS / "_generated"
 KINDS = ["package", "application", "tooling", "deployment", "documentation", "example", "other"]
@@ -41,9 +43,9 @@ IMAGE_HEADER = ["image", "registry", "tag", "organization", "repository", "all-t
 STATUSES = ["done", "partial", "missing", "n/a"]  # as in scripts/topics/
 NOT_APPLICABLE = "n/a"
 TOPICS_NOTE = (
-    "Each topic checks one practice in every repository. Open a topic to see which repositories still need work."
+    "Each topic checks one practice in every repository. Open a topic to see how we check it. The results,"
+    " repository by repository, are on [jupyter.org](https://jupyter.org/security/status)."
 )
-NO_ROWS = "Nothing to list."  # a csv-table without rows is an error
 DOWNLOADS_NOTE = "Downloads are for the last month and include CI."
 IMAGES_NOTE = (
     "Only Docker Hub has pull counts; they are all-time and include CI."
@@ -82,40 +84,18 @@ REPO_PAGE = """# {title}
 {details}
 """
 
-TOPIC_PAGE = """---
-html_theme.sidebar_secondary.remove: true
----
-
-# {title}
+TOPIC_PAGE = """# {title}
 
 **{question}**
 
-{status}
+The results, repository by repository, are on [jupyter.org's security status page]({results}).
+
+## How we check
 
 {detection}
 
 {legend}
-
-## By owner
-
-{owners}
-
-## By organization
-
-{orgs}
-
-## Repositories
-
-{legend_of_kinds}
-
-{repos}
-
-## Over time
-
-The days the numbers changed.
-
-{history}
-"""
+{orgs}"""
 
 OWNER_PAGE = """---
 html_theme.sidebar_secondary.remove: true
@@ -528,19 +508,6 @@ def count_values(counts: Counter) -> list[int]:
     return [in_scope(counts), *(counts[status] for status in STATUSES)]
 
 
-def count_cells(counts: Counter, page: str, **scope) -> list[str]:
-    """The counts of count_values(), each linked to the repos it counts in the repository table of a topic page.
-
-    Not the n/a count: that table leaves those repos out.
-    """
-    statuses = [None, "done", "partial", "missing"]
-    linked = [
-        count_link(counts[status] if status else in_scope(counts), repos_href(page, **scope, status=status))
-        for status in statuses
-    ]
-    return [*linked, str(counts[NOT_APPLICABLE])]
-
-
 def progress(counts: Counter) -> int:
     """The percentage of done repos among those the topic applies to. Rounded down, so 100 means finished.
 
@@ -568,7 +535,7 @@ def progress_cell(counts: Counter) -> str:
 
 
 def repos_href(page: str, **filters) -> str:
-    """A link to the repository table of a topic page, filtered by tables.js to what the query picks."""
+    """A link to the repository table of a page, filtered by tables.js to what the query picks."""
     query = urlencode({key: value for key, value in filters.items() if value}, quote_via=quote)
     return f"{page}{'?' if query else ''}{query}#repositories"
 
@@ -578,84 +545,16 @@ def count_link(count: int, href: str) -> str:
     return f'<a href="{html.escape(href)}">{count}</a>' if count else str(count)
 
 
-def topic_summary(data: Data, names, scope: dict | None = None) -> Table:
-    """One row per topic: how far along it is, and how many of these repos have each status.
-
-    Each count links to those repos on the topic page. `scope`, like {"owner": "Jupyter Book"}, is what picks the
-    repos of an owner or organization page, which is one folder down; the topic then links there too.
-    """
-    scope = scope or {}
-    root = "../" if scope else ""
+def topic_summary(data: Data, names) -> Table:
+    """One row per topic: how far along it is, and how many of these repos have each status."""
     header = ["topic", "progress", "question", *COUNTS_HEADER]
     rows, cells = [], []
     for topic in data.topics:
         counts = topic_counts(data, topic, names)
-        rows.append([topic["title"], progress(counts), topic["question"], *count_values(counts)])
-        page = f"{root}topics/{topic['id']}.html"
-        if scope:
-            title = f'<a href="{html.escape(repos_href(page, **scope))}">{html.escape(topic["title"])}</a>'
-        else:
-            title = f"[{plain(topic['title'])}](/topics/{topic['id']}.md)"
-        cells.append([title, progress_cell(counts), plain(topic["question"]), *count_cells(counts, page, **scope)])
-    return Table(header, rows, cells)
-
-
-def topic_group_table(data: Data, topic: dict, column: str) -> Table:
-    """The repos by organization or by owner. The most left to do first.
-
-    A group whose repos are all n/a is finished, like a topic that applies to none of the repos.
-    """
-    if column == "organization":
-        group, linked, param = (lambda repo: repo["org"]), org_link, "org"
-    else:
-        group, linked, param = (lambda repo: owner_of(repo) or NO_OWNER), owner_link, "owner"
-    groups = {}
-    for name in data.results[topic["id"]]:
-        groups.setdefault(group(data.repos[name]), []).append(name)
-    rows, cells = [], {}
-    for key, names in groups.items():
-        counts = topic_counts(data, topic, names)
-        rows.append([key, progress(counts), *count_values(counts)])
-        # tables.js filters the repository table on the text of its column, which `key` is.
-        cells[key] = [linked(key), progress_cell(counts), *count_cells(counts, "", **{param: key})]
-    rows.sort(key=lambda row: (-(row[4] + row[5]), row[0]))
-    header = [column, "progress", *COUNTS_HEADER]
-    if column == "organization" and topic.get("org_link"):
-        title, url = topic["org_link"]
-        header.append(title)
-        for row in rows:
-            row.append(url.format(org=row[0]))
-            cells[row[0]].append(f"[{plain(title)}]({row[-1]})")
-    return Table(header, rows, [cells[row[0]] for row in rows])
-
-
-def topic_repo_table(data: Data, topic: dict) -> Table:
-    """The repos a topic applies to, most reached first."""
-    results = data.results[topic["id"]]
-    names = data.by_reach(name for name, answer in results.items() if answer["status"] != NOT_APPLICABLE)
-    header = ["repository", "owner", "organization", "status", "via", "downloads/month", "reason", "files"]
-    rows, cells = [], []
-    for name in names:
-        answer, repo = results[name], data.repos[name]
-        via = ", ".join(answer["via"])
-        downloads = repo["max_downloads_last_month"] if repo["top_package"] else ""
-        evidence = "; ".join(answer["evidence"])
-        rows.append(
-            [name, repo["owner"] or "", repo["org"], answer["status"], via, downloads, answer["reason"], evidence]
-        )
-        files = ", ".join(file_link(data, name, path) for path in answer["evidence"])
-        cells.append(
-            [
-                data.cell(name),
-                owner_link(repo["owner"]),
-                org_link(repo["org"]),
-                status_chip(answer["status"]),
-                plain(via),
-                data.downloads(name),
-                plain(answer["reason"]),
-                files,
-            ]
-        )
+        values = count_values(counts)
+        rows.append([topic["title"], progress(counts), topic["question"], *values])
+        title = f"[{plain(topic['title'])}](/topics/{topic['id']}.md)"
+        cells.append([title, progress_cell(counts), plain(topic["question"]), *map(str, values)])
     return Table(header, rows, cells)
 
 
@@ -673,38 +572,20 @@ def topic_history_table(data: Data, topic: dict) -> Table:
 
 
 def topic_page(data: Data, topic: dict) -> str:
-    stem = f"topic-{topic['id']}"
-    tables = {
-        "owners": topic_group_table(data, topic, "owner"),
-        "orgs": topic_group_table(data, topic, "organization"),
-        "repos": topic_repo_table(data, topic),
-        "history": topic_history_table(data, topic),
-    }
-    for part, table in tables.items():
-        table.write(f"{stem}-{part}")
-
-    # The topic's counts as a plain Markdown table: one row needs no sorting or search.
-    counts = topic_counts(data, topic, data.results[topic["id"]])
-    header = ["progress", *COUNTS_HEADER]
-    # The page's own name, so that the link without a status drops the status the URL may already have.
-    cells = [progress_cell(counts), *count_cells(counts, f"{topic['id']}.html")]
-    status = "\n".join(f"| {' | '.join(row)} |" for row in [header, ["---"] * len(header), cells])
-
-    def table(part: str, **filters) -> str:
-        return csv_table(f"{stem}-{part}", **filters) if len(tables[part]) else NO_ROWS
-
+    orgs = ""
+    if topic.get("org_link"):  # a link for each organization, which only its owners can open
+        title, url = topic["org_link"]
+        lines = [f"| organization | {plain(title)} |", "| --- | --- |"]
+        lines += [f"| {org_link(org)} | [{plain(title)}]({url.format(org=org)}) |" for org in sorted(data.orgs)]
+        orgs = "\n## By organization\n\n" + "\n".join(lines) + "\n"
     return TOPIC_PAGE.format(
         title=plain(topic["title"]),
         question=plain(topic["question"]),
-        status=status,
+        results=f"{STATUS_PAGE}#{TABS.get(topic['id'], topic['id'])}",
         # detection and status meanings are inlined so they can use markdown
         detection=topic["detection"],
         legend="\n".join(f"- {status_chip(status)} {topic['meanings'][status]}" for status in STATUSES),
-        owners=table("owners"),
-        orgs=table("orgs"),
-        legend_of_kinds=LEGEND,
-        repos=table("repos", by_org=True, by_owner=True, by_status=True, download=True),
-        history=table("history"),
+        orgs=orgs,
     )
 
 
@@ -838,15 +719,13 @@ def repo_topics(data: Data, name: str) -> str:
     return "\n".join(lines)
 
 
-def csv_table(
-    stem: str, by_org: bool = False, by_owner: bool = False, by_status: bool = False, download: bool = False
-) -> str:
+def csv_table(stem: str, by_org: bool = False, by_owner: bool = False, download: bool = False) -> str:
     """The Markdown for a sortable table whose rows are in <stem>.csv.
 
-    `by_org`, `by_owner`, `by_status`: the table's organization, owner or status column gets a filter. `download`: a
+    `by_org`, `by_owner`: the table's organization or owner column gets a filter. `download`: a
     link to download the rows comes first. Only the repository tables have one: the others are short summaries.
     """
-    filters = {"filter-by-org": by_org, "filter-by-owner": by_owner, "filter-by-status": by_status}
+    filters = {"filter-by-org": by_org, "filter-by-owner": by_owner}
     classes = " ".join(["sphinx-datatable", *(cls for cls, on in filters.items() if on)])
     link = f"{{download}}`Download Full CSV </_generated/downloads/{stem}.csv>`\n\n" if download else ""
     return f"{link}```{{csv-table}}\n:file: /_generated/{stem}.csv\n:header-rows: 1\n:class: {classes}\n```"
@@ -904,16 +783,14 @@ def write_tables(
     images: list[dict],
     by_org: bool,
     by_owner: bool = True,
-    topic_scope: dict | None = None,
 ) -> str:
     """Writes the tables of a page that lists repositories, their packages and images. Returns its sections.
 
     `names` are the repositories of the page. Without `by_org`, the tables of packages and images
     leave out the organization column, which is the same on every row of an organization's page.
     `by_owner`: the repository tables get an owner filter, which an owner's page has no use for.
-    `topic_scope`: see topic_summary().
     """
-    topics = topic_summary(data, names, topic_scope)
+    topics = topic_summary(data, names)
     software = repo_table(data, [name for name in names if not data.out_of_the_way(name)])
     docs = docs_table(data, [name for name in names if data.out_of_the_way(name)])
     packages = {title: package_table(data, system, names) for system, title in REGISTRIES.items()}
@@ -1040,7 +917,7 @@ def org_pages(data: Data) -> Table:
             rows[org] = [org, 0, 0, len(org_images), 0, 0, 0, "", ""]
             cells[org] = [plain(org), *rows[org][1:]]
             continue
-        body = write_tables(data, org, names, org_images, by_org=False, topic_scope={"org": org})
+        body = write_tables(data, org, names, org_images, by_org=False)
         (DOCS / "orgs" / org).mkdir(parents=True)
         for name in names:
             (DOCS / f"{slug(name)}.md").write_text(repo_page(data, name), encoding="utf-8")
@@ -1114,7 +991,6 @@ def owner_pages(data: Data) -> Table:
             images,
             by_org=True,
             by_owner=False,
-            topic_scope={"owner": owner},
         )
         counts = tally(data, names)
         page = OWNER_PAGE.format(title=plain(owner), summary=summary_sentence(plain(owner), counts), body=body)
